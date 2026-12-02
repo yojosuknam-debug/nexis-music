@@ -1,5 +1,11 @@
 # HANDOFF — 창 인계 기록 (최근 5개, 새 항목이 맨 위)
 
+## 2026-12-03 · end — /px 불교음악 조사(장르·시장·기독교 혼합) (DESKTOP)
+- 상태: 조사 문서만 커밋+push · 사이트 변화 없음(배포 불필요).
+- 한 일: `docs/research/2026-12-03_불교음악-장르-시장-기독교혼합.md`(+_prompts, 색인 1줄). 범패·화청·염불·게송·쇼묘·티베트 챈트, 조계사 성탄 트리 점등(이웃 종교 축하 틀)·뉴진스님 동남아 공연 취소, 금지선(불상 소품·승복·경전 개사·개종 서사). 사용자 방향 = 불교음악 그릇에 기독교·일상 주제(§7). 기존 3장 조회 19~155(§8).
+- 다음 할 일: 시험곡 원고는 suno-playlist-video `input/PARABLES_AT_THE_GATE/` — 사용자 Suno 생성·청취 후 확장.
+- 주의: 본편 조사는 suno-playlist-video `docs/research/2026-11-24_불교음악-캐럴-퓨전.md`.
+
 ## 2026-11-23 22:20 · end — 예배 22시 회차 503 실패 대응: 송출 재시도 + 빈 예정 방송 자동 삭제 (DESKTOP-8ISD10M)
 - 상태: fdbdc6f push · 미니PC `/mnt/external/nexis-music` pull 완료(크론이 레포 스크립트를 직접 실행 → 별도 배포 없음)
 - 한 일: 11-23 21:55 ko 회차가 `liveBroadcasts.bind` HTTP 503(유튜브 일시 장애, 11-06 이후 약 140회 중 첫 사례)으로 실패 → 공개 '예정 방송' ygzEr9oS8Pk 남은 것 API로 삭제(예정 방송 0개 확인). `scripts/worship/worship_onair.py`에 `call()` 추가 = 5xx·연결오류면 10·30·60초 재시도(스트림 조회·insert·bind), bind 전 실패면 만든 방송 자동 삭제(알림에 표시). 미니PC venv에서 가짜 503/403 시험 3건 통과, 01시 en `--dry` 정상.
@@ -26,9 +32,3 @@
 - 상태: e594019(`.vercelignore` 신규) push · 배포는 안 돌았음(deploy.yml paths 필터에 .vercelignore 없음) → 다음 app/public 변경 배포 때 자동 적용. 화면 변화 없는 변경이라 강제 배포 안 함
 - 한 일: Vercel 무료 팀 배포 저장공간 10GB 도달 메일 대응. music 배포에 사이트가 안 쓰는 `scripts/`·`output/`·`docs/`·`.github/`·`*.md` 제외(배포 1회 약 40MB 절감). app 코드·next.config가 이 폴더를 참조 안 함 확인.
 - 주의: 앞으로 app 코드가 scripts/ 등을 import 하면 `.vercelignore`에서 빼야 빌드가 깨지지 않음.
-
-## 2026-11-15 · end — 헌금송 1·2집 주크박스·예배 대장 반영 + /px 헌금송 조사 (DESKTOP-8ISD10M)
-- 상태: 커밋 21bd3ee(주크박스, 데스크탑 `run_all.py --no-push` 후 수동 커밋)·49682d8(music.json)·이번 커밋(조사 문서) push · Vercel 배포 → radio.json에 헌금송 반영 확인
-- 한 일: `/px` 조사 `docs/research/2026-11-15_헌금송-성가대특송-작법.md`. youtube-playlist 헌금송 1·2집(stillwaters, 15곡) 업로드 후 주크박스 반영. `music_library.py sync` → 35곡 신규(밀려 있던 아침 찬송 3집·Daily Walk 3집 20곡 + 헌금송 15곡). **헌금송 15곡은 license.status=hold**(예배 선곡 제외, 사용자 결정 — 온라인 예배엔 헌금 순서 없음). 14일×한·영 pick_songs 모의에서 헌금송 0회.
-- 🔴 확인 필요(내 실수): 데스크탑 run_all이 GUDI_SONG을 데스크탑 사본으로 다시 읽어서 21bd3ee에서 **「굳이 이걸 노래로」 앨범이 빠지고 「굳이 이게 명곡이야?」(GUDI_SONG2, 음원 중복 7곡)가 추가됨**. 바로잡기 = 미니PC에서 `cd /mnt/external/nexis-music && JUKEBOX_RELEASED_ONLY=1 ~/suno-venv/bin/python -c "import sys;sys.path.insert(0,'scripts/jukebox');import bot_command;bot_command._work(print)"` (자동 권한에서 막혀 미실행 — 사용자 결정 대기).
-- 주의: 발행은 미니PC에서만(데스크탑 run_all 금지 — 이번에 재발). run_all은 `git add -A`라 미커밋 문서까지 섞으니 `--no-push` 후 골라 커밋.
