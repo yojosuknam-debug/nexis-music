@@ -51983,6 +51983,970 @@
   "cover_url": "https://audio.yojosuknam.com/cover/나무-메리-크리스마스-불교-캐럴-재즈-namu-merry-christmas-buddhist-carol-jazz.jpg?v=92e2f45f"
  },
  {
+  "folder": "NAMU_MERRY_CHRISTMAS_2",
+  "slug": "나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz",
+  "title": "나무 메리 크리스마스 2 — 불교 캐럴 재즈 (Namu Merry Christmas 2: Buddhist Carol Jazz)",
+  "genre": "Buddhist Jazz × Christmas Carol Jazz (Lofi Jazz / Jazz Hop / Swing / Bossa Nova)",
+  "channel": "Lo-fi & Chill (lofi)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Namu Noel (나무 아래 두 번째 노엘)",
+    "file": "01_namu_noel.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/01_namu_noel.mp3",
+    "ms": 150072,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "sleigh bells, moktak on two and four, jazz guitar pickup, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "A year went by and the pine's still here",
+       "Wearing the scarf that we knit last year",
+       "Same little bench and the same soft snow",
+       "Waving hello to the friends we know"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:08",
+      "lines": [
+       "Namu Noel, namu Noel",
+       "Back to the tree where the quiet fell",
+       "Namu Noel, let the moment dwell",
+       "One more winter under namu Noel"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:34",
+      "lines": [
+       "Grandma brought rice cakes, the kids brought a song",
+       "Nobody argued who's right or who's wrong",
+       "We hung up our worries like coats on a hook",
+       "And sat for a while just to look"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals",
+      "lines": []
+     },
+     {
+      "tag": "1:34-2:00",
+      "lines": [
+       "Namu Noel, namu Noel",
+       "Back to the tree where the quiet fell",
+       "Namu Noel, let the moment dwell",
+       "One more winter under namu Noel"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "soft, Rhodes and celesta only",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:24",
+      "lines": [
+       "Breathe with the branches, breathe with the hill",
+       "Everyone welcome and everyone still"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full group, sleigh bells return",
+      "lines": []
+     },
+     {
+      "tag": "2:24-3:04",
+      "lines": [
+       "Namu Noel, namu Noel",
+       "Back to the tree where the quiet fell",
+       "Namu Noel, let the moment dwell",
+       "One more winter under namu Noel",
+       "Namu, namu, namu Noel",
+       "Under namu Noel"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak alone, one soft bell shake, vinyl fades",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "Wooden Fish Waltz (목탁도 왈츠는 처음이라)",
+    "file": "02_wooden_fish_waltz.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/02_wooden_fish_waltz.mp3",
+    "ms": 218016,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "Reindeer on Retreat (순록도 묵언 수행 중)",
+    "file": "03_reindeer_on_retreat.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/03_reindeer_on_retreat.mp3",
+    "ms": 208392,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "singing bowl rings, felt piano, brushes",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male tenor crooner",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:46",
+      "lines": [
+       "The stable's gone quiet, there's a sign on the door",
+       "\"Silent retreat\" in a hoofprint or four",
+       "No chatter, no stamping, no scraping the floor",
+       "Just steam from their noses and nothing much more"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "singing bowl rings",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:12",
+      "lines": [
+       "The reindeer are on retreat",
+       "Not a single word to say",
+       "They nod at the moon politely",
+       "And they listen to the hay"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:12-1:40",
+      "lines": [
+       "The old man came knocking with maps and a chart",
+       "They blinked at him slowly and pointed at their heart",
+       "The youngest one giggled, then caught it in time",
+       "And breathed it back in like a quiet old rhyme"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "singing bowl rings",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:06",
+      "lines": [
+       "The reindeer are on retreat",
+       "Not a single word to say",
+       "They nod at the moon politely",
+       "And they listen to the hay"
+      ]
+     },
+     {
+      "tag": "Trombone Solo",
+      "lines": []
+     },
+     {
+      "tag": "muted trombone, soft and bluesy",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:32",
+      "lines": []
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "piano alone underneath",
+      "lines": []
+     },
+     {
+      "tag": "2:32-2:52",
+      "lines": [
+       "Silence is golden",
+       "And so is the snow",
+       "They'll fly when it's time",
+       "Lighter than you know"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:16",
+      "lines": [
+       "The reindeer are on retreat",
+       "Till the big night comes their way",
+       "Then the quietest sleigh in history",
+       "Takes off without a word to say"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "singing bowl fades, one trombone note",
+      "lines": []
+     },
+     {
+      "tag": "3:16-3:26",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "First Snow on the Stone Steps (돌계단 첫눈은 쓸지 않기로)",
+    "file": "04_first_snow_on_the_stone_steps.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/04_first_snow_on_the_stone_steps.mp3",
+    "ms": 274968,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "One Cookie, Slowly (쿠키 한 입도 천천히)",
+    "file": "05_one_cookie_slowly.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/05_one_cookie_slowly.mp3",
+    "ms": 187848,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "nylon guitar bossa pattern, rim clicks, moktak light",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "soft female alto",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:44",
+      "lines": [
+       "There's a plate on the table, a mountain of stars",
+       "Gingerbread fellows in little red scarves",
+       "I used to eat twelve with my coat still on",
+       "Blink, and the whole Christmas plate was gone"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:44-1:10",
+      "lines": [
+       "One cookie, slowly",
+       "Taste the snow and the spice",
+       "One cookie, slowly",
+       "And it tastes like it's twice"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:10-1:40",
+      "lines": [
+       "Feel the little crunch, hear the cinnamon sing",
+       "Notice the sugar, the crumb and the ring",
+       "Every small bite is a holiday of its own",
+       "Who knew a cookie could feel like home"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:06",
+      "lines": [
+       "One cookie, slowly",
+       "Taste the snow and the spice",
+       "One cookie, slowly",
+       "And it tastes like it's twice"
+      ]
+     },
+     {
+      "tag": "Melodica Solo",
+      "lines": []
+     },
+     {
+      "tag": "melodica over bossa groove",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:30",
+      "lines": []
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "guitar and voice only",
+      "lines": []
+     },
+     {
+      "tag": "2:30-2:50",
+      "lines": [
+       "If I'm full on one",
+       "I can share the rest",
+       "Half a plate for neighbors",
+       "Is the sweetest kind of test"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "2:50-3:12",
+      "lines": [
+       "One cookie, slowly",
+       "Taste the snow and the spice",
+       "One cookie, slowly",
+       "And with you, it's twice"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "guitar alone, one moktak knock",
+      "lines": []
+     },
+     {
+      "tag": "3:12-3:22",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "Tangled Lights, Untangled Mind (엉킨 전구, 풀린 마음)",
+    "file": "06_tangled_lights_untangled_mind.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/06_tangled_lights_untangled_mind.mp3",
+    "ms": 166464,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "piano comping, muted trumpet call, moktak off-beats",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:28",
+      "lines": [
+       "I packed them away in a perfect straight line",
+       "Now look at this bird's nest of copper and pine"
+      ]
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:28-0:42",
+      "lines": [
+       "Don't yank on that end, you will make it worse",
+       "Sit down, take a breath, let's undo it in reverse"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, harmonies",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:08",
+      "lines": [
+       "Tangled lights, untangled mind",
+       "Loop by loop we unwind",
+       "If we pull it, it just ties tighter",
+       "So go slow and be kind"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:22",
+      "lines": [
+       "There's a bulb that won't glow and a plug that won't fit"
+      ]
+     },
+     {
+      "tag": "male vocal",
+      "lines": [
+       "And a cat in the middle who's proud of it"
+      ]
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:22-1:36",
+      "lines": [
+       "Here's where it started"
+      ]
+     },
+     {
+      "tag": "male vocal",
+      "lines": [
+       "And here's where it ends"
+      ]
+     },
+     {
+      "tag": "duet",
+      "lines": [
+       "Funny how a knot can turn us back to friends"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, harmonies",
+      "lines": []
+     },
+     {
+      "tag": "1:36-2:02",
+      "lines": [
+       "Tangled lights, untangled mind",
+       "Loop by loop we unwind",
+       "If we pull it, it just ties tighter",
+       "So go slow and be kind"
+      ]
+     },
+     {
+      "tag": "Trumpet Solo",
+      "lines": []
+     },
+     {
+      "tag": "muted trumpet and celesta trade",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:28",
+      "lines": []
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "slower, piano only",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:48",
+      "lines": [
+       "Every snag's a lesson",
+       "Every pull's a choice",
+       "Soften up the shoulders",
+       "Soften up the voice"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, full band",
+      "lines": []
+     },
+     {
+      "tag": "2:48-3:14",
+      "lines": [
+       "Tangled lights, untangled mind",
+       "Loop by loop we unwind",
+       "Now the whole room's glowing",
+       "And so are you and I"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "lights click on, trumpet last note, moktak, vinyl",
+      "lines": []
+     },
+     {
+      "tag": "3:14-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "Daegeum by the Fireside (벽난로 곁 대금 한 가락)",
+    "file": "07_daegeum_by_the_fireside.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/07_daegeum_by_the_fireside.mp3",
+    "ms": 218400,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Fruitcake Reincarnated (과일케이크는 윤회 중)",
+    "file": "08_fruitcake_reincarnated.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/08_fruitcake_reincarnated.mp3",
+    "ms": 162888,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "sleigh bells, walking bass, stride piano riff",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male lead",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "Way back when, my auntie baked a fruitcake",
+       "Heavy as a brick and twice as hard to break",
+       "She gave it to my uncle, he gave it to a friend",
+       "And every single Christmas it comes back again"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gang vocals, sleigh bells",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:08",
+      "lines": [
+       "Fruitcake reincarnated",
+       "Round and round and round",
+       "Every year a brand-new ribbon",
+       "Same old cake I found"
+      ]
+     },
+     {
+      "tag": "temple bell strike",
+      "lines": []
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male lead",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:36",
+      "lines": [
+       "Year two it was a doorstop, year three it held the gate",
+       "Year five it went to Busan and it came back by freight",
+       "Year ten it went to Grandma's and she wrapped it up with care",
+       "And I swear that cake is wiser now, it's practically aware"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gang vocals, sleigh bells",
+      "lines": []
+     },
+     {
+      "tag": "1:36-2:02",
+      "lines": [
+       "Fruitcake reincarnated",
+       "Round and round and round",
+       "Every year a brand-new ribbon",
+       "Same old cake I found"
+      ]
+     },
+     {
+      "tag": "temple bell strike",
+      "lines": []
+     },
+     {
+      "tag": "Horn Break",
+      "lines": []
+     },
+     {
+      "tag": "clarinet and trombone trade riffs",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:24",
+      "lines": []
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "slower, piano only, deep temple bell",
+      "lines": []
+     },
+     {
+      "tag": "2:24-2:50",
+      "lines": [
+       "So this year we did something new",
+       "Cut it into slices, one for each of you",
+       "Shared it down the street until the plate was bare",
+       "And the fruitcake found its peace out there"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, gang vocals, sleigh bells",
+      "lines": []
+     },
+     {
+      "tag": "2:50-3:22",
+      "lines": [
+       "Fruitcake reincarnated",
+       "Round and round no more",
+       "Every neighbor got a little piece",
+       "That's what it was for"
+      ]
+     },
+     {
+      "tag": "temple bell strike, long decay",
+      "lines": []
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "3:22-3:32",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/08.mp3"
+   },
+   {
+    "n": 9,
+    "title": "Paper Lotus, Paper Star (종이 연꽃, 종이 별)",
+    "file": "09_paper_lotus_paper_star.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/09_paper_lotus_paper_star.mp3",
+    "ms": 206424,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/09.mp3"
+   },
+   {
+    "n": 10,
+    "title": "May All Snowflakes Land Softly (모든 눈송이가 사뿐히 내리기를)",
+    "file": "10_may_all_snowflakes_land_softly.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_2/tracks/10_may_all_snowflakes_land_softly.mp3",
+    "ms": 223632,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "singing bowl, felt piano chords, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, tender",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:50",
+      "lines": [
+       "Snow on the bus stop, snow on the field",
+       "Snow on the bandage where something has healed",
+       "Snow on the baker who's up before light",
+       "Snow on the fox who is hungry tonight"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female harmony joins",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:20",
+      "lines": [
+       "May all the snowflakes land softly",
+       "On every roof and every road",
+       "May everyone carrying something",
+       "Find a place to set down the load"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:52",
+      "lines": [
+       "To the one who is far from the place they call home",
+       "To the one in the kitchen who's cooking alone",
+       "To the guard at the border, the student up late",
+       "To the kid by the window who's learning to wait"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:52-2:22",
+      "lines": [
+       "May all the snowflakes land softly",
+       "On every roof and every road",
+       "May everyone carrying something",
+       "Find a place to set down the load"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "humming group joins softly",
+      "lines": []
+     },
+     {
+      "tag": "2:22-2:46",
+      "lines": [
+       "Mmm, let it fall",
+       "Mmm, soft on all",
+       "Mmm, near and far",
+       "Mmm, as you are"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "voice, harmony and soft humming group",
+      "lines": []
+     },
+     {
+      "tag": "2:46-3:20",
+      "lines": [
+       "May all the snowflakes land softly",
+       "On every roof and every road",
+       "Merry Christmas to everyone carrying",
+       "May you find a place to set down the load"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "singing bowl, last piano chord, silence",
+      "lines": []
+     },
+     {
+      "tag": "3:20-3:38",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz/10.mp3"
+   }
+  ],
+  "updated_at": 1796225266,
+  "cover_source": "https://i.ytimg.com/vi/BGy22O_qJ6E/maxresdefault.jpg",
+  "cover_match": 0.8,
+  "cover_how": "album",
+  "total_ms": 2017104,
+  "cover_file": "나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz.jpg?v=6b568edb"
+ },
+ {
   "folder": "NEON_HANJUNG",
   "slug": "neon-hanjung-네온-한중",
   "title": "NEON HANJUNG (네온 한중)",
@@ -75702,6 +76666,1451 @@
   "total_ms": 1570200,
   "cover_file": "산사-캐럴-이웃의-생일을-축하하며-temple-bell-carols.jpg",
   "cover_url": "https://audio.yojosuknam.com/cover/산사-캐럴-이웃의-생일을-축하하며-temple-bell-carols.jpg?v=e06e5e43"
+ },
+ {
+  "folder": "THE_JANUARY_RECORD",
+  "slug": "the-january-record",
+  "title": "The January Record",
+  "genre": "90년대 중반 한국 가요 시대 사운드, 영어 가사 — 소울 발라드·재즈 펑크·아카펠라·유로댄스 랩·뉴잭스윙·파워 발라드·붐뱁 힙합·소울 팝 (허스키한 소울 남성 보컬 한 사람)",
+  "channel": "쉬어가는 감성 음악 (gamseong)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "The Spare Key",
+    "file": "01_the_spare_key.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/01_the_spare_key.mp3",
+    "ms": 241368,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "gospel piano, soft organ swell",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:50",
+      "lines": [
+       "There's a brass key on a ribbon",
+       "In the pocket of my coat",
+       "You cut it on a Tuesday",
+       "Pressed it in my hand and smiled",
+       "Said it opens the blue door",
+       "And the drawer that always sticks",
+       "Now the snow is on the stairway",
+       "And I'm standing at your step"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:22",
+      "lines": [
+       "So I'll leave the spare key",
+       "Underneath the potted pine",
+       "No knocking, no speeches",
+       "No lines left in the snow behind",
+       "You were right to want the morning",
+       "I was right to love you anyway",
+       "Here's the spare key",
+       "Keep the light on for another day"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:22-1:56",
+      "lines": [
+       "I took back the green umbrella",
+       "And the records with the scratch",
+       "Left the kettle that you hated",
+       "Cause it whistles out of tune",
+       "Two of everything was easy",
+       "One of everything is quiet",
+       "I can hear the radiator",
+       "Saying all I didn't say"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:28",
+      "lines": [
+       "So I'll leave the spare key",
+       "Underneath the potted pine",
+       "No knocking, no speeches",
+       "No lines left in the snow behind",
+       "You were right to want the morning",
+       "I was right to love you anyway",
+       "Here's the spare key",
+       "Keep the light on for another day"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:56",
+      "lines": []
+     },
+     {
+      "tag": "strings rise, organ swells",
+      "lines": [
+       "And if one day in some winter",
+       "Someone's knocking at your blue door",
+       "Let him in, let him in",
+       "I won't need it anymore"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change up",
+      "lines": []
+     },
+     {
+      "tag": "2:56-3:36",
+      "lines": [
+       "So I'll leave the spare key",
+       "Underneath the potted pine",
+       "No knocking, no speeches",
+       "Just the footprints that are mine",
+       "You were right to want the morning",
+       "I was right to love you anyway",
+       "Here's the spare key",
+       "Keep the light on for another day"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "soft piano, gospel hum, fade out",
+      "lines": []
+     },
+     {
+      "tag": "3:36-4:02",
+      "lines": [
+       "Another day",
+       "Keep the light on"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "Rerun at 1 A.M.",
+    "file": "02_rerun_at_1am.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/02_rerun_at_1am.mp3",
+    "ms": 208128,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "horn stabs, slap bass",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:42",
+      "lines": [
+       "One a.m. and channel seven",
+       "Plays the rerun one more time",
+       "Same man in the same rain",
+       "Runs after the same train",
+       "And I know every word he says",
+       "Before the actor even moves",
+       "I could tell him, buddy, stop",
+       "She ain't turning back for you"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:10",
+      "lines": [
+       "Rerun at one a.m.",
+       "I'm watching me again",
+       "Same coat, same rain",
+       "Same fool, different name",
+       "Turn it off, turn it on",
+       "Somebody change the song",
+       "Rerun at one a.m.",
+       "I know how this one ends"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:10-1:38",
+      "lines": [
+       "Commercial for a blender",
+       "Then the violins come in",
+       "He finds her at the airport",
+       "Like it's easy, like it's fate",
+       "I found you at the noodle stand",
+       "And then I ran out of words",
+       "Now I'm grading his performance",
+       "From a cushion on the floor"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:38-2:06",
+      "lines": [
+       "Rerun at one a.m.",
+       "I'm watching me again",
+       "Same coat, same rain",
+       "Same fool, different name",
+       "Turn it off, turn it on",
+       "Somebody change the song",
+       "Rerun at one a.m.",
+       "I know how this one ends"
+      ]
+     },
+     {
+      "tag": "Sax Solo",
+      "lines": []
+     },
+     {
+      "tag": "tenor sax solo over funk groove",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:28",
+      "lines": []
+     },
+     {
+      "tag": "Breakdown",
+      "lines": []
+     },
+     {
+      "tag": "walking bass, finger snaps, scat",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:52",
+      "lines": [
+       "Shoo-be-doo, tell me why",
+       "Every episode's a sigh",
+       "Shoo-be-doo, roll the tape",
+       "Let me write a new escape"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:10",
+      "lines": [
+       "Maybe in the morning",
+       "I'll do something they don't script",
+       "Call you up and say it plainly",
+       "Not a violin in it"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "3:10-3:42",
+      "lines": [
+       "Rerun at one a.m.",
+       "I'm switching off the end",
+       "New coat, no rain",
+       "Same fool, but not the same",
+       "Turn it off, put it down",
+       "Get my boots, go out of town",
+       "Rerun at one a.m.",
+       "Tomorrow's live, my friend"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "horn hit, static fade",
+      "lines": []
+     },
+     {
+      "tag": "3:42-3:56",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "Breath on the Window",
+    "file": "03_breath_on_the_window.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/03_breath_on_the_window.mp3",
+    "ms": 220032,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "a cappella, humming choir, finger snaps",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": [
+       "Mm, mm, ooh"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:45",
+      "lines": [
+       "I breathed upon the window",
+       "Of the coffee shop at noon",
+       "Wrote a word inside the cloud",
+       "And it faded way too soon",
+       "So I breathed on it again",
+       "And I wrote a little more",
+       "There were six words on that window",
+       "That I never said before"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:45-1:16",
+      "lines": []
+     },
+     {
+      "tag": "four-part harmony",
+      "lines": [
+       "Breath on the window",
+       "Says what I can't say",
+       "Gone in a moment",
+       "But I write it anyway",
+       "If you come by later",
+       "When the glass is cold",
+       "Breathe on the window",
+       "And it's there, it's there to hold"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:46",
+      "lines": [
+       "Every winter afternoon",
+       "I've been sitting by this pane",
+       "Writing letters out of fog",
+       "That disappear like rain",
+       "Maybe someone wipes the glass",
+       "Maybe sunlight burns it through",
+       "But the finger marks stay there",
+       "And they're only meant for you"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:46-2:18",
+      "lines": []
+     },
+     {
+      "tag": "four-part harmony",
+      "lines": [
+       "Breath on the window",
+       "Says what I can't say",
+       "Gone in a moment",
+       "But I write it anyway",
+       "If you come by later",
+       "When the glass is cold",
+       "Breathe on the window",
+       "And it's there, it's there to hold"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "lead falsetto over choir swell",
+      "lines": []
+     },
+     {
+      "tag": "2:18-2:46",
+      "lines": [
+       "Some things you only whisper",
+       "Some things you only write",
+       "Where nobody can see them",
+       "Till the cold brings them to light"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "2:46-3:22",
+      "lines": []
+     },
+     {
+      "tag": "full harmony, bass voice",
+      "lines": [
+       "Breath on the window",
+       "Now I'll say it plain",
+       "Not on the glass",
+       "But to your face, in the snow and rain",
+       "If you come by later",
+       "I'll be right here, I'm told",
+       "Breathe on the window",
+       "And it's there, it's there to hold"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "humming choir, single snap",
+      "lines": []
+     },
+     {
+      "tag": "3:22-3:42",
+      "lines": [
+       "Ooh, there to hold"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "Wrong Number",
+    "file": "04_wrong_number.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/04_wrong_number.mp3",
+    "ms": 196416,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "synth brass stabs, orchestra hits, build",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": [
+       "Hello? Hello?"
+      ]
+     },
+     {
+      "tag": "Rap Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:35",
+      "lines": [
+       "New Year's night, I'm dialing my cousin Ray",
+       "Seven numbers, finger on the wheel all the way",
+       "Ring, ring, then a voice I never heard",
+       "Said you got the wrong guy, every single word",
+       "I said sorry, then I didn't hang up",
+       "She said happy new year, I said what's up",
+       "Ten minutes later we're talking about the snow",
+       "Twenty minutes later I still don't know her name, oh"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:35-1:00",
+      "lines": [
+       "Wrong number, right voice",
+       "Didn't know I had a choice",
+       "Every night at ten past ten",
+       "Wrong number calling again",
+       "Wrong number, right time",
+       "Got a stranger on the line",
+       "I should hang up, I should go",
+       "But I'm never letting go"
+      ]
+     },
+     {
+      "tag": "Rap Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:00-1:24",
+      "lines": [
+       "Mom's yelling the phone bill's through the roof",
+       "I'm under the blanket with the cord as proof",
+       "Twisted round my finger like a telephone ring",
+       "She's humming me a tune, now I'm learning to sing",
+       "Never seen her face, don't know what she wears",
+       "Know she hates cucumbers, know she lives upstairs",
+       "Somewhere in the city, some building, some floor",
+       "Every night the cord gets stretched a little more"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:24-1:50",
+      "lines": [
+       "Wrong number, right voice",
+       "Didn't know I had a choice",
+       "Every night at ten past ten",
+       "Wrong number calling again",
+       "Wrong number, right time",
+       "Got a stranger on the line",
+       "I should hang up, I should go",
+       "But I'm never letting go"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "half-time, high note build",
+      "lines": []
+     },
+     {
+      "tag": "1:50-2:16",
+      "lines": [
+       "She says meet me Saturday",
+       "At the clock tower, half past three",
+       "I'll wear a yellow scarf, she says",
+       "Oh, how will she know it's me"
+      ]
+     },
+     {
+      "tag": "Breakdown",
+      "lines": []
+     },
+     {
+      "tag": "synth bass and claps only",
+      "lines": []
+     },
+     {
+      "tag": "2:16-2:36",
+      "lines": [
+       "Ring, ring",
+       "Ring, ring",
+       "Hello? Hello?",
+       "It's me"
+      ]
+     },
+     {
+      "tag": "Rap Verse 3",
+      "lines": []
+     },
+     {
+      "tag": "2:36-2:58",
+      "lines": [
+       "Saturday, the clock tower, I'm early by an hour",
+       "Holding cheap carnations like a fool with a flower",
+       "Yellow scarf comes walking, she's laughing at my face",
+       "Said you look like your voice, now I'm floating in space"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change up",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:34",
+      "lines": [
+       "Wrong number, right voice",
+       "Didn't know I had a choice",
+       "Every night at ten past ten",
+       "Wrong number calling again",
+       "Wrong number, right time",
+       "Got a stranger on the line",
+       "Never hanging up, no",
+       "I'm never letting go"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "orchestra hit, dial tone",
+      "lines": []
+     },
+     {
+      "tag": "3:34-3:50",
+      "lines": [
+       "Ten past ten",
+       "Calling again"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "Coat Check Ticket 41",
+    "file": "05_coat_check_ticket_41.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/05_coat_check_ticket_41.mp3",
+    "ms": 204864,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "swingbeat drums, synth bell, chant",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": [
+       "Forty-one, forty-one"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:44",
+      "lines": [
+       "Year-end party, hotel floor",
+       "Saw you dancing by the door",
+       "With the guy in the silver tie",
+       "I just smiled, I didn't cry",
+       "Finished my soda, fixed my hair",
+       "Told the band, you play it there",
+       "Not gonna make a scene tonight",
+       "Gonna leave this room just right"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:44-1:12",
+      "lines": [
+       "Coat check ticket forty-one",
+       "I'm picking up my coat, I'm done",
+       "Tip my hat, say goodnight",
+       "Walk out slow in the city light",
+       "No slammed doors, no broken cup",
+       "Just a gentleman packing up",
+       "Coat check ticket forty-one",
+       "Here's my stub, the night is won"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:12-1:40",
+      "lines": [
+       "Said goodbye to your aunt Marie",
+       "Shook the hand of your friend Lee",
+       "Wished you well and I meant it, too",
+       "There's a better me waiting through",
+       "That revolving door of glass",
+       "Let the slow songs slowly pass",
+       "Got my scarf and my gloves in place",
+       "And a grin all over my face"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:08",
+      "lines": [
+       "Coat check ticket forty-one",
+       "I'm picking up my coat, I'm done",
+       "Tip my hat, say goodnight",
+       "Walk out slow in the city light",
+       "No slammed doors, no broken cup",
+       "Just a gentleman packing up",
+       "Coat check ticket forty-one",
+       "Here's my stub, the night is won"
+      ]
+     },
+     {
+      "tag": "Rap Verse",
+      "lines": []
+     },
+     {
+      "tag": "2:08-2:32",
+      "lines": [
+       "Coat girl says, sir, you look kinda sad",
+       "I say no ma'am, this is the best night I've had",
+       "Snow's coming down on the taxi line",
+       "Gonna walk home, the walk is fine",
+       "Hum a little tune, kick a little slush",
+       "No more waiting, no more rush"
+      ]
+     },
+     {
+      "tag": "Dance Break",
+      "lines": []
+     },
+     {
+      "tag": "orchestra hits, synth bell solo",
+      "lines": []
+     },
+     {
+      "tag": "2:32-2:50",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "2:50-3:26",
+      "lines": [
+       "Coat check ticket forty-one",
+       "I'm picking up my coat, I'm done",
+       "Tip my hat, say goodnight",
+       "Walk out slow in the city light",
+       "No slammed doors, no broken cup",
+       "Just a gentleman packing up",
+       "Coat check ticket forty-one",
+       "Here's my stub, the night is won"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "chant, fade out",
+      "lines": []
+     },
+     {
+      "tag": "3:26-3:44",
+      "lines": [
+       "Forty-one, forty-one",
+       "Night is won"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "Snowplow at 4 A.M.",
+    "file": "06_snowplow_at_4am.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/06_snowplow_at_4am.mp3",
+    "ms": 229032,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "solo piano, soft bells",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:48",
+      "lines": [
+       "Four a.m., the snowplow comes",
+       "Scraping down the empty road",
+       "Orange light across my ceiling",
+       "Turning slowly, turning slow",
+       "I've been lying here since midnight",
+       "Counting every passing sound",
+       "Every winter, the first heavy snow",
+       "Brings your shadow back around"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:48-1:22",
+      "lines": [
+       "Oh the snowplow at four a.m.",
+       "Clears the street but not my head",
+       "All the roads are open now",
+       "Every road but where you went",
+       "Leave a light on, let it snow",
+       "Cover every step I know",
+       "Oh the snowplow at four a.m.",
+       "Sings the song we never said"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:22-1:54",
+      "lines": [
+       "There's a mitten on the bookshelf",
+       "Only one, you lost the other",
+       "In a snowball fight in Daehak-ro",
+       "When we laughed so hard we shivered",
+       "I still keep it where you left it",
+       "Like it's waiting for a hand",
+       "Like a station for a train",
+       "That doesn't run here anymore"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:54-2:28",
+      "lines": [
+       "Oh the snowplow at four a.m.",
+       "Clears the street but not my head",
+       "All the roads are open now",
+       "Every road but where you went",
+       "Leave a light on, let it snow",
+       "Cover every step I know",
+       "Oh the snowplow at four a.m.",
+       "Sings the song we never said"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "strings swell, building",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:58",
+      "lines": [
+       "And if you're up there somewhere",
+       "Staring at the same orange light",
+       "Hear the engine, hear me calling",
+       "Through the white, through the white"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change up, full strings, powerful belt",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:38",
+      "lines": [
+       "Oh the snowplow at four a.m.",
+       "Clears the street but not my head",
+       "All the roads are open now",
+       "Every road but where you went",
+       "Leave a light on, let it snow",
+       "Cover every step I know",
+       "Oh the snowplow at four a.m.",
+       "Sings the song we never said"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "solo piano, fading bells",
+      "lines": []
+     },
+     {
+      "tag": "3:38-4:04",
+      "lines": [
+       "Four a.m.",
+       "The road is clear"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "Last Quarter",
+    "file": "07_last_quarter.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/07_last_quarter.mp3",
+    "ms": 165000,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "vinyl crackle, coin drop, dial tone, piano loop",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Rap Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:50",
+      "lines": [
+       "Payphone booth on the corner of the square",
+       "Frost on the glass and snow in my hair",
+       "Got a pocket of coins, now I got just one",
+       "Last quarter, gotta make it fun",
+       "Dial your number, it rings twice",
+       "Your little brother answers, says he's not nice",
+       "I say put your sister on, it's an emergency",
+       "He says what's it worth, I say a candy for free",
+       "Now you're on the line, and the clock is ticking",
+       "Every second's money and my nerves are kicking",
+       "So I'm talking fast like a radio host",
+       "Gotta say the part that matters most"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:14",
+      "lines": [
+       "Last quarter in the slot",
+       "Gotta give it all I got",
+       "Before the line goes dead",
+       "Gotta say what I never said",
+       "Last quarter, last chance",
+       "No rehearsal, no romance",
+       "Just a voice in the snow",
+       "Gotta let you know"
+      ]
+     },
+     {
+      "tag": "Rap Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:14-1:50",
+      "lines": [
+       "I was gonna write a letter but my handwriting's bad",
+       "I was gonna buy a tape of the songs I had",
+       "I was gonna wait for spring, for a better day",
+       "But the snow's real pretty and I want to say",
+       "That I like the way you laugh in the library",
+       "How you hum off-key, how you never hurry",
+       "How you gave your gloves to the kid on the bus",
+       "Every little thing just adds up to us"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "1:50-2:14",
+      "lines": [
+       "Last quarter in the slot",
+       "Gotta give it all I got",
+       "Before the line goes dead",
+       "Gotta say what I never said",
+       "Last quarter, last chance",
+       "No rehearsal, no romance",
+       "Just a voice in the snow",
+       "Gotta let you know"
+      ]
+     },
+     {
+      "tag": "Rap Verse 3",
+      "lines": []
+     },
+     {
+      "tag": "faster rap, beat drops out, then returns",
+      "lines": []
+     },
+     {
+      "tag": "2:14-2:44",
+      "lines": [
+       "Operator voice says please insert coin",
+       "I'm talking double time, every word a point",
+       "So I like you, I like you, that's the whole report",
+       "Meet me at the bakery, the one with the clock",
+       "Seven o'clock, I'll be wearing that coat",
+       "If you don't come, well, I'll still have hope"
+      ]
+     },
+     {
+      "tag": "Break",
+      "lines": []
+     },
+     {
+      "tag": "dial tone, then silence",
+      "lines": []
+     },
+     {
+      "tag": "2:44-2:52",
+      "lines": []
+     },
+     {
+      "tag": "Final Hook",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:24",
+      "lines": [
+       "Then the phone rang back",
+       "From a number I knew",
+       "You were calling the booth",
+       "Said I'll be there, it's true",
+       "Last quarter, best spent",
+       "Every cent that I meant",
+       "Just a voice in the snow",
+       "And now you know"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano loop, scratches, fade out",
+      "lines": []
+     },
+     {
+      "tag": "3:24-3:44",
+      "lines": [
+       "Now you know",
+       "Now you know"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Two Mugs on the Radiator",
+    "file": "08_two_mugs_on_the_radiator.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/08_two_mugs_on_the_radiator.mp3",
+    "ms": 232800,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "Rhodes, acoustic strum",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:46",
+      "lines": [
+       "Two mugs on the radiator",
+       "One is chipped, one says Busan",
+       "Steam is drawing little ghosts",
+       "On the window by the fan",
+       "You're asleep under the comic page",
+       "With a pencil in your hair",
+       "And the snow outside is busy",
+       "But it doesn't need us there"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:16",
+      "lines": [
+       "Two mugs on the radiator",
+       "Two pairs of socks by the door",
+       "Nothing big is happening",
+       "And I don't need anything more",
+       "Let the city do its winter",
+       "Let the trains run in the cold",
+       "Two mugs on the radiator",
+       "That's the story, all I'm told"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:46",
+      "lines": [
+       "Little tangerines in a basket",
+       "Peel the skin in one long piece",
+       "You make a wish, I make a wish",
+       "Neither of us tells the other",
+       "Radio plays a song we know",
+       "From the year we both were broke",
+       "And you're singing it all wrong",
+       "And I love it, that's no joke"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:46-2:16",
+      "lines": [
+       "Two mugs on the radiator",
+       "Two pairs of socks by the door",
+       "Nothing big is happening",
+       "And I don't need anything more",
+       "Let the city do its winter",
+       "Let the trains run in the cold",
+       "Two mugs on the radiator",
+       "That's the story, all I'm told"
+      ]
+     },
+     {
+      "tag": "Horn Interlude",
+      "lines": []
+     },
+     {
+      "tag": "soft horns, Rhodes",
+      "lines": []
+     },
+     {
+      "tag": "2:16-2:34",
+      "lines": []
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "2:34-2:58",
+      "lines": [
+       "All the songs I sang in winter",
+       "All the doors and all the keys",
+       "All the wrong numbers, last buses",
+       "Led me here, to you and me"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gospel choir joins, call-and-response",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:36",
+      "lines": [
+       "Two mugs on the radiator (two mugs)",
+       "Two pairs of socks by the door (by the door)",
+       "Nothing big is happening",
+       "And I don't need anything more",
+       "Let the city do its winter",
+       "Let the trains run in the cold",
+       "Two mugs on the radiator",
+       "That's the story, all I'm told"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "choir hum, Rhodes, fade out",
+      "lines": []
+     },
+     {
+      "tag": "3:36-3:58",
+      "lines": [
+       "That's the story",
+       "Ooh, all I'm told"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/08.mp3"
+   },
+   {
+    "n": 9,
+    "title": "Snowplow at 4 A.M. (Unplugged)",
+    "file": "09_snowplow_at_4am_unplugged.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_JANUARY_RECORD/tracks/09_snowplow_at_4am_unplugged.mp3",
+    "ms": 217200,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "fingerpicked guitar, room tone",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:48",
+      "lines": [
+       "Four a.m., the snowplow comes",
+       "Scraping down the empty road",
+       "Orange light across my ceiling",
+       "Turning slowly, turning slow",
+       "I've been lying here since midnight",
+       "Counting every passing sound",
+       "Every winter, the first heavy snow",
+       "Brings your shadow back around"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:48-1:20",
+      "lines": [
+       "Oh the snowplow at four a.m.",
+       "Clears the street but not my head",
+       "All the roads are open now",
+       "Every road but where you went",
+       "Leave a light on, let it snow",
+       "Cover every step I know",
+       "Oh the snowplow at four a.m.",
+       "Sings the song we never said"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "guitar and cello",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:52",
+      "lines": [
+       "There's a mitten on the bookshelf",
+       "Only one, you lost the other",
+       "In a snowball fight in Daehak-ro",
+       "When we laughed so hard we shivered",
+       "I still keep it where you left it",
+       "Like it's waiting for a hand",
+       "Like a station for a train",
+       "That doesn't run here anymore"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "light shaker joins",
+      "lines": []
+     },
+     {
+      "tag": "1:52-2:24",
+      "lines": [
+       "Oh the snowplow at four a.m.",
+       "Clears the street but not my head",
+       "All the roads are open now",
+       "Every road but where you went",
+       "Leave a light on, let it snow",
+       "Cover every step I know",
+       "Oh the snowplow at four a.m.",
+       "Sings the song we never said"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "piano alone, whispered",
+      "lines": []
+     },
+     {
+      "tag": "2:24-2:52",
+      "lines": [
+       "And if you're up there somewhere",
+       "Staring at the same orange light",
+       "Hear the engine, hear me calling",
+       "Through the white, through the white"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "soft, no key change",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:28",
+      "lines": [
+       "Oh the snowplow at four a.m.",
+       "Clears the street, and clears my head",
+       "All the roads are open now",
+       "Maybe one goes where you went",
+       "Leave a light on, let it snow",
+       "Cover every step I know",
+       "Oh the snowplow at four a.m.",
+       "Sings the song we never said"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "guitar harmonics, soft falsetto, fade out",
+      "lines": []
+     },
+     {
+      "tag": "3:28-3:52",
+      "lines": [
+       "Four a.m.",
+       "The road is clear"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/the-january-record/09.mp3"
+   }
+  ],
+  "updated_at": 1796225270,
+  "cover_source": "https://i.ytimg.com/vi/Vb6KUCgu0Yo/maxresdefault.jpg",
+  "cover_match": 1.0,
+  "cover_how": "album",
+  "total_ms": 1914840,
+  "cover_file": "the-january-record.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/the-january-record.jpg?v=58b3fc2b"
  },
  {
   "folder": "THIRTY_MINUTES_BEFORE",

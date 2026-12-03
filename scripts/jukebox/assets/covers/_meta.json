@@ -1074,5 +1074,17 @@
   "src": "/mnt/external/suno-playlist/output/Praise_from_a_Thousand_Hills_project/thumbnail.png",
   "project": "Praise_from_a_Thousand_Hills_project",
   "match_score": 1.0
+ },
+ "나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/나무_메리_크리스마스_2_—_불교_캐럴_재즈_(Namu_Merry_Christmas_2:_Buddhist_Carol_Jazz)_project/thumbnail.png",
+  "project": "나무_메리_크리스마스_2_—_불교_캐럴_재즈_(Namu_Merry_Christmas_2:_Buddhist_Carol_Jazz)_project",
+  "match_score": 1.0
+ },
+ "the-january-record": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/The_January_Record_project/thumbnail.png",
+  "project": "The_January_Record_project",
+  "match_score": 1.0
  }
 }
