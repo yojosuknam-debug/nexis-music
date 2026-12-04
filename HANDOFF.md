@@ -1,5 +1,15 @@
 # HANDOFF — 창 인계 기록 (최근 5개, 새 항목이 맨 위)
 
+## 2026-12-04 19:20 · end — 새 앨범 6개 음악 사이트·라디오 발행 · 발행 문 수정 · 예배 대장 +58곡 (DESKTOP)
+- 상태: 커밋+push 완료(98dc492 발행 문 · 4b4f203 예배 대장), 미니PC 레포 pull 완료. 사이트 배포는 미니PC 발행 커밋(d2c83a4 등) push → Actions.
+- 한 일:
+  - 18:30 자동 발행이 6개(성탄 찬송 1·2집 한영·빈 방석·롤라장 1987)를 '유튜브 대기'로 넘김 → 원인 = data.js가 업로드 전(10:54) 갱신분. `gh workflow run "Update Music Data"` 후 미니PC `auto_publish.py` 수동 실행 → 5개 발행(187페이지, radio.json 반영 확인).
+  - 빈 방석: 제목 '빈 방석 — 산사의 명상음악 (The Empty Cushion)'이 대시에서 잘려 '빈방석'(3자)만 남아 매칭 불가 → `release_gate.name_keys`가 대시 앞 원제목의 괄호도 이름으로 쓰게 수정(196앨범 대조, 오판 0) → 발행.
+  - 미니PC 발행 커밋 push가 내 push와 겹쳐 거부 → 미니PC에서 pull --rebase·push로 해결.
+  - 예배 대장 sync +58곡(성탄 40곡 season christmas, FEAR_NOT 8, Praise from a Thousand Hills 10). 성탄 기도 연주 후보가 7곡이 되자 `(ordinal*7+k)%7` 고정 → `music_library.rotate()`(후보 7의 배수면 하루 1칸). 12-05~10 모의: 여는 찬송·기도 연주 매일 성탄곡으로 바뀜.
+- 확인 못 한 것: 실제 12-05 예배 영상에 성탄곡이 나오는지(내일 첫 방송) · 기존 곡 배정이 rotate로 달라졌는지는 7의 배수 후보일 때만이라 영향 작음.
+- 다음 할 일: 성탄 곡 곡별 예배 채널 업로드(hymn_songs.json)는 요청 시.
+
 ## 2026-12-03 · end — /px 불교음악 조사(장르·시장·기독교 혼합) (DESKTOP)
 - 상태: 조사 문서만 커밋+push · 사이트 변화 없음(배포 불필요).
 - 한 일: `docs/research/2026-12-03_불교음악-장르-시장-기독교혼합.md`(+_prompts, 색인 1줄). 범패·화청·염불·게송·쇼묘·티베트 챈트, 조계사 성탄 트리 점등(이웃 종교 축하 틀)·뉴진스님 동남아 공연 취소, 금지선(불상 소품·승복·경전 개사·개종 서사). 사용자 방향 = 불교음악 그릇에 기독교·일상 주제(§7). 기존 3장 조회 19~155(§8).
@@ -27,8 +37,3 @@
 - 확인 못 한 것: 오늘 배치 6앨범 주크박스·라디오 반영(대기 작업이 못 끝내면 → 내일 Update Music Data 후 18:30 auto_publish가 자동 발행) · 곡별 영상 첫 업로드(11-23 16:25) 결과.
 - 다음 할 일: 11-23 저녁 radio.json에 6앨범 있는지·`logs/hymn_upload.log` 5곡 확인. 성탄 찬송 앨범(youtube-playlist album-drafts/CHRISTMAS_HYMNS_KO·EN) mp3 업로드되면 주크박스 반영 → `music_library.py sync`(season 자동) → hymn_songs.json에 곡별 영상 추가.
 - 주의: 곡별 영상 새 곡 = hymn_songs.json 항목 추가(1집 처음 10곡 키 ko02 등은 바꾸지 말 것). Git Bash heredoc은 백슬래시가 깨지니 파이썬 패치는 파일로.
-
-## 2026-11-18 · end — Vercel 배포 저장공간 절약: .vercelignore 신설 (DESKTOP-8ISD10M)
-- 상태: e594019(`.vercelignore` 신규) push · 배포는 안 돌았음(deploy.yml paths 필터에 .vercelignore 없음) → 다음 app/public 변경 배포 때 자동 적용. 화면 변화 없는 변경이라 강제 배포 안 함
-- 한 일: Vercel 무료 팀 배포 저장공간 10GB 도달 메일 대응. music 배포에 사이트가 안 쓰는 `scripts/`·`output/`·`docs/`·`.github/`·`*.md` 제외(배포 1회 약 40MB 절감). app 코드·next.config가 이 폴더를 참조 안 함 확인.
-- 주의: 앞으로 app 코드가 scripts/ 등을 import 하면 `.vercelignore`에서 빼야 빌드가 깨지지 않음.
