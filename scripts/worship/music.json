@@ -1170,6 +1170,214 @@
   }
  },
  {
+  "id": "sw:fear-not:1",
+  "source": "stillwaters",
+  "title": "Fear Not, for I Am with You",
+  "album": "Fear Not",
+  "slug": "fear-not",
+  "n": 1,
+  "page": "https://music.yojosuknam.com/album/fear-not.html",
+  "url": "https://audio.yojosuknam.com/audio/fear-not/01.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-d3a9a461a2c1.jpg",
+  "ms": 218712,
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:fear-not:2",
+  "source": "stillwaters",
+  "title": "Peace I Leave with You",
+  "album": "Fear Not",
+  "slug": "fear-not",
+  "n": 2,
+  "page": "https://music.yojosuknam.com/album/fear-not.html",
+  "url": "https://audio.yojosuknam.com/audio/fear-not/02.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-d3a9a461a2c1.jpg",
+  "ms": 242040,
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:fear-not:3",
+  "source": "stillwaters",
+  "title": "The Lord Bless You and Keep You",
+  "album": "Fear Not",
+  "slug": "fear-not",
+  "n": 3,
+  "page": "https://music.yojosuknam.com/album/fear-not.html",
+  "url": "https://audio.yojosuknam.com/audio/fear-not/03.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-d3a9a461a2c1.jpg",
+  "ms": 296808,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:fear-not:4",
+  "source": "stillwaters",
+  "title": "He Will Cover You with His Feathers",
+  "album": "Fear Not",
+  "slug": "fear-not",
+  "n": 4,
+  "page": "https://music.yojosuknam.com/album/fear-not.html",
+  "url": "https://audio.yojosuknam.com/audio/fear-not/04.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-d3a9a461a2c1.jpg",
+  "ms": 232824,
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:fear-not:5",
+  "source": "stillwaters",
+  "title": "In Peace I Will Lie Down and Sleep",
+  "album": "Fear Not",
+  "slug": "fear-not",
+  "n": 5,
+  "page": "https://music.yojosuknam.com/album/fear-not.html",
+  "url": "https://audio.yojosuknam.com/audio/fear-not/05.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-d3a9a461a2c1.jpg",
+  "ms": 227712,
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:fear-not:6",
+  "source": "stillwaters",
+  "title": "Do Not Worry About Tomorrow",
+  "album": "Fear Not",
+  "slug": "fear-not",
+  "n": 6,
+  "page": "https://music.yojosuknam.com/album/fear-not.html",
+  "url": "https://audio.yojosuknam.com/audio/fear-not/06.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-d3a9a461a2c1.jpg",
+  "ms": 191880,
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:fear-not:7",
+  "source": "stillwaters",
+  "title": "Be Strong and Courageous",
+  "album": "Fear Not",
+  "slug": "fear-not",
+  "n": 7,
+  "page": "https://music.yojosuknam.com/album/fear-not.html",
+  "url": "https://audio.yojosuknam.com/audio/fear-not/07.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-d3a9a461a2c1.jpg",
+  "ms": 200880,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:fear-not:8",
+  "source": "stillwaters",
+  "title": "You Will Keep Them in Perfect Peace",
+  "album": "Fear Not",
+  "slug": "fear-not",
+  "n": 8,
+  "page": "https://music.yojosuknam.com/album/fear-not.html",
+  "url": "https://audio.yojosuknam.com/audio/fear-not/08.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-d3a9a461a2c1.jpg",
+  "ms": 202872,
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
   "id": "sw:free-indeed:1",
   "source": "stillwaters",
   "title": "Free Indeed",
@@ -1505,6 +1713,546 @@
    "status": "verified",
    "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
    "evidence": "https://www.youtube.com/watch?v=Z7lc5IGBN_o&t=1296s"
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:1",
+  "source": "stillwaters",
+  "title": "Speak with Kindness",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 1,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/01.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 106560,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:10",
+  "source": "stillwaters",
+  "title": "A Lamp Left Burning",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 10,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/10.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 147840,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:2",
+  "source": "stillwaters",
+  "title": "A Righteous Branch",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 2,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/02.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 101568,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:3",
+  "source": "stillwaters",
+  "title": "Be Glad with All Your Heart",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 3,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/03.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 108192,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:4",
+  "source": "stillwaters",
+  "title": "Like Silver in the Flame",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 4,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/04.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 107640,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:5",
+  "source": "stillwaters",
+  "title": "In These Last Days You Speak",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 5,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/05.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 111048,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:6",
+  "source": "stillwaters",
+  "title": "By Night They Fled to Egypt",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 6,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/06.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 122952,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:7",
+  "source": "stillwaters",
+  "title": "Grace Has Come to All the Earth",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 7,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/07.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 108000,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:8",
+  "source": "stillwaters",
+  "title": "Come Quickly, Lord, We Pray",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 8,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/08.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 106824,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas-vol-2:9",
+  "source": "stillwaters",
+  "title": "The Shepherd's Lantern",
+  "album": "Hymns for Advent and Christmas, Vol. 2",
+  "slug": "hymns-for-advent-and-christmas-vol-2",
+  "n": 9,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas-vol-2/09.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-66f6af53f218.jpg",
+  "ms": 167880,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:1",
+  "source": "stillwaters",
+  "title": "The Desert Waits to Blossom",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 1,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/01.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 116400,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:10",
+  "source": "stillwaters",
+  "title": "Gold on the Eastern Hills",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 10,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/10.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 158808,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:2",
+  "source": "stillwaters",
+  "title": "With Mary, Praise the Lord",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 2,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/02.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 103296,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:3",
+  "source": "stillwaters",
+  "title": "Across the Hill to Bethlehem",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 3,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/03.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 109920,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:4",
+  "source": "stillwaters",
+  "title": "The Word Became a Child",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 4,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/04.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 121992,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:5",
+  "source": "stillwaters",
+  "title": "They Followed One Bright Star",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 5,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/05.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 100464,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:6",
+  "source": "stillwaters",
+  "title": "Crocus on the Dry Hill",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 6,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/06.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 148992,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:7",
+  "source": "stillwaters",
+  "title": "The Hill Country Road",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 7,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/07.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 180072,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:8",
+  "source": "stillwaters",
+  "title": "The Path Down to the Village",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 8,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/08.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 153072,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:hymns-for-advent-and-christmas:9",
+  "source": "stillwaters",
+  "title": "A Light No Dark Can Hold",
+  "album": "Hymns for Advent and Christmas",
+  "slug": "hymns-for-advent-and-christmas",
+  "n": 9,
+  "page": "https://music.yojosuknam.com/album/hymns-for-advent-and-christmas.html",
+  "url": "https://audio.yojosuknam.com/audio/hymns-for-advent-and-christmas/09.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-68da61c7b836.jpg",
+  "ms": 164424,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
   }
  },
  {
@@ -3208,6 +3956,266 @@
   }
  },
  {
+  "id": "sw:praise-from-a-thousand-hills:1",
+  "source": "stillwaters",
+  "title": "Morning on a Thousand Hills",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 1,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/01.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 214848,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:10",
+  "source": "stillwaters",
+  "title": "Guitar at Sundown",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 10,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/10.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 263520,
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:2",
+  "source": "stillwaters",
+  "title": "Lanterns on the Lake",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 2,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/02.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 252960,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:3",
+  "source": "stillwaters",
+  "title": "Red Road Hallelujah",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 3,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/03.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 187584,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:4",
+  "source": "stillwaters",
+  "title": "Written on His Hand",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 4,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/04.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 233136,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:5",
+  "source": "stillwaters",
+  "title": "Rain Is Coming to the Hills",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 5,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/05.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 214992,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:6",
+  "source": "stillwaters",
+  "title": "Ten Thousand Thank-Yous",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 6,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/06.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 187416,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:7",
+  "source": "stillwaters",
+  "title": "Under the Mango Tree",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 7,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/07.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 202704,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:8",
+  "source": "stillwaters",
+  "title": "The Drum Before the Dawn",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 8,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/08.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 192696,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:praise-from-a-thousand-hills:9",
+  "source": "stillwaters",
+  "title": "Peace Like the Evening Lake",
+  "album": "Praise from a Thousand Hills",
+  "slug": "praise-from-a-thousand-hills",
+  "n": 9,
+  "page": "https://music.yojosuknam.com/album/praise-from-a-thousand-hills.html",
+  "url": "https://audio.yojosuknam.com/audio/praise-from-a-thousand-hills/09.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-1ca46efee696.jpg",
+  "ms": 238824,
+  "type": "ccm",
+  "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
   "id": "sw:sparrow-and-lily:1",
   "source": "stillwaters",
   "title": "Sparrows at the Eaves",
@@ -4547,6 +5555,546 @@
   "ms": 259632,
   "type": "ccm",
   "lang": "en",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:1",
+  "source": "stillwaters",
+  "title": "이새의 줄기에서",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 1,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/01.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 97056,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:10",
+  "source": "stillwaters",
+  "title": "성전 뜰의 등불",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 10,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/10.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 137640,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:2",
+  "source": "stillwaters",
+  "title": "빈 들에 임한 말씀",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 2,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/02.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 113040,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:3",
+  "source": "stillwaters",
+  "title": "잠을 깨어 일어나",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 3,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/03.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 107328,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:4",
+  "source": "stillwaters",
+  "title": "돋는 해 찾아오셨네",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 4,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/04.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 101184,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:5",
+  "source": "stillwaters",
+  "title": "작을지라도",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 5,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/05.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 90264,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:6",
+  "source": "stillwaters",
+  "title": "자기를 비우신 주",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 6,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/06.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 102600,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:7",
+  "source": "stillwaters",
+  "title": "주의 구원 보았으니",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 7,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/07.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 117912,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:8",
+  "source": "stillwaters",
+  "title": "때가 차매",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 8,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/08.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 103968,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-2집-christmas-hymns-vol-2:9",
+  "source": "stillwaters",
+  "title": "새벽 요단 강가",
+  "album": "성탄 찬송 2집 (Christmas Hymns, Vol. 2)",
+  "slug": "성탄-찬송-2집-christmas-hymns-vol-2",
+  "n": 9,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-2집-christmas-hymns-vol-2.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-2집-christmas-hymns-vol-2/09.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-ad02690060bc.jpg",
+  "ms": 150120,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:1",
+  "source": "stillwaters",
+  "title": "흑암 속을 걷던 백성",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 1,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/01.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 104880,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:10",
+  "source": "stillwaters",
+  "title": "별이 머문 집",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 10,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/10.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 179904,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:2",
+  "source": "stillwaters",
+  "title": "말씀대로 이루소서",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 2,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/02.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 113304,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:3",
+  "source": "stillwaters",
+  "title": "온 들이 밝았네",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 3,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/03.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 102864,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:4",
+  "source": "stillwaters",
+  "title": "강보에 싸인 아기",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 4,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/04.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 112632,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:5",
+  "source": "stillwaters",
+  "title": "그 빛 들고 가리",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 5,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/05.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 96144,
+  "season": "christmas",
+  "type": "hymn_own",
+  "lang": "ko",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:6",
+  "source": "stillwaters",
+  "title": "동트는 골짜기",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 6,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/06.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 143424,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:7",
+  "source": "stillwaters",
+  "title": "나사렛의 아침 창",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 7,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/07.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 188736,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:8",
+  "source": "stillwaters",
+  "title": "별 아래 들판",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 8,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/08.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 153624,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
+  "credits": {
+   "lyricist": "운영자",
+   "composer": "운영자(Suno)",
+   "arranger": "",
+   "translator": ""
+  },
+  "license": {
+   "status": "verified",
+   "basis": "자작곡(Still Waters 채널, Suno 유료 플랜 공식 다운로드 — 운영자 확인)",
+   "evidence": ""
+  }
+ },
+ {
+  "id": "sw:성탄-찬송-christmas-hymns:9",
+  "source": "stillwaters",
+  "title": "잠든 베들레헴",
+  "album": "성탄 찬송 (Christmas Hymns)",
+  "slug": "성탄-찬송-christmas-hymns",
+  "n": 9,
+  "page": "https://music.yojosuknam.com/album/성탄-찬송-christmas-hymns.html",
+  "url": "https://audio.yojosuknam.com/audio/성탄-찬송-christmas-hymns/09.mp3",
+  "youtube": "",
+  "cover": "https://music.yojosuknam.com/album/covers/cover-64f2726040e3.jpg",
+  "ms": 164832,
+  "season": "christmas",
+  "type": "instrumental",
+  "lang": "none",
   "credits": {
    "lyricist": "운영자",
    "composer": "운영자(Suno)",

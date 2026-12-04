@@ -199,8 +199,14 @@ def pick(slot: str, lang: str, ordinal: int, avoid: set[str] = frozenset()) -> d
     for types in [[t] for t in SLOT_TYPES[slot]] + ([FALLBACK[slot]] if FALLBACK[slot] else []):
         cand = season_first([x for x in candidates(slot, lang, types, day) if x["id"] not in avoid], slot, day)
         if cand:
-            return dict(cand[(ordinal * 7 + len(slot)) % len(cand)])
+            return dict(cand[rotate(ordinal, len(slot), len(cand))])
     raise RuntimeError(f"'{slot}' 자리에 쓸 {lang} 곡이 대장에 없습니다(verified)")
+
+
+def rotate(ordinal: int, offset: int, n: int) -> int:
+    """날마다 7칸씩 건너뛰며 고른다. 후보 수가 7의 배수면 7칸 건너뛰기가 제자리라
+    (12-04 성탄 기도 연주곡 7곡 → 매일 같은 곡) 그때만 하루 1칸씩 돈다."""
+    return (ordinal * (7 if n % 7 else 1) + offset) % n
 
 
 def prayer_bed(lang: str, ordinal: int, items: list[dict]) -> dict | None:
@@ -213,7 +219,7 @@ def prayer_bed(lang: str, ordinal: int, items: list[dict]) -> dict | None:
                    and in_season(x.get("season"), dt.date.fromordinal(ordinal))),
                   key=lambda x: x["id"])
     cand = season_first(cand, "prayer", dt.date.fromordinal(ordinal))
-    return dict(cand[(ordinal * 7 + 6) % len(cand)]) if cand else None
+    return dict(cand[rotate(ordinal, 6, len(cand))]) if cand else None
 
 
 def main() -> int:
