@@ -1086,5 +1086,35 @@
   "src": "/mnt/external/suno-playlist/output/The_January_Record_project/thumbnail.png",
   "project": "The_January_Record_project",
   "match_score": 1.0
+ },
+ "hymns-for-advent-and-christmas": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/Hymns_for_Advent_and_Christmas_project/thumbnail.png",
+  "project": "Hymns_for_Advent_and_Christmas_project",
+  "match_score": 1.0
+ },
+ "hymns-for-advent-and-christmas-vol-2": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/Hymns_for_Advent_and_Christmas,_Vol._2_project/thumbnail.png",
+  "project": "Hymns_for_Advent_and_Christmas,_Vol._2_project",
+  "match_score": 1.0
+ },
+ "성탄-찬송-christmas-hymns": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/성탄_찬송_(Christmas_Hymns)_project/thumbnail.png",
+  "project": "성탄_찬송_(Christmas_Hymns)_project",
+  "match_score": 1.0
+ },
+ "성탄-찬송-2집-christmas-hymns-vol-2": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/성탄_찬송_2집_(Christmas_Hymns,_Vol._2)_project/thumbnail.png",
+  "project": "성탄_찬송_2집_(Christmas_Hymns,_Vol._2)_project",
+  "match_score": 1.0
+ },
+ "롤라장-1987-roller-rink-1987": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/롤라장_1987_(Roller_Rink_1987)_project/thumbnail.png",
+  "project": "롤라장_1987_(Roller_Rink_1987)_project",
+  "match_score": 1.0
  }
 }
