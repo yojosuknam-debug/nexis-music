@@ -42,12 +42,18 @@ def published_folders() -> set[str]:
 
 def name_keys(title: str) -> set[str]:
     """영상 제목에서 찾을 앨범 이름들. 괄호 안 쉼표로 쪼개지 않는다
-    ('Morning Hymns, Vol. 2' 를 쪼개면 Vol. 1 영상에도 걸린다)."""
-    title = re.sub(r"\s+[—–]\s+.*$", "", title).strip()
+    ('Morning Hymns, Vol. 2' 를 쪼개면 Vol. 1 영상에도 걸린다).
+    '빈 방석 — 산사의 명상음악 (The Empty Cushion)' 처럼 대시 뒤에 영문 괄호가 붙으면
+    대시를 자르기 전 제목의 괄호도 이름으로 쓴다(안 그러면 '빈방석' 3자만 남아 영원히 대기)."""
+    raw = title.strip()
+    title = re.sub(r"\s+[—–]\s+.*$", "", raw).strip()
     names = {title}
-    m = re.match(r"^(.*?)\s*[(\[（](.*)[)\]）]\s*$", title)
-    if m:
-        names |= {m.group(1), m.group(2)}
+    for t in (title, raw):
+        m = re.match(r"^(.*?)\s*[(\[（](.*)[)\]）]\s*$", t)
+        if m:
+            names.add(m.group(2))
+            if t == title:
+                names.add(m.group(1))
     keys = set()
     for name in names:
         key = norm(name)
