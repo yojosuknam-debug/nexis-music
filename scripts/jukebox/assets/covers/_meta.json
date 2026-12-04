@@ -1116,5 +1116,11 @@
   "src": "/mnt/external/suno-playlist/output/롤라장_1987_(Roller_Rink_1987)_project/thumbnail.png",
   "project": "롤라장_1987_(Roller_Rink_1987)_project",
   "match_score": 1.0
+ },
+ "빈-방석-산사의-명상음악-the-empty-cushion": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/빈_방석_—_산사의_명상음악_(The_Empty_Cushion)_project/thumbnail.png",
+  "project": "빈_방석_—_산사의_명상음악_(The_Empty_Cushion)_project",
+  "match_score": 1.0
  }
 }

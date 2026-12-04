@@ -81752,6 +81752,203 @@
   "cover_url": "https://audio.yojosuknam.com/cover/산사-캐럴-이웃의-생일을-축하하며-temple-bell-carols.jpg?v=e06e5e43"
  },
  {
+  "folder": "THE_EMPTY_CUSHION",
+  "slug": "빈-방석-산사의-명상음악-the-empty-cushion",
+  "title": "빈 방석 — 산사의 명상음악 (The Empty Cushion)",
+  "genre": "Korean Temple Meditation / Gugak Ambient (산사 명상 국악, 2~3악기 실내악)",
+  "channel": "Hanguk Sounds (hanji)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "신발을 벗고 (Shoes at the Threshold)",
+    "file": "01_shoes_at_the_threshold.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/01_shoes_at_the_threshold.mp3",
+    "ms": 182400,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "첫 숨 (The First Breath)",
+    "file": "02_the_first_breath.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/02_the_first_breath.mp3",
+    "ms": 199920,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "풍경 속 물고기 (The Fish in the Wind Bell)",
+    "file": "03_the_fish_in_the_wind_bell.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/03_the_fish_in_the_wind_bell.mp3",
+    "ms": 169992,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "천천히 걷는 마당 (Slow Walking in the Courtyard)",
+    "file": "04_slow_walking_in_the_courtyard.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/04_slow_walking_in_the_courtyard.mp3",
+    "ms": 163272,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "염주 한 알 (One Bead at a Time)",
+    "file": "05_one_bead_at_a_time.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/05_one_bead_at_a_time.mp3",
+    "ms": 177744,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "낮은 소리 (The Low Voice)",
+    "file": "06_the_low_voice.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/06_the_low_voice.mp3",
+    "ms": 139992,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Wordless hum",
+      "lines": []
+     },
+     {
+      "tag": "Deep male hum, no words",
+      "lines": []
+     },
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "ajaeng low drone, very soft",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:40",
+      "lines": []
+     },
+     {
+      "tag": "Hum A",
+      "lines": []
+     },
+     {
+      "tag": "long held low hum, small ornament at the end",
+      "lines": []
+     },
+     {
+      "tag": "0:40-1:30",
+      "lines": [
+       "Mmm",
+       "Ohhh"
+      ]
+     },
+     {
+      "tag": "Interlude",
+      "lines": []
+     },
+     {
+      "tag": "daegeum breathy long tones over drone",
+      "lines": []
+     },
+     {
+      "tag": "1:30-2:10",
+      "lines": []
+     },
+     {
+      "tag": "Hum B",
+      "lines": []
+     },
+     {
+      "tag": "soft unison hum, slowly falling",
+      "lines": []
+     },
+     {
+      "tag": "2:10-3:05",
+      "lines": [
+       "Mmm",
+       "Ohhh"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "drone fades into silence",
+      "lines": []
+     },
+     {
+      "tag": "3:05-3:50",
+      "lines": [
+       "Mmm"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "빈 방석 (The Empty Cushion)",
+    "file": "07_the_empty_cushion.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/07_the_empty_cushion.mp3",
+    "ms": 183984,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "연못에 뜬 달 (Moon on the Lotus Pond)",
+    "file": "08_moon_on_the_lotus_pond.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/08_moon_on_the_lotus_pond.mp3",
+    "ms": 180024,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/08.mp3"
+   },
+   {
+    "n": 9,
+    "title": "먼 범종 (The Far Bell at Dusk)",
+    "file": "09_the_far_bell_at_dusk.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/09_the_far_bell_at_dusk.mp3",
+    "ms": 223584,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/09.mp3"
+   },
+   {
+    "n": 10,
+    "title": "향이 다 탈 때까지 (Until the Incense Burns Down)",
+    "file": "10_until_the_incense_burns_down.mp3",
+    "src": "/mnt/external/suno-playlist/input/THE_EMPTY_CUSHION/tracks/10_until_the_incense_burns_down.mp3",
+    "ms": 188112,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/빈-방석-산사의-명상음악-the-empty-cushion/10.mp3"
+   }
+  ],
+  "updated_at": 1796361876,
+  "cover_source": "",
+  "cover_match": 0.0,
+  "cover_how": "",
+  "total_ms": 1809024,
+  "cover_file": "빈-방석-산사의-명상음악-the-empty-cushion.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/빈-방석-산사의-명상음악-the-empty-cushion.jpg?v=a3bc8004"
+ },
+ {
   "folder": "THE_JANUARY_RECORD",
   "slug": "the-january-record",
   "title": "The January Record",
