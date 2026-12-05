@@ -181,15 +181,29 @@ def main() -> int:
         cks = bw.chunks(p["text"], lang)
         times = chunk_times(p, len(cks))
         used = 0.0
-        verse_by_text = {re.sub(r"\W", "", v["text"])[:20]: v for v in s["verses"]}
+        norm = lambda x: re.sub(r"\W", "", re.sub(r"[()]", "", x))
+        verse_norm = [(norm(v["text"]), v) for v in s["verses"]]
+
+        def find_verse(sent: str):
+            """낭독 한 토막이 속한 절 — 긴 절은 쉼표에서 두 토막으로 갈라져 둘째 토막이 절 앞머리와 안 맞아
+            작은 자막 띠 화면으로 바뀌었다(12-05 사 38:5). 절 안에 들어 있으면 같은 절 화면을 이어 보인다."""
+            ns = norm(sent)
+            if not ns:
+                return None
+            for nt, v in verse_norm:
+                if ns in nt:
+                    return v
+            return None
+
         for ci, (ck, csec) in enumerate(zip(cks, times)):
             sents = sentences(ck, lang)
             total_chars = sum(len(x) for x in sents) or 1
             for si, sent in enumerate(sents):
                 d = csec / slow * len(sent) / total_chars
                 key = f"{t['id']}-{ci}-{si}"
-                v = verse_by_text.get(re.sub(r"\W", "", sent)[:20]) if t["id"] == "reading" else None
+                v = find_verse(sent) if t["id"] == "reading" else None
                 if v:
+                    key = f"verse-{v['reference']}"      # 같은 절은 화면 한 장을 재사용
                     add(key, lambda v=v: sl.scripture(lang, date, v["reference"], re.sub(r"[()]", "", v["text"]),
                                                       sl.BG_DIR / "말씀.png"), d)
                 elif t["id"] == "reading":
