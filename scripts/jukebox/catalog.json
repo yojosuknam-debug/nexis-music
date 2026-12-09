@@ -7006,6 +7006,1204 @@
   "cover_url": "https://audio.yojosuknam.com/cover/by-heart.jpg?v=4da7afff"
  },
  {
+  "folder": "CANDLELIGHT_HOMECOMING",
+  "slug": "candlelight-homecoming-촛불-아래-홈커밍",
+  "title": "Candlelight Homecoming (촛불 아래 홈커밍)",
+  "genre": "Southern Gospel Live (Male Quartet / Family Harmony Group / Bluegrass Gospel / Country Gospel Ballad / Camp-Meeting Singalong)",
+  "channel": "Still Waters (stillwaters)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Ring the Old Church Bell",
+    "file": "01_ring_the_old_church_bell.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING/tracks/01_ring_the_old_church_bell.mp3",
+    "ms": 128711,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "church bell rings three times, gospel piano run, audience cheers",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "lead vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:40",
+      "lines": [
+       "Snow on the steeple and smoke from the stove",
+       "Wagons and pickups come down the old road",
+       "Somebody's grandpa has climbed up the stair",
+       "Grabbed that old rope and he's ringing it there"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full quartet",
+      "lines": []
+     },
+     {
+      "tag": "0:40-1:06",
+      "lines": [
+       "Ring the old church bell, ring it loud",
+       "Call every soul from the field and the town",
+       "Christ the King is born tonight",
+       "Ring the old church bell, ring it bright"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "lead, quartet answers",
+      "lines": []
+     },
+     {
+      "tag": "1:06-1:32",
+      "lines": [
+       "Widow Ann's coming with pie in her hands",
+       "Little boy Sam with his paper-crown band",
+       "No one too far and no one too small",
+       "Bell's got a welcome that's big for us all"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full quartet, audience claps",
+      "lines": []
+     },
+     {
+      "tag": "1:32-1:58",
+      "lines": [
+       "Ring the old church bell, ring it loud",
+       "Call every soul from the field and the town",
+       "Christ the King is born tonight",
+       "Ring the old church bell, ring it bright"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "bass singer alone, then high tenor",
+      "lines": []
+     },
+     {
+      "tag": "1:58-2:24",
+      "lines": [
+       "Ding dong, down in the valley low",
+       "Ding dong, up where the angels go"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full quartet, audience cheers",
+      "lines": []
+     },
+     {
+      "tag": "2:24-3:04",
+      "lines": [
+       "Ring the old church bell, ring it loud",
+       "Call every soul from the field and the town",
+       "Christ the King is born tonight",
+       "Ring the old church bell, ring it bright",
+       "Ring it bright"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "bell rings, piano tag, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:16",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-촛불-아래-홈커밍/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "There Was Room in the Barn",
+    "file": "02_there_was_room_in_the_barn.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING/tracks/02_there_was_room_in_the_barn.mp3",
+    "ms": 224832,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "piano and fiddle, quiet room",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female lead",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:52",
+      "lines": [
+       "Every inn on the street had a lamp and a lock",
+       "Every bed had a name and a pair of wool socks",
+       "But a farmer looked out at a girl on a mare",
+       "Said, I've only got hay, but you're welcome in there"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "family harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:24",
+      "lines": [
+       "There was room in the barn",
+       "There was room in the straw",
+       "There was room for the King",
+       "Who would carry it all",
+       "When the world closed the door",
+       "On a cold starry night",
+       "There was room in the barn",
+       "For the Light"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female lead, harmonies under",
+      "lines": []
+     },
+     {
+      "tag": "1:24-1:56",
+      "lines": [
+       "The cattle stood still and the lambs gathered near",
+       "Shepherds came running and shaking with fear",
+       "Not a palace or crown, just a manger of wood",
+       "And the Maker of heaven said, this is good"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "family harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:28",
+      "lines": [
+       "There was room in the barn",
+       "There was room in the straw",
+       "There was room for the King",
+       "Who would carry it all",
+       "When the world closed the door",
+       "On a cold starry night",
+       "There was room in the barn",
+       "For the Light"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "young male voice, then all",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:56",
+      "lines": [
+       "Is there room in my heart",
+       "Is it crowded with things",
+       "Clear a corner tonight",
+       "For the newborn King"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, strings, full family",
+      "lines": []
+     },
+     {
+      "tag": "2:56-3:34",
+      "lines": [
+       "There was room in the barn",
+       "There was room in the straw",
+       "There was room for the King",
+       "Who would carry it all",
+       "And if my door is closed",
+       "Let it open tonight",
+       "Make a room in my heart",
+       "For the Light"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano tag, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:34-3:44",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-촛불-아래-홈커밍/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "Bass Note Down in Bethlehem",
+    "file": "03_bass_note_down_in_bethlehem.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING/tracks/03_bass_note_down_in_bethlehem.mp3",
+    "ms": 180000,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "stride piano, audience chuckles",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "lead vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:36",
+      "lines": [
+       "When the angels were singing up high in the sky",
+       "Every soprano was reaching so high",
+       "But somebody had to hold up the ground",
+       "So heaven sent one with the lowest sound"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet, bass answers each line low",
+      "lines": []
+     },
+     {
+      "tag": "0:36-1:02",
+      "lines": [
+       "Bass note down in Bethlehem",
+       "Way down low, way down low",
+       "Rocking the stable and the shepherd men",
+       "Way down low, way down low"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "baritone vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:02-1:26",
+      "lines": [
+       "The donkey kept time and the ox gave a nod",
+       "The little ones giggled and the shepherds were awed",
+       "The high notes were sparkling like stars on the hill",
+       "But the low note was steady, and the night was still"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet, bass answers each line low",
+      "lines": []
+     },
+     {
+      "tag": "1:26-1:52",
+      "lines": [
+       "Bass note down in Bethlehem",
+       "Way down low, way down low",
+       "Rocking the stable and the shepherd men",
+       "Way down low, way down low"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "high tenor, then bass, trading",
+      "lines": []
+     },
+     {
+      "tag": "1:52-2:22",
+      "lines": [
+       "Up in the glory where the high ones ring",
+       "Down in the manger where the low ones sing",
+       "Every voice is welcome at the cradle of the King"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full quartet, audience cheers",
+      "lines": []
+     },
+     {
+      "tag": "2:22-2:58",
+      "lines": [
+       "Bass note down in Bethlehem",
+       "Way down low, way down low",
+       "Rocking the stable and the shepherd men",
+       "Way down low, way down"
+      ]
+     },
+     {
+      "tag": "Tag",
+      "lines": []
+     },
+     {
+      "tag": "bass singer lowest note, held long, audience roars",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:10",
+      "lines": [
+       "Low"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano tag, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:10-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-촛불-아래-홈커밍/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "Supper Table Grace",
+    "file": "04_supper_table_grace.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING/tracks/04_supper_table_grace.mp3",
+    "ms": 154320,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "banjo roll, fiddle kick-off",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "brothers duet",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:38",
+      "lines": [
+       "Mama's got biscuits and Daddy's got pie",
+       "Cousin brought cornbread a mile high",
+       "Chairs from the porch and a bench from the shed",
+       "Everyone's hungry, but nobody's fed"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "close harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:38-1:02",
+      "lines": [
+       "'Cause first comes the grace at the supper table",
+       "Hold a hand on your left and your right",
+       "Thank You, Lord, for the bread on the table",
+       "Thank You, Lord, for the folks here tonight"
+      ]
+     },
+     {
+      "tag": "Fiddle Break",
+      "lines": []
+     },
+     {
+      "tag": "fiddle and banjo",
+      "lines": []
+     },
+     {
+      "tag": "1:02-1:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "brothers duet",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:46",
+      "lines": [
+       "Somebody's missing, his chair by the wall",
+       "We set him a plate like we did every fall",
+       "He's sitting tonight at a table above",
+       "So we pass the potatoes and we pass on the love"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "close harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:46-2:10",
+      "lines": [
+       "'Cause first comes the grace at the supper table",
+       "Hold a hand on your left and your right",
+       "Thank You, Lord, for the bread on the table",
+       "Thank You, Lord, for the folks here tonight"
+      ]
+     },
+     {
+      "tag": "Mandolin Break",
+      "lines": []
+     },
+     {
+      "tag": "mandolin and guitar",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:28",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet joins, audience claps",
+      "lines": []
+     },
+     {
+      "tag": "2:28-3:02",
+      "lines": [
+       "'Cause first comes the grace at the supper table",
+       "Hold a hand on your left and your right",
+       "Thank You, Lord, for the bread on the table",
+       "Thank You, Lord, for the folks here tonight",
+       "For the folks here tonight"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "banjo tag, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:02-3:12",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-촛불-아래-홈커밍/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "The Hill Where Mercy Stood",
+    "file": "05_the_hill_where_mercy_stood.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING/tracks/05_the_hill_where_mercy_stood.mp3",
+    "ms": 220800,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "solo piano, hushed room",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "baritone, gentle",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:58",
+      "lines": [
+       "Outside the city on a stony rise",
+       "Under a dark and a trembling sky",
+       "They nailed my debt to a rough-hewn tree",
+       "And the One who was hanging there was hanging for me"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "baritone, building",
+      "lines": []
+     },
+     {
+      "tag": "0:58-1:34",
+      "lines": [
+       "There's a hill where mercy stood",
+       "Where the Lamb of God gave all He could",
+       "Every sin I ever knew",
+       "Was nailed and paid and carried through",
+       "I was far away, now I'm home for good",
+       "By the hill where mercy stood"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "baritone, quartet hums",
+      "lines": []
+     },
+     {
+      "tag": "1:34-2:10",
+      "lines": [
+       "The soldiers gambled and the mockers jeered",
+       "His mother was weeping, the disciples feared",
+       "But He prayed for the mockers with His arms spread wide",
+       "And the veil of the temple was torn inside"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet joins",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:46",
+      "lines": [
+       "There's a hill where mercy stood",
+       "Where the Lamb of God gave all He could",
+       "Every sin I ever knew",
+       "Was nailed and paid and carried through",
+       "I was far away, now I'm home for good",
+       "By the hill where mercy stood"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "strings swell, timpani, building",
+      "lines": []
+     },
+     {
+      "tag": "2:46-3:12",
+      "lines": [
+       "And the grave could not hold Him",
+       "And the stone rolled away",
+       "Now that hill is a fountain",
+       "Of a brand new day"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full choir and audience",
+      "lines": []
+     },
+     {
+      "tag": "3:12-3:52",
+      "lines": [
+       "There's a hill where mercy stood",
+       "Where the Lamb of God gave all He could",
+       "I was far away, now I'm home for good",
+       "By the hill where mercy stood"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "long held note, standing applause",
+      "lines": []
+     },
+     {
+      "tag": "3:52-4:04",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-촛불-아래-홈커밍/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "The Porch Light's Still On",
+    "file": "06_the_porch_lights_still_on.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING/tracks/06_the_porch_lights_still_on.mp3",
+    "ms": 191472,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "pedal steel, piano",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male lead, tender",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:52",
+      "lines": [
+       "Seven years gone and a thousand miles down",
+       "Spent every dollar in a far-away town",
+       "Bus let me off where the gravel road bends",
+       "Didn't know if I'd ever be family again"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "lead, harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:24",
+      "lines": [
+       "But the porch light's still on",
+       "Like it's been every night",
+       "Like somebody knew",
+       "I'd be coming home right",
+       "Every wrong I have done",
+       "Every mile I was gone",
+       "Mama said, child, you're forgiven",
+       "The porch light's still on"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male lead",
+      "lines": []
+     },
+     {
+      "tag": "1:24-1:58",
+      "lines": [
+       "She never asked where the money had gone",
+       "Just set a plate and she sang me a song",
+       "Daddy came out with his hat in his hand",
+       "Hugged me so long that I couldn't stand"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "lead, harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:58-2:30",
+      "lines": [
+       "And the porch light's still on",
+       "Like it's been every night",
+       "Like somebody knew",
+       "I'd be coming home right",
+       "Every wrong I have done",
+       "Every mile I was gone",
+       "Mama said, child, you're forgiven",
+       "The porch light's still on"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "female harmony enters",
+      "lines": []
+     },
+     {
+      "tag": "2:30-2:58",
+      "lines": [
+       "That's how the Father runs out to the road",
+       "That's how He carries the heaviest load"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full harmony, audience",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:32",
+      "lines": [
+       "'Cause the porch light's still on",
+       "For the lost and the gone",
+       "Heaven's door is wide open",
+       "The porch light's still on"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "pedal steel, soft applause",
+      "lines": []
+     },
+     {
+      "tag": "3:32-3:40",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-촛불-아래-홈커밍/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "Walking the River Road",
+    "file": "07_walking_the_river_road.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING/tracks/07_walking_the_river_road.mp3",
+    "ms": 121080,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "piano run, clapping starts",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "quartet lead",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:36",
+      "lines": [
+       "Got my old boots on and my Bible in my hand",
+       "Heading down the river to the promised land",
+       "Grandma went before me, she was singing all the way",
+       "I can hear her humming at the breaking of the day"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "everyone, audience answers",
+      "lines": []
+     },
+     {
+      "tag": "0:36-1:00",
+      "lines": [
+       "I'm walking the river road",
+       "Walking the river road",
+       "Gonna lay down my heavy load",
+       "Walking the river road"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "quartet lead, high tenor above",
+      "lines": []
+     },
+     {
+      "tag": "1:00-1:24",
+      "lines": [
+       "There's a mansion on the hill and a table spread wide",
+       "Every tear will be dried on the other side",
+       "All the saints are gathering beside the crystal stream",
+       "It's a homecoming better than a sweet old dream"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "everyone, audience answers",
+      "lines": []
+     },
+     {
+      "tag": "1:24-1:48",
+      "lines": [
+       "I'm walking the river road",
+       "Walking the river road",
+       "Gonna lay down my heavy load",
+       "Walking the river road"
+      ]
+     },
+     {
+      "tag": "A Cappella Breakdown",
+      "lines": []
+     },
+     {
+      "tag": "voices and clapping only",
+      "lines": []
+     },
+     {
+      "tag": "1:48-2:18",
+      "lines": [
+       "Oh, will you walk with me",
+       "Oh, will you walk with me",
+       "Down to the river where the weary are free"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full band, everyone",
+      "lines": []
+     },
+     {
+      "tag": "2:18-3:04",
+      "lines": [
+       "I'm walking the river road",
+       "Walking the river road",
+       "Gonna lay down my heavy load",
+       "Walking the river road",
+       "Yes, I'm walking the river road"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano tag, cheering",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:16",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-촛불-아래-홈커밍/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Home on Christmas Morning",
+    "file": "08_home_on_christmas_morning.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING/tracks/08_home_on_christmas_morning.mp3",
+    "ms": 170328,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "piano and fiddle, quiet",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female lead",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:52",
+      "lines": [
+       "Frost on the window and the coffee is on",
+       "Somebody's singing at the crack of the dawn",
+       "Children are tiptoeing down to the tree",
+       "Everyone's here that I hoped there would be"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "family harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:24",
+      "lines": [
+       "Home on Christmas morning",
+       "Every chair is filled",
+       "Light upon the mountains",
+       "Peace upon the hill",
+       "Thank You for the Baby",
+       "Thank You for the way",
+       "Home on Christmas morning",
+       "Home with You today"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male lead",
+      "lines": []
+     },
+     {
+      "tag": "1:24-1:58",
+      "lines": [
+       "Some came from cities and some from the farm",
+       "Some brought their trouble and some brought their charm",
+       "But kneeling together we all were the same",
+       "Children of mercy who call on His name"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "family and quartet harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:58-2:30",
+      "lines": [
+       "Home on Christmas morning",
+       "Every chair is filled",
+       "Light upon the mountains",
+       "Peace upon the hill",
+       "Thank You for the Baby",
+       "Thank You for the way",
+       "Home on Christmas morning",
+       "Home with You today"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "voices only, then piano",
+      "lines": []
+     },
+     {
+      "tag": "2:30-2:58",
+      "lines": [
+       "And someday a morning",
+       "Will dawn and won't end",
+       "We'll all be together",
+       "Home again"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, sleigh bells, everyone and audience",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:42",
+      "lines": [
+       "Home on Christmas morning",
+       "Every chair is filled",
+       "Light upon the mountains",
+       "Peace upon the hill",
+       "Thank You for the Baby",
+       "Thank You for the way",
+       "Home on Christmas morning",
+       "Home with You today"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano tag, long applause",
+      "lines": []
+     },
+     {
+      "tag": "3:42-3:52",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-촛불-아래-홈커밍/08.mp3"
+   }
+  ],
+  "updated_at": 1796662028,
+  "cover_source": "https://i.ytimg.com/vi/mel6xINxADc/maxresdefault.jpg",
+  "cover_match": 1.0,
+  "cover_how": "album",
+  "total_ms": 1391543,
+  "cover_file": "candlelight-homecoming-촛불-아래-홈커밍.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/candlelight-homecoming-촛불-아래-홈커밍.jpg?v=9657aa90"
+ },
+ {
   "folder": "CAROLS_IN_MINYO",
   "slug": "성탄-메김소리-carols-in-minyo",
   "title": "성탄 메김소리 (Carols in Minyo)",
@@ -8118,8 +9316,8 @@
    }
   ],
   "updated_at": 1796367479,
-  "cover_source": "https://i.ytimg.com/vi/1ixvm2ln_FU/maxresdefault.jpg",
-  "cover_match": 0.8,
+  "cover_source": "https://i.ytimg.com/vi/pcy3F22YrwU/maxresdefault.jpg",
+  "cover_match": 1.0,
   "cover_how": "album",
   "total_ms": 1357440,
   "cover_file": "hymns-for-advent-and-christmas.jpg",
@@ -9106,8 +10304,8 @@
    }
   ],
   "updated_at": 1796371872,
-  "cover_source": "https://i.ytimg.com/vi/1ixvm2ln_FU/maxresdefault.jpg",
-  "cover_match": 0.8,
+  "cover_source": "https://i.ytimg.com/vi/pcy3F22YrwU/maxresdefault.jpg",
+  "cover_match": 1.0,
   "cover_how": "album",
   "total_ms": 1188504,
   "cover_file": "hymns-for-advent-and-christmas-vol-2.jpg",
@@ -9767,9 +10965,9 @@
    }
   ],
   "updated_at": 1796367478,
-  "cover_source": "",
-  "cover_match": 0.0,
-  "cover_how": "",
+  "cover_source": "https://i.ytimg.com/vi/TaJLTTuq36M/maxresdefault.jpg",
+  "cover_match": 0.9,
+  "cover_how": "album",
   "total_ms": 1360344,
   "cover_file": "성탄-찬송-christmas-hymns.jpg",
   "cover_url": "https://audio.yojosuknam.com/cover/성탄-찬송-christmas-hymns.jpg?v=64f27260"
@@ -10755,8 +11953,8 @@
    }
   ],
   "updated_at": 1796371871,
-  "cover_source": "https://i.ytimg.com/vi/7mYh2fJZIdo/maxresdefault.jpg",
-  "cover_match": 0.75,
+  "cover_source": "https://i.ytimg.com/vi/TaJLTTuq36M/maxresdefault.jpg",
+  "cover_match": 1.0,
   "cover_how": "album",
   "total_ms": 1121112,
   "cover_file": "성탄-찬송-2집-christmas-hymns-vol-2.jpg",
@@ -19230,6 +20428,1086 @@
   "total_ms": 925584,
   "cover_file": "산타-할아버지-질문-있어요-dear-santa-quick-question.jpg",
   "cover_url": "https://audio.yojosuknam.com/cover/산타-할아버지-질문-있어요-dear-santa-quick-question.jpg?v=920a6a15"
+ },
+ {
+  "folder": "DHARMA_DRUM_CYPHER",
+  "slug": "법고-사이퍼-dharma-drum-cypher",
+  "title": "법고 사이퍼 (Dharma Drum Cypher)",
+  "genre": "Korean Buddhist Music × Hip-Hop Fusion (Boom-Bap / Trap / Lo-fi Hip-Hop / Conscious Rap / Breakbeat)",
+  "channel": "Hanguk Sounds (hanji)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Dharma Drum Cypher (법고 사이퍼)",
+    "file": "01_dharma_drum_cypher.mp3",
+    "src": "/mnt/external/suno-playlist/input/DHARMA_DRUM_CYPHER/tracks/01_dharma_drum_cypher.mp3",
+    "ms": 164064,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "dharma drum hits alone, three slow beats, then wooden fish enters",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "crew call and response",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:36",
+      "lines": [
+       "Beat the drum, wake the ground",
+       "Every heart in the hall turn around",
+       "Beat the drum, hear the sound",
+       "We don't chase it, we let it come round"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "rapper one",
+      "lines": []
+     },
+     {
+      "tag": "0:36-1:06",
+      "lines": [
+       "Big skin drum in a painted hall",
+       "Boom hits the chest then it softens the wall",
+       "Monks used to strike it to call every creature",
+       "Fish in the river and birds as the teacher",
+       "I don't need a crown, I just need a pulse",
+       "Steady like water, no rush and no false",
+       "Cypher in the circle where nobody's above",
+       "Stick in my hand and the beat's made of love"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "crew call and response",
+      "lines": []
+     },
+     {
+      "tag": "1:06-1:28",
+      "lines": [
+       "Beat the drum, wake the ground",
+       "Every heart in the hall turn around",
+       "Beat the drum, hear the sound",
+       "We don't chase it, we let it come round"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "rapper two, then rapper three",
+      "lines": []
+     },
+     {
+      "tag": "1:28-2:10",
+      "lines": [
+       "Wooden fish clicking like a clock on the shelf",
+       "Telling me slow down and come back to myself",
+       "Phone's at a hundred, my mind's at a mile",
+       "Drum says breathe and I'm back in a while",
+       "Second I listen, the noise gets thin",
+       "Bell in the basement humming within",
+       "Pass me the stick, let the next one speak",
+       "Nobody's strong if the circle is weak"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "drone humming, bell, drum alone",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:36",
+      "lines": [
+       "Hmm, hmm",
+       "Low and wide",
+       "Hmm, hmm",
+       "Let it ride"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "full crew, cymbal crash",
+      "lines": []
+     },
+     {
+      "tag": "2:36-3:12",
+      "lines": [
+       "Beat the drum, wake the ground",
+       "Every heart in the hall turn around",
+       "Beat the drum, hear the sound",
+       "We don't chase it, we let it come round"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "three final drum hits, bell hum fades",
+      "lines": []
+     },
+     {
+      "tag": "3:12-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/법고-사이퍼-dharma-drum-cypher/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "Wake-Up Round (도량석, 새벽 세 시)",
+    "file": "02_wake_up_round.mp3",
+    "src": "/mnt/external/suno-playlist/input/DHARMA_DRUM_CYPHER/tracks/02_wake_up_round.mp3",
+    "ms": 198624,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "wooden fish roll from slow to fast to slow, cold wind, birds",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, half-whispered",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:52",
+      "lines": [
+       "Three a.m. and the courtyard's blue",
+       "Somebody's walking with a wooden fish, too",
+       "Knock by knock down the frozen stone",
+       "Waking the mountain before it's its own",
+       "I'm in a city with a bus at five",
+       "Alarm on the dresser, barely alive",
+       "But I borrowed that sound for my morning routine",
+       "Tap on the table, I'm awake, I'm clean"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "sung soft",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:16",
+      "lines": [
+       "Wake-up round, wake-up round",
+       "Knock on the dark till the light comes down",
+       "Wake-up round, slow and sound",
+       "I'm already up when the sun is found"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap, rising",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:48",
+      "lines": [
+       "Kettle's on, I don't check the screen",
+       "Window's a frame for the in-between",
+       "Sky turning ash then it's turning gold",
+       "Hands on the cup and I'm letting it hold",
+       "Most of my life I was running behind",
+       "Waking up late with a crowd in my mind",
+       "Now I go first, just a knock and a breath",
+       "Morning's a gift and I'm taking it, yes"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "sung soft",
+      "lines": []
+     },
+     {
+      "tag": "1:48-2:12",
+      "lines": [
+       "Wake-up round, wake-up round",
+       "Knock on the dark till the light comes down",
+       "Wake-up round, slow and sound",
+       "I'm already up when the sun is found"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "drone hum, temple bell far away",
+      "lines": []
+     },
+     {
+      "tag": "2:12-2:38",
+      "lines": [
+       "Every door on the street still shut",
+       "Every dream still warm in the gut",
+       "Knock, knock, nothing to prove",
+       "Just a heart learning how to move"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "sung, wooden fish fast then slow",
+      "lines": []
+     },
+     {
+      "tag": "2:38-3:06",
+      "lines": [
+       "Wake-up round, wake-up round",
+       "Knock on the dark till the light comes down",
+       "Wake-up round, slow and sound",
+       "I'm already up when the sun is found"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "wooden fish slows to stop, birds",
+      "lines": []
+     },
+     {
+      "tag": "3:06-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/법고-사이퍼-dharma-drum-cypher/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "Wooden Fish Never Sleeps (목어는 잠들지 않는다)",
+    "file": "03_wooden_fish_never_sleeps.mp3",
+    "src": "/mnt/external/suno-playlist/input/DHARMA_DRUM_CYPHER/tracks/03_wooden_fish_never_sleeps.mp3",
+    "ms": 141984,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "wooden slit drum knocks, wind, sub bass bell",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "chanted",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:36",
+      "lines": [
+       "Wooden fish never sleeps",
+       "Eyes wide open in the deep",
+       "Wooden fish never sleeps",
+       "Watch the mind, that's all I keep"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, fast",
+      "lines": []
+     },
+     {
+      "tag": "0:36-1:04",
+      "lines": [
+       "Carved from a log with the eyes left wide",
+       "Hung in the pavilion with the cold outside",
+       "Fish don't blink so the old ones said",
+       "Stay this awake till the day you're dead",
+       "Not on the grind and not on the feed",
+       "Awake to the anger, awake to the greed",
+       "Thought shows up and I see it arrive",
+       "Say hello, let it pass, I'm alive"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "chanted",
+      "lines": []
+     },
+     {
+      "tag": "1:04-1:26",
+      "lines": [
+       "Wooden fish never sleeps",
+       "Eyes wide open in the deep",
+       "Wooden fish never sleeps",
+       "Watch the mind, that's all I keep"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap, slow then fast",
+      "lines": []
+     },
+     {
+      "tag": "1:26-2:00",
+      "lines": [
+       "Slow down",
+       "Watch it",
+       "Breathe in",
+       "Got it",
+       "Now I run it back at double the speed",
+       "Every little craving got a face and a need",
+       "Jealous on the left and the worry on the right",
+       "I don't fight 'em, I just turn on the light",
+       "Moon on the water, the fish in the sky",
+       "Same open eye and it's asking me why"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "chanted, cymbal crash",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:22",
+      "lines": [
+       "Wooden fish never sleeps",
+       "Eyes wide open in the deep",
+       "Wooden fish never sleeps",
+       "Watch the mind, that's all I keep"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "beat drops out, drone and bell only",
+      "lines": []
+     },
+     {
+      "tag": "2:22-2:44",
+      "lines": [
+       "Eyes open",
+       "Heart open",
+       "Hands open",
+       "Door open"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "hi-hat roll returns then stops, one knock",
+      "lines": []
+     },
+     {
+      "tag": "2:44-3:12",
+      "lines": [
+       "Wooden fish never sleeps"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/법고-사이퍼-dharma-drum-cypher/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "Impermanent (무상)",
+    "file": "04_impermanent.mp3",
+    "src": "/mnt/external/suno-playlist/input/DHARMA_DRUM_CYPHER/tracks/04_impermanent.mp3",
+    "ms": 202848,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "temple bell strike, daegeum breath",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:42",
+      "lines": [
+       "Everything changes, the river, the light",
+       "Nothing stays still in the palm of the night",
+       "Hold it like water, then open your hand",
+       "Impermanent, love, and I finally understand"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, reflective",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:16",
+      "lines": [
+       "Grandpa's old house is a parking lot now",
+       "Fig tree is gone and I don't know how",
+       "Used to be angry the city moved on",
+       "Then I saw rain on the asphalt at dawn",
+       "Same kind of drops that fell on his roof",
+       "Changing their shape doesn't change what is true",
+       "Every goodbye is a seed in disguise",
+       "Bell hits once and it never just dies"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:40",
+      "lines": [
+       "Everything changes, the river, the light",
+       "Nothing stays still in the palm of the night",
+       "Hold it like water, then open your hand",
+       "Impermanent, love, and I finally understand"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:14",
+      "lines": [
+       "Friends that I had in the ninth-grade hall",
+       "Some on a stage and some didn't call",
+       "Mom's getting slower on the stairs at home",
+       "I hold her elbow, she says I can go",
+       "Clinging's a rope that just burns in the grip",
+       "Love is a boat and you let it slip",
+       "Out on the tide where the meaning gets wide",
+       "Still in my chest, still on my side"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "daegeum solo, drone, female hums",
+      "lines": []
+     },
+     {
+      "tag": "2:14-2:42",
+      "lines": [
+       "Mmm, let it go",
+       "Mmm, let it flow"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, male ad-libs",
+      "lines": []
+     },
+     {
+      "tag": "2:42-3:14",
+      "lines": [
+       "Everything changes, the river, the light",
+       "Nothing stays still in the palm of the night",
+       "Hold it like water, then open your hand",
+       "Impermanent, love, and I finally understand"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "final temple bell, long resonance fades",
+      "lines": []
+     },
+     {
+      "tag": "3:14-3:30",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/법고-사이퍼-dharma-drum-cypher/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "My Mother's Rice Bowl (어머니의 밥그릇, 화청 플로우)",
+    "file": "05_my_mothers_rice_bowl.mp3",
+    "src": "/mnt/external/suno-playlist/input/DHARMA_DRUM_CYPHER/tracks/05_my_mothers_rice_bowl.mp3",
+    "ms": 161784,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "janggu and gong set the five-beat cycle, haegeum line",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "lead rap, storytelling",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:46",
+      "lines": [
+       "She used to give me the top of the rice",
+       "The warm white part and she'd say it twice",
+       "Eat, my boy, you got school today",
+       "She ate the burnt crust and she'd look away",
+       "Ten thousand mornings with her hands in the cold",
+       "Wrapping my lunch in a cloth to hold",
+       "I never noticed, I was too young",
+       "Now it's a weight on the tip of my tongue"
+      ]
+     },
+     {
+      "tag": "Refrain",
+      "lines": []
+     },
+     {
+      "tag": "lead calls, group answers",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:12",
+      "lines": [
+       "Who fed you first",
+       "Mother did",
+       "Who stayed awake",
+       "Mother did",
+       "Who gave the best",
+       "And kept it hid",
+       "Mother did, mother did"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "lead rap",
+      "lines": []
+     },
+     {
+      "tag": "1:12-1:42",
+      "lines": [
+       "Old songs at the temple told this tale",
+       "How a mother's love is a mountain scale",
+       "Carried you inside through a long nine moons",
+       "Sang you to sleep with the oldest tunes",
+       "Wiped what you spilled and forgave what you said",
+       "Gave you her coat and went cold instead",
+       "I'm forty now and I finally see",
+       "Every grain in my life she planted in me"
+      ]
+     },
+     {
+      "tag": "Refrain",
+      "lines": []
+     },
+     {
+      "tag": "lead calls, group answers",
+      "lines": []
+     },
+     {
+      "tag": "1:42-2:08",
+      "lines": [
+       "Who fed you first",
+       "Mother did",
+       "Who stayed awake",
+       "Mother did",
+       "Who gave the best",
+       "And kept it hid",
+       "Mother did, mother did"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "haegeum solo over gong, lead spoken softly",
+      "lines": []
+     },
+     {
+      "tag": "2:08-2:38",
+      "lines": [
+       "So I drove four hours on a holiday road",
+       "Cooked her the rice in a brand new bowl",
+       "Gave her the top, the warm white part",
+       "She laughed and she cried and she held my heart"
+      ]
+     },
+     {
+      "tag": "Refrain",
+      "lines": []
+     },
+     {
+      "tag": "full group, drums return",
+      "lines": []
+     },
+     {
+      "tag": "2:38-3:24",
+      "lines": [
+       "Who fed you first",
+       "Mother did",
+       "Who stayed awake",
+       "Mother did",
+       "Now who gives back",
+       "Before it's hid",
+       "I will, I will"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "five-beat drum cycle slows, final gong",
+      "lines": []
+     },
+     {
+      "tag": "3:24-3:36",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/법고-사이퍼-dharma-drum-cypher/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "Burn It Like Incense (향처럼 태워 보내)",
+    "file": "06_burn_it_like_incense.mp3",
+    "src": "/mnt/external/suno-playlist/input/DHARMA_DRUM_CYPHER/tracks/06_burn_it_like_incense.mp3",
+    "ms": 156696,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "gayageum loop, handbell, soft drum",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, measured",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:44",
+      "lines": [
+       "Somebody cut me off on the bridge today",
+       "Hand on the horn and I had words to say",
+       "Held it inside like a coal in my coat",
+       "Burned all day, it was stuck in my throat",
+       "Got to the room and I lit a stick",
+       "Watched how the smoke didn't hurry or flick",
+       "Rose up slow and it curled and it went",
+       "That's what I'm learning, that's what it meant"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "sung, female chorus answers",
+      "lines": []
+     },
+     {
+      "tag": "0:44-1:10",
+      "lines": [
+       "Burn it like incense, slow and away",
+       "Let the smoke carry the words I won't say",
+       "Burn it like incense, leave only the scent",
+       "Anger goes up and the heart stays content"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap",
+      "lines": []
+     },
+     {
+      "tag": "1:10-1:40",
+      "lines": [
+       "Old friend lied and I kept the receipt",
+       "Played it on loop like a song on repeat",
+       "Thought I was holding him, holding him down",
+       "Truth is the rope only tied me around",
+       "Forgive isn't saying that what he did's fine",
+       "It's taking my hand off the burn of the line",
+       "Ash in the bowl and the room's getting clear",
+       "Breath in my chest and I'm actually here"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "sung, female chorus answers",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:06",
+      "lines": [
+       "Burn it like incense, slow and away",
+       "Let the smoke carry the words I won't say",
+       "Burn it like incense, leave only the scent",
+       "Anger goes up and the heart stays content"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "drums out, gayageum and bell, rap whispered",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:32",
+      "lines": [
+       "Light it",
+       "Watch it",
+       "Let it",
+       "Lift"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "full, cymbals shimmer",
+      "lines": []
+     },
+     {
+      "tag": "2:32-3:08",
+      "lines": [
+       "Burn it like incense, slow and away",
+       "Let the smoke carry the words I won't say",
+       "Burn it like incense, leave only the scent",
+       "Anger goes up and the heart stays content"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "gayageum loop alone, handbell",
+      "lines": []
+     },
+     {
+      "tag": "3:08-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/법고-사이퍼-dharma-drum-cypher/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "Bara Cymbal Break (바라 브레이크)",
+    "file": "07_bara_cymbal_break.mp3",
+    "src": "/mnt/external/suno-playlist/input/DHARMA_DRUM_CYPHER/tracks/07_bara_cymbal_break.mp3",
+    "ms": 192936,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/법고-사이퍼-dharma-drum-cypher/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Bell After the Beat (비트가 끝난 뒤의 종소리)",
+    "file": "08_bell_after_the_beat.mp3",
+    "src": "/mnt/external/suno-playlist/input/DHARMA_DRUM_CYPHER/tracks/08_bell_after_the_beat.mp3",
+    "ms": 195888,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "temple bell strike, drone, daegeum",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, calm",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:54",
+      "lines": [
+       "Whole album long I was talking a lot",
+       "Drums in the hall and the fish and the knot",
+       "Mother and incense, the morning, the change",
+       "All of it simple and all of it strange",
+       "Now the beat's thinning, I'm holding the mic",
+       "Wishing you well, every soul, every type",
+       "Even the one who still owes me a call",
+       "May you be easy, may you not fall"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:54-1:20",
+      "lines": [
+       "When the beat is gone, the bell goes on",
+       "Ringing for the ones who are carrying on",
+       "When the drum is done, there's only one",
+       "Wish for everyone, wish for everyone"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:54",
+      "lines": [
+       "Kid on the corner with a bag too big",
+       "Old man selling roasted chestnuts and figs",
+       "Nurse on the night shift, driver on the run",
+       "May you get home before the night is done",
+       "Folks that I like and the folks that I don't",
+       "Same little heart and the same little hope",
+       "Bell doesn't ask who deserves it to ring",
+       "It goes for the hill and for every last thing"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, male ad-libs",
+      "lines": []
+     },
+     {
+      "tag": "1:54-2:20",
+      "lines": [
+       "When the beat is gone, the bell goes on",
+       "Ringing for the ones who are carrying on",
+       "When the drum is done, there's only one",
+       "Wish for everyone, wish for everyone"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "beat drops away, drone and daegeum",
+      "lines": []
+     },
+     {
+      "tag": "2:20-2:48",
+      "lines": [
+       "May you be well",
+       "May you be free",
+       "May you be safe",
+       "You and me"
+      ]
+     },
+     {
+      "tag": "Final Hook",
+      "lines": []
+     },
+     {
+      "tag": "all voices together, then beat fades",
+      "lines": []
+     },
+     {
+      "tag": "2:48-3:24",
+      "lines": [
+       "When the beat is gone, the bell goes on",
+       "Ringing for the ones who are carrying on",
+       "When the drum is done, there's only one",
+       "Wish for everyone, wish for everyone"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "beat gone, only the temple bell rings out",
+      "lines": []
+     },
+     {
+      "tag": "3:24-3:42",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/법고-사이퍼-dharma-drum-cypher/08.mp3"
+   }
+  ],
+  "updated_at": 1796662030,
+  "cover_source": "https://i.ytimg.com/vi/xV7oZUvCjjE/maxresdefault.jpg",
+  "cover_match": 1.0,
+  "cover_how": "album",
+  "total_ms": 1414824,
+  "cover_file": "법고-사이퍼-dharma-drum-cypher.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/법고-사이퍼-dharma-drum-cypher.jpg?v=4c2eeae5"
  },
  {
   "folder": "DISTANT_BELLS",
@@ -56245,6 +58523,779 @@
   "cover_url": "https://audio.yojosuknam.com/cover/나무-메리-크리스마스-2-불교-캐럴-재즈-namu-merry-christmas-2-buddhist-carol-jazz.jpg?v=6b568edb"
  },
  {
+  "folder": "NAMU_MERRY_CHRISTMAS_3",
+  "slug": "나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz",
+  "title": "나무 메리 크리스마스 3 — 불교 캐럴 재즈 (Namu Merry Christmas 3: Buddhist Carol Jazz)",
+  "genre": "Buddhist Jazz × Christmas Carol Jazz (Lofi Jazz / Jazz Hop / Swing / Bossa Nova)",
+  "channel": "Lo-fi & Chill (lofi)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Namu, Third Winter (세 번째 겨울도 나무 아래서)",
+    "file": "01_namu_third_winter.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_3/tracks/01_namu_third_winter.mp3",
+    "ms": 151968,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "sleigh bells, moktak on two and four, vibraphone pickup, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "Three times the snow, three times the pine",
+       "Three times we found it right on time",
+       "Somebody's taller, somebody's slow",
+       "Everyone's here and the kettle's aglow"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals answering",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:08",
+      "lines": [
+       "Namu, namu, third winter round",
+       "Same old tree on the same old ground",
+       "Namu, namu, nothing to chase",
+       "Merry little Christmas in a quiet place"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, group hums",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:34",
+      "lines": [
+       "We stopped keeping score of the gifts and the cost",
+       "Counted the friends and not what we lost",
+       "The bench has a dent where the old folks sit",
+       "Leave it like that, we're fond of it"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals answering",
+      "lines": []
+     },
+     {
+      "tag": "1:34-2:00",
+      "lines": [
+       "Namu, namu, third winter round",
+       "Same old tree on the same old ground",
+       "Namu, namu, nothing to chase",
+       "Merry little Christmas in a quiet place"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "soft, Rhodes and singing bowl only",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:24",
+      "lines": [
+       "One more year folded into the snow",
+       "Light as a breath and we let it go"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full group, sleigh bells return",
+      "lines": []
+     },
+     {
+      "tag": "2:24-3:06",
+      "lines": [
+       "Namu, namu, third winter round",
+       "Same old tree on the same old ground",
+       "Namu, namu, nothing to chase",
+       "Merry little Christmas in a quiet place",
+       "Namu, namu, namu Noel",
+       "Third winter round"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak alone, one soft singing bowl, vinyl fades",
+      "lines": []
+     },
+     {
+      "tag": "3:06-3:22",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "Singing Bowl Bossa (싱잉볼이 보사노바를 만났을 때)",
+    "file": "02_singing_bowl_bossa.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_3/tracks/02_singing_bowl_bossa.mp3",
+    "ms": 188184,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "Fold the Paper for Next Year (포장지는 접어서 내년에)",
+    "file": "03_fold_the_paper_for_next_year.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_3/tracks/03_fold_the_paper_for_next_year.mp3",
+    "ms": 197880,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "clarinet pickup, moktak soft, piano trio",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "baritone crooner",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:46",
+      "lines": [
+       "Ribbon comes off with a patient hand",
+       "No need to tear it, you understand",
+       "Corners unfolding like petals in May",
+       "Some of the joy is the slow give way"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "crooner, warm",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:14",
+      "lines": [
+       "Fold the paper for next year",
+       "Crease it gentle, keep it near",
+       "What we open, we can share",
+       "Fold the paper, leave it there"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "crooner, clarinet answers",
+      "lines": []
+     },
+     {
+      "tag": "1:14-1:42",
+      "lines": [
+       "Grandpa's been using that same golden sheet",
+       "Nine Christmases now and it's still looking neat",
+       "He smiles when it comes back around to his chair",
+       "A gift and a gift wrap, a circle of care"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "crooner, warm",
+      "lines": []
+     },
+     {
+      "tag": "1:42-2:10",
+      "lines": [
+       "Fold the paper for next year",
+       "Crease it gentle, keep it near",
+       "What we open, we can share",
+       "Fold the paper, leave it there"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "piano solo, then crooner softly",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:40",
+      "lines": [
+       "Nothing's wasted, nothing's gone",
+       "Just a pattern passing on"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "crooner, clarinet soars",
+      "lines": []
+     },
+     {
+      "tag": "2:40-3:10",
+      "lines": [
+       "Fold the paper for next year",
+       "Crease it gentle, keep it near",
+       "What we open, we can share",
+       "Fold it slow, the joy's still there"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "clarinet alone, one temple bell ding, vinyl fades",
+      "lines": []
+     },
+     {
+      "tag": "3:10-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "Lotus Lantern, Christmas Star (연등과 성탄 별 사이)",
+    "file": "04_lotus_lantern_christmas_star.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_3/tracks/04_lotus_lantern_christmas_star.mp3",
+    "ms": 222408,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "Cocoa Koan (코코아 한 잔의 화두)",
+    "file": "05_cocoa_koan.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_3/tracks/05_cocoa_koan.mp3",
+    "ms": 187056,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "nylon guitar, moktak bossa tap, alto flute",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, breathy",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "Steam's drawing circles above my cup",
+       "Marshmallow sinking, then floating up",
+       "Teacher once asked me a question so small",
+       "Where does it go when it's not here at all"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, flute answers",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:08",
+      "lines": [
+       "Cocoa koan, sip it slow",
+       "Warm in the hands while the windows snow",
+       "Cocoa koan, don't solve it yet",
+       "Taste the question, no regret"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:34",
+      "lines": [
+       "If the cup cools, is the cocoa still sweet",
+       "If I stop rushing, do I still meet",
+       "The friend at the door with the snow on her hood",
+       "Maybe the answer is just that it's good"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, flute answers",
+      "lines": []
+     },
+     {
+      "tag": "1:34-2:00",
+      "lines": [
+       "Cocoa koan, sip it slow",
+       "Warm in the hands while the windows snow",
+       "Cocoa koan, don't solve it yet",
+       "Taste the question, no regret"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "singing bowl tone, vocal hummed then spoken softly",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:24",
+      "lines": [
+       "Last little drop at the bottom of the mug",
+       "Gone like a secret, warm like a hug"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, guitar and flute together",
+      "lines": []
+     },
+     {
+      "tag": "2:24-3:04",
+      "lines": [
+       "Cocoa koan, sip it slow",
+       "Warm in the hands while the windows snow",
+       "Cocoa koan, don't solve it yet",
+       "Taste the question, no regret"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "flute alone, moktak taps fade, vinyl",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "Mittens for the Little Stone Guardian (동자석에게 벙어리장갑)",
+    "file": "06_mittens_for_the_little_stone_guardian.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_3/tracks/06_mittens_for_the_little_stone_guardian.mp3",
+    "ms": 156504,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "trombone pickup, moktak, piano",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:30",
+      "lines": [
+       "Little stone guardian by the gate",
+       "Snow on your nose and you never complain"
+      ]
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:30-0:44",
+      "lines": [
+       "Hold out your hands, they're as cold as the ground",
+       "Here's a red pair that I knitted and wound"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:44-1:10",
+      "lines": [
+       "Mittens, mittens, warm and red",
+       "One for each hand and a hat for your head",
+       "Smile like you always do, still as can be",
+       "Merry little Christmas from you and me"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:10-1:24",
+      "lines": [
+       "The temple cat's watching, she thinks it's a joke"
+      ]
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:24-1:40",
+      "lines": [
+       "The monk at the window just smiles, never spoke"
+      ]
+     },
+     {
+      "tag": "male vocal",
+      "lines": [
+       "Nobody asked us, nobody paid"
+      ]
+     },
+     {
+      "tag": "female vocal",
+      "lines": [
+       "Some little kindness just wants to be made"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:06",
+      "lines": [
+       "Mittens, mittens, warm and red",
+       "One for each hand and a hat for your head",
+       "Smile like you always do, still as can be",
+       "Merry little Christmas from you and me"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "trombone solo, then duet softly",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:34",
+      "lines": [
+       "Kindness is small and it doesn't need light",
+       "Just a warm pair of hands on a cold winter night"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, handbell shake",
+      "lines": []
+     },
+     {
+      "tag": "2:34-3:10",
+      "lines": [
+       "Mittens, mittens, warm and red",
+       "One for each hand and a hat for your head",
+       "Smile like you always do, still as can be",
+       "Merry little Christmas from you and me"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "trombone and moktak, vinyl fades",
+      "lines": []
+     },
+     {
+      "tag": "3:10-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "Haegeum on a Frosted Window (서리 낀 창에 해금 한 줄)",
+    "file": "07_haegeum_on_a_frosted_window.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_3/tracks/07_haegeum_on_a_frosted_window.mp3",
+    "ms": 212208,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Last Bell, First Snow (제야의 종, 메리 뉴 이어)",
+    "file": "08_last_bell_first_snow.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_3/tracks/08_last_bell_first_snow.mp3",
+    "ms": 206424,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "one deep temple bell strike, piano in 6/8, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, soft",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:50",
+      "lines": [
+       "Midnight is near and the hill is so white",
+       "Lanterns are lit on the last of the night",
+       "Thirty-one days and the year folds away",
+       "Bells in the valley have something to say"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, temple bell on the downbeat",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:18",
+      "lines": [
+       "Last bell, first snow",
+       "Let the old year go",
+       "Ring it low, ring it slow",
+       "Merry new year, namu, oh"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, warm",
+      "lines": []
+     },
+     {
+      "tag": "1:18-1:48",
+      "lines": [
+       "Strangers are standing with cups in their hands",
+       "Counting the strikes like they all understand",
+       "Every sound fading is making some room",
+       "Out of the silence a new day will bloom"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, temple bell on the downbeat",
+      "lines": []
+     },
+     {
+      "tag": "1:48-2:16",
+      "lines": [
+       "Last bell, first snow",
+       "Let the old year go",
+       "Ring it low, ring it slow",
+       "Merry new year, namu, oh"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "slow temple bell strikes, piano alone, then switch to 4/4 swing",
+      "lines": []
+     },
+     {
+      "tag": "2:16-2:46",
+      "lines": [
+       "One, and another, and one more again",
+       "Each one a thank you, a bow to a friend"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full group, 4/4 swing, sleigh bells, temple bell",
+      "lines": []
+     },
+     {
+      "tag": "2:46-3:24",
+      "lines": [
+       "Last bell, first snow",
+       "Let the old year go",
+       "Ring it low, ring it slow",
+       "Merry new year, namu, oh",
+       "Merry new year, merry snow",
+       "Namu, namu, oh"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "final temple bell rings out, sleigh bells fade, vinyl stop",
+      "lines": []
+     },
+     {
+      "tag": "3:24-3:40",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz/08.mp3"
+   }
+  ],
+  "updated_at": 1796662027,
+  "cover_source": "https://i.ytimg.com/vi/-ecLwjioxDk/maxresdefault.jpg",
+  "cover_match": 0.8,
+  "cover_how": "album",
+  "total_ms": 1522632,
+  "cover_file": "나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz.jpg?v=76996241"
+ },
+ {
   "folder": "NEON_HANJUNG",
   "slug": "neon-hanjung-네온-한중",
   "title": "NEON HANJUNG (네온 한중)",
@@ -69857,9 +72908,9 @@
    }
   ],
   "updated_at": 1796361877,
-  "cover_source": "",
-  "cover_match": 0.0,
-  "cover_how": "",
+  "cover_source": "https://i.ytimg.com/vi/CXy4zwY9OFE/maxresdefault.jpg",
+  "cover_match": 1.0,
+  "cover_how": "album",
   "total_ms": 1997016,
   "cover_file": "롤라장-1987-roller-rink-1987.jpg",
   "cover_url": "https://audio.yojosuknam.com/cover/롤라장-1987-roller-rink-1987.jpg?v=f863e7c1"
@@ -72375,6 +75426,1066 @@
   "total_ms": 1312704,
   "cover_file": "second-light.jpg",
   "cover_url": "https://audio.yojosuknam.com/cover/second-light.jpg?v=722c3be1"
+ },
+ {
+  "folder": "SECOND_TAPE_1993",
+  "slug": "1993-여름-두-번째-테이프-second-tape-summer-1993",
+  "title": "1993 여름, 두 번째 테이프 (Second Tape, Summer 1993)",
+  "genre": "1993 한국 가요 시대 사운드 (랩 인트로·국악×하드록 랩 댄스·뉴잭스윙·랩 메탈·색소폰 발라드·하드코어 힙합·미디엄 록 앤섬·뉴잭스윙 연주판)",
+  "channel": "쉬어가는 감성 음악 (gamseong)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Yo! 두 번째 테이프",
+    "file": "01_yo_second_tape.mp3",
+    "src": "/mnt/external/suno-playlist/input/SECOND_TAPE_1993/tracks/01_yo_second_tape.mp3",
+    "ms": 24888,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "cassette click, rewind, play",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:06",
+      "lines": []
+     },
+     {
+      "tag": "Rap",
+      "lines": []
+     },
+     {
+      "tag": "three male rappers trading",
+      "lines": []
+     },
+     {
+      "tag": "0:06-0:46",
+      "lines": [
+       "Yo, check it, 테이프 돌아가",
+       "두 번째 판이야 볼륨 올려",
+       "작년 여름 그 소년들",
+       "더 크게 왔어 다 비켜",
+       "Yo, 하나 둘 셋",
+       "준비됐으면 소리 질러",
+       "Second tape, summer ninety-three",
+       "Let's go"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "scratch, crowd yell, tape stop",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:06",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1993-여름-두-번째-테이프-second-tape-summer-1993/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "이러나 저러나",
+    "file": "02_ireona_jeoreona.mp3",
+    "src": "/mnt/external/suno-playlist/input/SECOND_TAPE_1993/tracks/02_ireona_jeoreona.mp3",
+    "ms": 193056,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "taepyeongso solo, samul nori kicks in, guitar riff",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:50",
+      "lines": [
+       "너는 망설이고 나는 기다려",
+       "같은 자리 몇 번째 여름",
+       "엄마는 반대 친구는 웃어",
+       "그래서 뭐 상관없잖아",
+       "Yo, 고민은 그만",
+       "손잡으면 길이 돼"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male tenor",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:04",
+      "lines": [
+       "돌고 돌아도 결국",
+       "너한테로 오는걸"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "tenor + group shouts, taepyeongso",
+      "lines": []
+     },
+     {
+      "tag": "1:04-1:30",
+      "lines": [
+       "이러나 저러나 너야",
+       "이래도 저래도 나야",
+       "이러나 저러나 가자",
+       "둘이서 저 멀리"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap",
+      "lines": []
+     },
+     {
+      "tag": "1:30-2:00",
+      "lines": [
+       "남들 말은 바람 소리",
+       "흘려보내 귀 막고",
+       "꽹과리처럼 쨍하게",
+       "내 마음 울리는 너",
+       "Hey, 대답해 봐",
+       "오늘 밤 아니면 언제"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male tenor",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:14",
+      "lines": [
+       "돌고 돌아도 결국",
+       "너한테로 오는걸"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "tenor + group shouts, taepyeongso",
+      "lines": []
+     },
+     {
+      "tag": "2:14-2:40",
+      "lines": [
+       "이러나 저러나 너야",
+       "이래도 저래도 나야",
+       "이러나 저러나 가자",
+       "둘이서 저 멀리"
+      ]
+     },
+     {
+      "tag": "Guitar Solo",
+      "lines": []
+     },
+     {
+      "tag": "long melodic hard rock guitar solo, taepyeongso answers",
+      "lines": []
+     },
+     {
+      "tag": "2:40-3:20",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, samul nori, group shouts",
+      "lines": []
+     },
+     {
+      "tag": "3:20-3:56",
+      "lines": [
+       "이러나 저러나 너야",
+       "이래도 저래도 나야",
+       "이러나 저러나 가자",
+       "둘이서 저 멀리, 저 멀리"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "taepyeongso last phrase, gong",
+      "lines": []
+     },
+     {
+      "tag": "3:56-4:04",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1993-여름-두-번째-테이프-second-tape-summer-1993/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "카세트 B면",
+    "file": "03_cassette_b_side.mp3",
+    "src": "/mnt/external/suno-playlist/input/SECOND_TAPE_1993/tracks/03_cassette_b_side.mp3",
+    "ms": 147696,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "orchestra hit, new jack swing groove, yeah",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:44",
+      "lines": [
+       "네가 녹음해 준 테이프",
+       "A면은 다 아는 노래",
+       "B면 끝에 몰래 남긴",
+       "네 목소리 몇 마디"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:44-0:58",
+      "lines": [
+       "되감기 버튼 누르면",
+       "그 여름이 또 와"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, group answers",
+      "lines": []
+     },
+     {
+      "tag": "0:58-1:26",
+      "lines": [
+       "카세트 B면 끝에 숨은",
+       "우리만의 노래",
+       "늘어지도록 돌려 들어도",
+       "아직 네 웃음소리"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap",
+      "lines": []
+     },
+     {
+      "tag": "1:26-1:56",
+      "lines": [
+       "연필로 감던 테이프",
+       "늘어지면 어쩌나 했지",
+       "버스 맨 뒷자리 이어폰",
+       "한쪽씩 나눠 꽂고",
+       "Come on, 그날의 햇빛",
+       "창문 틈으로 반짝"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:10",
+      "lines": [
+       "되감기 버튼 누르면",
+       "그 여름이 또 와"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, group answers",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:38",
+      "lines": [
+       "카세트 B면 끝에 숨은",
+       "우리만의 노래",
+       "늘어지도록 돌려 들어도",
+       "아직 네 웃음소리"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "synth brass, dance break",
+      "lines": []
+     },
+     {
+      "tag": "2:38-3:02",
+      "lines": [
+       "Rewind, play",
+       "Rewind, play"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key lift, full group",
+      "lines": []
+     },
+     {
+      "tag": "3:02-3:34",
+      "lines": [
+       "카세트 B면 끝에 숨은",
+       "우리만의 노래",
+       "늘어지도록 돌려 들어도",
+       "아직 네 웃음소리, yeah"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "tape stop sound",
+      "lines": []
+     },
+     {
+      "tag": "3:34-3:44",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1993-여름-두-번째-테이프-second-tape-summer-1993/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "회색 늪",
+    "file": "04_gray_swamp.mp3",
+    "src": "/mnt/external/suno-playlist/input/SECOND_TAPE_1993/tracks/04_gray_swamp.mp3",
+    "ms": 154224,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "industrial clang, heavy riff",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, controlled shouting",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:48",
+      "lines": [
+       "회색 빌딩 숲 사이",
+       "고개 숙인 어깨들",
+       "출근길 지하철 칸",
+       "숨 쉴 틈 하나 없어",
+       "꿈 얘기 꺼내면",
+       "철 좀 들라 하지"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gang chant",
+      "lines": []
+     },
+     {
+      "tag": "0:48-1:14",
+      "lines": [
+       "빠져든다 회색 늪",
+       "발버둥 쳐도 더 깊이",
+       "빠져든다 회색 늪",
+       "누가 손 좀 잡아 줘"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap, faster",
+      "lines": []
+     },
+     {
+      "tag": "1:14-1:44",
+      "lines": [
+       "숫자만 세는 어른들",
+       "성적표 월급 통장",
+       "웃음은 어디 갔나",
+       "거울 속 낯선 얼굴",
+       "Wake up, wake up",
+       "아직 늦지 않았어"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gang chant",
+      "lines": []
+     },
+     {
+      "tag": "1:44-2:10",
+      "lines": [
+       "빠져든다 회색 늪",
+       "발버둥 쳐도 더 깊이",
+       "빠져든다 회색 늪",
+       "누가 손 좀 잡아 줘"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "guitar drops, whispered rap",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:36",
+      "lines": [
+       "가만히 있으면 잠겨",
+       "그러니까 움직여",
+       "옆 사람 손을 잡고",
+       "같이 걸어 나와"
+      ]
+     },
+     {
+      "tag": "Guitar Solo",
+      "lines": []
+     },
+     {
+      "tag": "screaming guitar solo, double kick",
+      "lines": []
+     },
+     {
+      "tag": "2:36-3:00",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gang chant, full",
+      "lines": []
+     },
+     {
+      "tag": "3:00-3:24",
+      "lines": [
+       "빠져나와 회색 늪",
+       "서로 손을 잡고서",
+       "빠져나와 회색 늪",
+       "우리 같이 살아"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "last heavy chord, feedback",
+      "lines": []
+     },
+     {
+      "tag": "3:24-3:30",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1993-여름-두-번째-테이프-second-tape-summer-1993/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "너에게 486",
+    "file": "05_to_you_486.mp3",
+    "src": "/mnt/external/suno-playlist/input/SECOND_TAPE_1993/tracks/05_to_you_486.mp3",
+    "ms": 218808,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "alto saxophone solo, electric piano",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:24",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male tenor, tender",
+      "lines": []
+     },
+     {
+      "tag": "0:24-0:56",
+      "lines": [
+       "공중전화 앞에 서서",
+       "동전 두 개 쥔 손",
+       "삐삐 번호 누르는데",
+       "자꾸 손이 떨려"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "strings enter",
+      "lines": []
+     },
+     {
+      "tag": "0:56-1:12",
+      "lines": [
+       "말로는 못 할 것 같아서",
+       "숫자로 대신해"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "falsetto lift",
+      "lines": []
+     },
+     {
+      "tag": "1:12-1:42",
+      "lines": [
+       "너에게 사 팔 육",
+       "세 글자 숫자 셋",
+       "알아볼까 몰라",
+       "오늘 밤에도 486"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male tenor",
+      "lines": []
+     },
+     {
+      "tag": "1:42-2:12",
+      "lines": [
+       "음성 사서함 속에",
+       "남긴 노래 한 소절",
+       "몇 번이고 다시 들어",
+       "네 숨소리까지"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "strings swell",
+      "lines": []
+     },
+     {
+      "tag": "2:12-2:28",
+      "lines": [
+       "말로는 못 할 것 같아서",
+       "숫자로 대신해"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "falsetto lift",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:58",
+      "lines": [
+       "너에게 사 팔 육",
+       "세 글자 숫자 셋",
+       "알아볼까 몰라",
+       "오늘 밤에도 486"
+      ]
+     },
+     {
+      "tag": "Sax Solo",
+      "lines": []
+     },
+     {
+      "tag": "saxophone solo, full band",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:28",
+      "lines": []
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "male tenor, soft",
+      "lines": []
+     },
+     {
+      "tag": "3:28-3:52",
+      "lines": [
+       "사랑해 그 세 글자",
+       "너에게 486"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1993-여름-두-번째-테이프-second-tape-summer-1993/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "나는 누구냐고",
+    "file": "06_who_am_i_asking.mp3",
+    "src": "/mnt/external/suno-playlist/input/SECOND_TAPE_1993/tracks/06_who_am_i_asking.mp3",
+    "ms": 110688,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "scratch, drum break",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": [
+       "Who am I, who am I"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "rapper one",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:46",
+      "lines": [
+       "거울 앞에 선 열아홉",
+       "교복 벗은 첫 여름",
+       "엄마 아들 누구 친구",
+       "그 말고 나는 뭔데",
+       "남들 정한 이름표",
+       "떼 보니까 텅 비어"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "chanted, scratches",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:08",
+      "lines": [
+       "나는 누구냐고",
+       "묻고 또 물어",
+       "대답 없는 거울",
+       "그래도 물어"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "rapper two",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:40",
+      "lines": [
+       "좋아하는 게 뭐냐면",
+       "음악 그거 하나",
+       "남들은 딴따라래",
+       "그래 그게 나야",
+       "밤새 가사 쓰다 보면",
+       "조금씩 보여 내 얼굴"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "chanted, scratches",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:02",
+      "lines": [
+       "나는 누구냐고",
+       "묻고 또 물어",
+       "대답 없는 거울",
+       "그래도 물어"
+      ]
+     },
+     {
+      "tag": "Verse 3",
+      "lines": []
+     },
+     {
+      "tag": "rapper three",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:34",
+      "lines": [
+       "틀려도 괜찮아",
+       "지워도 또 써",
+       "답은 정해진 게 아냐",
+       "걸어가며 찾는 거지",
+       "Yo, 오늘의 나는",
+       "어제보다 조금 더 나"
+      ]
+     },
+     {
+      "tag": "Hook",
+      "lines": []
+     },
+     {
+      "tag": "all three, chanted",
+      "lines": []
+     },
+     {
+      "tag": "2:34-3:06",
+      "lines": [
+       "나는 누구냐고",
+       "묻고 또 물어",
+       "대답 없는 거울",
+       "이젠 웃으며 물어"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "drum break, scratch out",
+      "lines": []
+     },
+     {
+      "tag": "3:06-3:36",
+      "lines": [
+       "Who am I",
+       "That's me"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1993-여름-두-번째-테이프-second-tape-summer-1993/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "불꽃놀이가 끝나면",
+    "file": "07_when_the_fireworks_end.mp3",
+    "src": "/mnt/external/suno-playlist/input/SECOND_TAPE_1993/tracks/07_when_the_fireworks_end.mp3",
+    "ms": 172320,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "firework whistle and boom, guitar riff, crowd clap",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:50",
+      "lines": [
+       "모래 위에 둘러앉은",
+       "우리 여름의 마지막 밤",
+       "파도 소리 사이로",
+       "누군가 기타를 쳐"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "building",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:06",
+      "lines": [
+       "하늘에 꽃이 피면",
+       "소원 하나씩 빌자"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "big group singalong",
+      "lines": []
+     },
+     {
+      "tag": "1:06-1:36",
+      "lines": [
+       "불꽃놀이가 끝나면",
+       "우린 각자의 길로",
+       "그래도 잊지 마",
+       "오늘 이 밤 이 노래"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "short male rap, then vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:36-2:08",
+      "lines": [
+       "내일이면 버스 타고",
+       "다 흩어질 친구들",
+       "연락처 적은 손등",
+       "지워질까 봐 꽉 쥐어",
+       "Yeah, 언젠가 다시",
+       "이 바다에서 만나"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "building",
+      "lines": []
+     },
+     {
+      "tag": "2:08-2:24",
+      "lines": [
+       "하늘에 꽃이 피면",
+       "소원 하나씩 빌자"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "big group singalong",
+      "lines": []
+     },
+     {
+      "tag": "2:24-2:54",
+      "lines": [
+       "불꽃놀이가 끝나면",
+       "우린 각자의 길로",
+       "그래도 잊지 마",
+       "오늘 이 밤 이 노래"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "guitar and crowd claps only",
+      "lines": []
+     },
+     {
+      "tag": "2:54-3:18",
+      "lines": [
+       "고마웠어 이 여름",
+       "고마웠어 너희들"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full crowd, fireworks",
+      "lines": []
+     },
+     {
+      "tag": "3:18-3:56",
+      "lines": [
+       "불꽃놀이가 끝나면",
+       "우린 각자의 길로",
+       "그래도 잊지 마",
+       "오늘 이 밤 이 노래",
+       "라라라 이 노래"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "last firework, waves",
+      "lines": []
+     },
+     {
+      "tag": "3:56-4:04",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1993-여름-두-번째-테이프-second-tape-summer-1993/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "카세트 B면 (Instrumental)",
+    "file": "08_cassette_b_side_instrumental.mp3",
+    "src": "/mnt/external/suno-playlist/input/SECOND_TAPE_1993/tracks/08_cassette_b_side_instrumental.mp3",
+    "ms": 203544,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/1993-여름-두-번째-테이프-second-tape-summer-1993/08.mp3"
+   }
+  ],
+  "updated_at": 1796662029,
+  "cover_source": "https://i.ytimg.com/vi/t67bJX8PoNI/maxresdefault.jpg",
+  "cover_match": 1.0,
+  "cover_how": "album",
+  "total_ms": 1225224,
+  "cover_file": "1993-여름-두-번째-테이프-second-tape-summer-1993.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/1993-여름-두-번째-테이프-second-tape-summer-1993.jpg?v=69d316c2"
  },
  {
   "folder": "SEVENTH_YEAR",
@@ -79480,6 +83591,1426 @@
   "cover_url": "https://audio.yojosuknam.com/cover/sparrow-and-lily.jpg?v=a3cc663a"
  },
  {
+  "folder": "STAGE_OF_THE_YEAR",
+  "slug": "올해의-무대-stage-of-the-year",
+  "title": "올해의 무대 (Stage of the Year)",
+  "genre": "K-Pop (오프닝 앤섬·미니멀 힙합·걸그룹 신스팝·디바 R&B 발라드·밴드 팝록·2010s 빅룸 힙합·다크 퍼포먼스·팬송)",
+  "channel": "굳이 송 (gudi) — 12-08 사용자 지시로 miso → gudi 이동",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Red Carpet Countdown (레드카펫 카운트다운)",
+    "file": "01_red_carpet_countdown.mp3",
+    "src": "/mnt/external/suno-playlist/input/STAGE_OF_THE_YEAR/tracks/01_red_carpet_countdown.mp3",
+    "ms": 144192,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "crowd cheer, drumline",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": [
+       "Ten, nine, eight, lights on",
+       "Red carpet, here we go"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:36",
+      "lines": [
+       "한 해를 버텨 온 발끝",
+       "드레스 끝자락 위로 불빛",
+       "대기실 거울 앞 떨린 손",
+       "숨 한 번 고르고 나가는 길"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:36-0:52",
+      "lines": [
+       "카메라 빨간불 켜지면",
+       "우린 다른 사람이 돼",
+       "심장 소리 크게 울려",
+       "Can you hear it, can you feel it"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group chant, big",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:18",
+      "lines": [
+       "Red carpet countdown",
+       "Three, two, one, now",
+       "Everybody scream it loud",
+       "This is our night, our crowd"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, then male rap",
+      "lines": []
+     },
+     {
+      "tag": "1:18-1:42",
+      "lines": [
+       "작년엔 객석 맨 끝 줄",
+       "올해는 무대 한가운데",
+       "똑같은 노래 따라 부르던",
+       "네가 거기 있어서 괜찮아"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:42-1:58",
+      "lines": [
+       "카메라 빨간불 켜지면",
+       "우린 다른 사람이 돼",
+       "Can you hear it, can you feel it"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group chant, big",
+      "lines": []
+     },
+     {
+      "tag": "1:58-2:24",
+      "lines": [
+       "Red carpet countdown",
+       "Three, two, one, now",
+       "Everybody scream it loud",
+       "This is our night, our crowd"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "drumline breakdown, crowd claps",
+      "lines": []
+     },
+     {
+      "tag": "2:24-2:44",
+      "lines": [
+       "Hands up, 하나 둘",
+       "Lights up, 셋 넷",
+       "One more year, 다시 또"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full group and brass",
+      "lines": []
+     },
+     {
+      "tag": "2:44-3:12",
+      "lines": [
+       "Red carpet countdown",
+       "Three, two, one, now",
+       "Everybody scream it loud",
+       "This is our night, our crowd"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "crowd cheer, brass hit",
+      "lines": []
+     },
+     {
+      "tag": "3:12-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/올해의-무대-stage-of-the-year/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "Unfiltered (필터 없이)",
+    "file": "02_unfiltered.mp3",
+    "src": "/mnt/external/suno-playlist/input/STAGE_OF_THE_YEAR/tracks/02_unfiltered.mp3",
+    "ms": 96264,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "beat drops in, deadpan chant",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": [
+       "Unfiltered, unfiltered",
+       "No edit, no cut"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, member A",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:28",
+      "lines": [
+       "보정 앱은 지웠지",
+       "흔들린 사진 그대로가 좋아",
+       "연습실 바닥 위 땀자국",
+       "그게 우리 프로필이야"
+      ]
+     },
+     {
+      "tag": "Verse 1 continued",
+      "lines": []
+     },
+     {
+      "tag": "male rap, member B",
+      "lines": []
+     },
+     {
+      "tag": "0:28-0:44",
+      "lines": [
+       "누가 뭐래도 우린 크루",
+       "같이 만든 비트 위",
+       "가사도 춤도 우리 손",
+       "대충 같아? 다 계산이야"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gang vocals, deadpan",
+      "lines": []
+     },
+     {
+      "tag": "0:44-1:08",
+      "lines": [
+       "Unfiltered, unfiltered",
+       "Real on real, no cover",
+       "Unfiltered, unfiltered",
+       "Raw like this, forever"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap, member C, beat stops on 멈춰",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:32",
+      "lines": [
+       "처음 무대 실수한 날",
+       "웃음 터진 채로 끝까지 갔지",
+       "그 영상이 돌고 돌아",
+       "이젠 그게 우리 시그니처",
+       "멈춰, 다시, 하나 둘"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "half-sung melody",
+      "lines": []
+     },
+     {
+      "tag": "1:32-1:48",
+      "lines": [
+       "꾸미지 않아도 빛나",
+       "그냥 우리라서",
+       "Yeah, that's enough"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gang vocals, deadpan",
+      "lines": []
+     },
+     {
+      "tag": "1:48-2:12",
+      "lines": [
+       "Unfiltered, unfiltered",
+       "Real on real, no cover",
+       "Unfiltered, unfiltered",
+       "Raw like this, forever"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "beat drops out, finger snaps, members whisper",
+      "lines": []
+     },
+     {
+      "tag": "2:12-2:36",
+      "lines": [
+       "상 받으면 뭐라고 할까",
+       "엄마 고마워, 형들 고마워",
+       "그리고 여기 너"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full beat, gang shouts",
+      "lines": []
+     },
+     {
+      "tag": "2:36-3:06",
+      "lines": [
+       "Unfiltered, unfiltered",
+       "Real on real, no cover",
+       "Unfiltered, unfiltered",
+       "Raw like this, forever"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "beat stops, one deadpan word",
+      "lines": []
+     },
+     {
+      "tag": "3:06-3:16",
+      "lines": [
+       "Cut"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/올해의-무대-stage-of-the-year/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "Glitter Alarm (반짝 알람)",
+    "file": "03_glitter_alarm.mp3",
+    "src": "/mnt/external/suno-playlist/input/STAGE_OF_THE_YEAR/tracks/03_glitter_alarm.mp3",
+    "ms": 94320,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "alarm synth ringing, chant",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": [
+       "Ring ring, glitter alarm",
+       "Wake up, wake up, it's on"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, quick",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:36",
+      "lines": [
+       "아침부터 두근두근",
+       "거울 속 반짝 하이라이트",
+       "리본 하나 더 묶고",
+       "신발 끈은 두 번 꽉"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "sweet head voice",
+      "lines": []
+     },
+     {
+      "tag": "0:36-0:52",
+      "lines": [
+       "오늘따라 왜 이렇게",
+       "모든 게 다 빛나 보여",
+       "Tick tock, tick tock",
+       "준비됐어 now"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:16",
+      "lines": [
+       "Glitter alarm, ring ring",
+       "Shake it up, everything",
+       "Glitter alarm, ding ding",
+       "Brighter than anything"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, whisper ad-libs",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:40",
+      "lines": [
+       "무대 뒤 언니들 한마디",
+       "틀려도 웃으면 된대",
+       "반짝이는 건 의상 말고",
+       "너랑 나 눈빛이래"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "sweet head voice",
+      "lines": []
+     },
+     {
+      "tag": "1:40-1:56",
+      "lines": [
+       "오늘따라 왜 이렇게",
+       "모든 게 다 빛나 보여",
+       "Tick tock, now"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:20",
+      "lines": [
+       "Glitter alarm, ring ring",
+       "Shake it up, everything",
+       "Glitter alarm, ding ding",
+       "Brighter than anything"
+      ]
+     },
+     {
+      "tag": "Dance Break",
+      "lines": []
+     },
+     {
+      "tag": "alarm synth, claps, chant",
+      "lines": []
+     },
+     {
+      "tag": "2:20-2:40",
+      "lines": [
+       "Snooze? No way",
+       "Up, up, all day"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals, ad-libs",
+      "lines": []
+     },
+     {
+      "tag": "2:40-3:04",
+      "lines": [
+       "Glitter alarm, ring ring",
+       "Shake it up, everything",
+       "Glitter alarm, ding ding",
+       "Brighter than anything"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "alarm click off",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:12",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/올해의-무대-stage-of-the-year/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "Goodbye in Gold (금빛 안녕)",
+    "file": "04_goodbye_in_gold.mp3",
+    "src": "/mnt/external/suno-playlist/input/STAGE_OF_THE_YEAR/tracks/04_goodbye_in_gold.mp3",
+    "ms": 218712,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "solo piano, breath",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": [
+       "Goodbye in gold"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, husky, low",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:46",
+      "lines": [
+       "마지막 인사는 웃으며",
+       "금빛 드레스 그대로",
+       "떨리는 손끝 감추고",
+       "천천히 고개를 들어"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "strings enter",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:02",
+      "lines": [
+       "울어도 괜찮아",
+       "오늘만큼은",
+       "빛나게 보내 줄게"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "controlled power",
+      "lines": []
+     },
+     {
+      "tag": "1:02-1:32",
+      "lines": [
+       "Goodbye in gold",
+       "Let the curtain fall slow",
+       "I gave you all of my glow",
+       "Now I'm letting you go"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, trap hats and sub bass enter",
+      "lines": []
+     },
+     {
+      "tag": "1:32-2:02",
+      "lines": [
+       "네가 준 꽃다발 한 아름",
+       "대기실 구석에 두고",
+       "노래가 끝나는 그 순간",
+       "너도 나도 자유롭게"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "strings swell",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:18",
+      "lines": [
+       "울어도 괜찮아",
+       "오늘만큼은",
+       "빛나게 보내 줄게"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "controlled power, choir",
+      "lines": []
+     },
+     {
+      "tag": "2:18-2:48",
+      "lines": [
+       "Goodbye in gold",
+       "Let the curtain fall slow",
+       "I gave you all of my glow",
+       "Now I'm letting you go"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "piano only, breathy",
+      "lines": []
+     },
+     {
+      "tag": "2:48-3:08",
+      "lines": [
+       "안녕은 끝이 아니야",
+       "다음 무대의 첫 장"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full choir and strings, melismatic ad-libs",
+      "lines": []
+     },
+     {
+      "tag": "3:08-3:36",
+      "lines": [
+       "Goodbye in gold",
+       "Let the curtain fall slow",
+       "I gave you all of my glow",
+       "Now I'm letting you go, oh"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano alone",
+      "lines": []
+     },
+     {
+      "tag": "3:36-3:44",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/올해의-무대-stage-of-the-year/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "Paper Crowns (종이 왕관)",
+    "file": "05_paper_crowns.mp3",
+    "src": "/mnt/external/suno-playlist/input/STAGE_OF_THE_YEAR/tracks/05_paper_crowns.mp3",
+    "ms": 153912,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "guitar riff, gang vocals",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": [
+       "Oh oh oh, paper crowns",
+       "Oh oh oh, we're still young"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:36",
+      "lines": [
+       "옥탑방 합주실 낡은 앰프",
+       "라면 국물 식는 줄도 몰라",
+       "문방구 금종이 오려서",
+       "왕관 쓰고 노래했지"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "organ swell",
+      "lines": []
+     },
+     {
+      "tag": "0:36-0:50",
+      "lines": [
+       "아무도 안 보던 그때",
+       "우린 이미 왕이었어"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "crowd singalong",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:16",
+      "lines": [
+       "Paper crowns on our heads",
+       "Singing loud till the sun is red",
+       "Nobody told us we could",
+       "So we did it 'cause it felt good"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:40",
+      "lines": [
+       "버스 막차 놓친 새벽",
+       "기타 케이스 베고 잠들고",
+       "사인 한 장 처음 해 준 날",
+       "글씨가 삐뚤빼뚤해"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "organ swell",
+      "lines": []
+     },
+     {
+      "tag": "1:40-1:54",
+      "lines": [
+       "지금 이 큰 무대 위",
+       "그 왕관 아직 있어"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "crowd singalong",
+      "lines": []
+     },
+     {
+      "tag": "1:54-2:20",
+      "lines": [
+       "Paper crowns on our heads",
+       "Singing loud till the sun is red",
+       "Nobody told us we could",
+       "So we did it 'cause it felt good"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "drums half-time, guitar feedback swell",
+      "lines": []
+     },
+     {
+      "tag": "2:20-2:44",
+      "lines": [
+       "구겨져도 반짝여",
+       "젖어도 다시 말려",
+       "우리 거니까"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, crowd louder",
+      "lines": []
+     },
+     {
+      "tag": "2:44-3:14",
+      "lines": [
+       "Paper crowns on our heads",
+       "Singing loud till the sun is red",
+       "Nobody told us we could",
+       "So we did it, yeah we did it, oh oh oh"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "last chord ring out, crowd cheer",
+      "lines": []
+     },
+     {
+      "tag": "3:14-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/올해의-무대-stage-of-the-year/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "Remember the Lights (불빛 기억해)",
+    "file": "06_remember_the_lights.mp3",
+    "src": "/mnt/external/suno-playlist/input/STAGE_OF_THE_YEAR/tracks/06_remember_the_lights.mp3",
+    "ms": 182616,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "siren synth, crowd roar",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": [
+       "Do you remember the lights",
+       "Say it louder tonight"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, swagger",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:38",
+      "lines": [
+       "몇 년 만에 같은 무대",
+       "셋이 서니까 꽉 차",
+       "그때 입던 재킷 사이즈",
+       "조금 커졌지 그 정도야",
+       "기다려 준 너의 응원봉",
+       "색깔만은 그대로"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "smooth tenor",
+      "lines": []
+     },
+     {
+      "tag": "0:38-0:54",
+      "lines": [
+       "시간이 흘러도 우리",
+       "노래는 늙지 않아"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "tenor + crowd chant",
+      "lines": []
+     },
+     {
+      "tag": "0:54-1:20",
+      "lines": [
+       "Remember the lights, remember the night",
+       "We were young, we were wild, we were right",
+       "Remember the lights, hold 'em up high",
+       "One more time, one more time"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap, second member",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:46",
+      "lines": [
+       "혼자 걷던 길 위에서",
+       "가끔 혼잣말로 연습해",
+       "그 박자 그 손동작",
+       "몸은 아직 기억하네",
+       "이제 다시 시작이야",
+       "쉬었던 만큼 더 크게"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "smooth tenor",
+      "lines": []
+     },
+     {
+      "tag": "1:46-2:02",
+      "lines": [
+       "시간이 흘러도 우리",
+       "노래는 늙지 않아"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "tenor + crowd chant",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:28",
+      "lines": [
+       "Remember the lights, remember the night",
+       "We were young, we were wild, we were right",
+       "Remember the lights, hold 'em up high",
+       "One more time, one more time"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "third member, bright vocal, then build",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:52",
+      "lines": [
+       "고마워 기다려 줘서",
+       "이번엔 오래 있을게",
+       "Three, two, one"
+      ]
+     },
+     {
+      "tag": "Drop",
+      "lines": []
+     },
+     {
+      "tag": "crowd chant over beat",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:10",
+      "lines": [
+       "Hey, ho, one more time"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full, crowd",
+      "lines": []
+     },
+     {
+      "tag": "3:10-3:24",
+      "lines": [
+       "Remember the lights, hold 'em up high",
+       "One more time, one more time"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "siren fades, crowd",
+      "lines": []
+     },
+     {
+      "tag": "3:24-3:30",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/올해의-무대-stage-of-the-year/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "Formation (대형)",
+    "file": "07_formation.mp3",
+    "src": "/mnt/external/suno-playlist/input/STAGE_OF_THE_YEAR/tracks/07_formation.mp3",
+    "ms": 148128,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "war drums, whistle, chant",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": [
+       "Formation, hold the line",
+       "Formation, on my sign"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male rap, intense",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:36",
+      "lines": [
+       "모래바람 부는 무대",
+       "여덟 개의 발소리 하나",
+       "눈빛 하나로 맞춘 각",
+       "흐트러짐 없이 가자"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "high tenor, powerful",
+      "lines": []
+     },
+     {
+      "tag": "0:36-0:52",
+      "lines": [
+       "숨 한 번 쉬면 시작이야",
+       "멈추지 마 끝까지 가"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "shouted chant, orchestral hits",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:16",
+      "lines": [
+       "Formation, hold the line",
+       "Step by step, right on time",
+       "Formation, side by side",
+       "Nobody falls tonight"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male rap, second member",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:40",
+      "lines": [
+       "천 번의 리허설 그 밤",
+       "거울 앞 무릎은 멍투성이",
+       "틀린 동작 다시 또",
+       "그게 우리 방식이야"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "high tenor, powerful",
+      "lines": []
+     },
+     {
+      "tag": "1:40-1:56",
+      "lines": [
+       "숨 한 번 쉬면 시작이야",
+       "멈추지 마 끝까지 가"
+      ]
+     },
+     {
+      "tag": "Silence",
+      "lines": []
+     },
+     {
+      "tag": "two seconds of silence, one stomp",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:00",
+      "lines": []
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "shouted chant, orchestral hits",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:24",
+      "lines": [
+       "Formation, hold the line",
+       "Step by step, right on time",
+       "Formation, side by side",
+       "Nobody falls tonight"
+      ]
+     },
+     {
+      "tag": "Dance Break",
+      "lines": []
+     },
+     {
+      "tag": "war drums, whistle, strings stabs",
+      "lines": []
+     },
+     {
+      "tag": "2:24-2:50",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full, choir",
+      "lines": []
+     },
+     {
+      "tag": "2:50-3:12",
+      "lines": [
+       "Formation, hold the line",
+       "Nobody falls tonight"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "last drum hit",
+      "lines": []
+     },
+     {
+      "tag": "3:12-3:18",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/올해의-무대-stage-of-the-year/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Encore for You (너에게 앵콜)",
+    "file": "08_encore_for_you.mp3",
+    "src": "/mnt/external/suno-playlist/input/STAGE_OF_THE_YEAR/tracks/08_encore_for_you.mp3",
+    "ms": 148656,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "crowd calling encore, soft piano",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": [
+       "Encore for you",
+       "This one's for you"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, soft",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "조명이 꺼진 줄 알았는데",
+       "아직 네 응원봉이 켜 있어",
+       "목이 다 쉬었는데도",
+       "한 곡만 더 부르고 싶어"
+      ]
+     },
+     {
+      "tag": "Verse 1 continued",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:00",
+      "lines": [
+       "일 년 동안 보낸 편지",
+       "전부 다 읽었어 진짜야",
+       "힘든 날 버틴 이유",
+       "그 바다 같은 불빛이야"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:00-1:28",
+      "lines": [
+       "Encore for you, for you",
+       "Every light in the room",
+       "Encore for you, it's true",
+       "We were singing to you"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "trading lines",
+      "lines": []
+     },
+     {
+      "tag": "1:28-1:56",
+      "lines": [
+       "다음 해에도 여기서",
+       "우리 또 만날 수 있을까",
+       "약속할게 지금처럼",
+       "네 이름 크게 부를게"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:24",
+      "lines": [
+       "Encore for you, for you",
+       "Every light in the room",
+       "Encore for you, it's true",
+       "We were singing to you"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "band drops, crowd sings alone",
+      "lines": []
+     },
+     {
+      "tag": "2:24-2:52",
+      "lines": [
+       "La la la, 고마워",
+       "La la la, 사랑해"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full band and crowd",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:28",
+      "lines": [
+       "Encore for you, for you",
+       "Every light in the room",
+       "Encore for you, it's true",
+       "We were singing to you",
+       "Always singing to you"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "crowd cheer, piano last chord",
+      "lines": []
+     },
+     {
+      "tag": "3:28-3:40",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/올해의-무대-stage-of-the-year/08.mp3"
+   }
+  ],
+  "updated_at": 1796662031,
+  "cover_source": "https://i.ytimg.com/vi/Qq5WP4dqFVA/maxresdefault.jpg",
+  "cover_match": 1.0,
+  "cover_how": "album",
+  "total_ms": 1186800,
+  "cover_file": "올해의-무대-stage-of-the-year.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/올해의-무대-stage-of-the-year.jpg?v=29f43f73"
+ },
+ {
   "folder": "STAR_OVER_HANOK",
   "slug": "한옥-위의-별-star-over-hanok",
   "title": "한옥 위의 별 (Star over Hanok)",
@@ -81941,9 +87472,9 @@
    }
   ],
   "updated_at": 1796361876,
-  "cover_source": "",
-  "cover_match": 0.0,
-  "cover_how": "",
+  "cover_source": "https://i.ytimg.com/vi/Q3vExbP4pKI/maxresdefault.jpg",
+  "cover_match": 0.9,
+  "cover_how": "album",
   "total_ms": 1809024,
   "cover_file": "빈-방석-산사의-명상음악-the-empty-cushion.jpg",
   "cover_url": "https://audio.yojosuknam.com/cover/빈-방석-산사의-명상음악-the-empty-cushion.jpg?v=a3bc8004"

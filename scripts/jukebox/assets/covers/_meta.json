@@ -1122,5 +1122,35 @@
   "src": "/mnt/external/suno-playlist/output/빈_방석_—_산사의_명상음악_(The_Empty_Cushion)_project/thumbnail.png",
   "project": "빈_방석_—_산사의_명상음악_(The_Empty_Cushion)_project",
   "match_score": 1.0
+ },
+ "candlelight-homecoming-촛불-아래-홈커밍": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/Candlelight_Homecoming_(촛불_아래_홈커밍)_project/thumbnail.png",
+  "project": "Candlelight_Homecoming_(촛불_아래_홈커밍)_project",
+  "match_score": 1.0
+ },
+ "법고-사이퍼-dharma-drum-cypher": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/법고_사이퍼_(Dharma_Drum_Cypher)_project/thumbnail.png",
+  "project": "법고_사이퍼_(Dharma_Drum_Cypher)_project",
+  "match_score": 1.0
+ },
+ "나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/나무_메리_크리스마스_3_—_불교_캐럴_재즈_(Namu_Merry_Christmas_3:_Buddhist_Carol_Jazz)_project/thumbnail.png",
+  "project": "나무_메리_크리스마스_3_—_불교_캐럴_재즈_(Namu_Merry_Christmas_3:_Buddhist_Carol_Jazz)_project",
+  "match_score": 1.0
+ },
+ "1993-여름-두-번째-테이프-second-tape-summer-1993": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/1993_여름,_두_번째_테이프_(Second_Tape,_Summer_1993)_project/thumbnail.png",
+  "project": "1993_여름,_두_번째_테이프_(Second_Tape,_Summer_1993)_project",
+  "match_score": 1.0
+ },
+ "올해의-무대-stage-of-the-year": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/올해의_무대_(Stage_of_the_Year)_project/thumbnail.png",
+  "project": "올해의_무대_(Stage_of_the_Year)_project",
+  "match_score": 1.0
  }
 }
