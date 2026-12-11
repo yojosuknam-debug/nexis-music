@@ -65,7 +65,8 @@ def name_keys(title: str) -> set[str]:
 
 def is_released(title: str, channel_hint: str, videos: list[dict]) -> bool:
     keys = name_keys(title)
-    station = station_from_hint(channel_hint)
+    # 'Miso Beats (miso) — 12-08 gudi → miso 이동' 처럼 대시 뒤 메모에 다른 채널명이 있으면 오판한다
+    station = station_from_hint(re.split(r"\s+[—–]\s+", channel_hint, 1)[0])
     for video in videos:
         if station and video.get("genre") != station:
             continue
