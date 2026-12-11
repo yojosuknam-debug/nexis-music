@@ -1152,5 +1152,11 @@
   "src": "/mnt/external/suno-playlist/output/올해의_무대_(Stage_of_the_Year)_project/thumbnail.png",
   "project": "올해의_무대_(Stage_of_the_Year)_project",
   "match_score": 1.0
+ },
+ "다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/다_온다!_판소리_그루브_마당_(Here_They_Come:_Pansori_Groove_Madang)_project/thumbnail.png",
+  "project": "다_온다!_판소리_그루브_마당_(Here_They_Come:_Pansori_Groove_Madang)_project",
+  "match_score": 1.0
  }
 }

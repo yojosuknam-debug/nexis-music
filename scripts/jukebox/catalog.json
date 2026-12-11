@@ -46446,6 +46446,1356 @@
   "cover_url": "https://audio.yojosuknam.com/cover/곁에-오래-있던-것들-long-beside-me.jpg?v=a4539348"
  },
  {
+  "folder": "MADANG_GROOVE",
+  "slug": "다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang",
+  "title": "다 온다! 판소리 그루브 마당 (Here They Come: Pansori Groove Madang)",
+  "genre": "판소리 얼터너티브 팝 (소리꾼 4 + 베이스 2 + 드럼 1 · 미니멀 베이스 그루브·뉴웨이브·디스코 펑크·스윙)",
+  "channel": "Miso Beats (miso) — 12-08 사용자 지시로 gudi → miso 이동",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "멧돼지 내려온다",
+    "file": "01_boar_coming_down.mp3",
+    "src": "/mnt/external/suno-playlist/input/MADANG_GROOVE/tracks/01_boar_coming_down.mp3",
+    "ms": 144984,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "two basses enter one by one, drum kicks in, eolsu shout",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male singer, call",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:44",
+      "lines": [
+       "멧돼지가 내려온다",
+       "뒷산 넘어 내려온다",
+       "도토리 흉년 들었다고",
+       "코를 씰룩 내려온다"
+      ]
+     },
+     {
+      "tag": "Response",
+      "lines": []
+     },
+     {
+      "tag": "three singers answer",
+      "lines": []
+     },
+     {
+      "tag": "0:44-0:58",
+      "lines": [
+       "얼씨구 어디까지",
+       "아파트 단지까지"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "0:58-1:22",
+      "lines": [
+       "내려온다 내려온다",
+       "멧돼지가 내려온다",
+       "분리수거장 지나서",
+       "편의점 앞 내려온다"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female singer, call",
+      "lines": []
+     },
+     {
+      "tag": "1:22-1:50",
+      "lines": [
+       "경비 아저씨 호루라기",
+       "삐익 불어 봐도 소용없고",
+       "배달 오토바이 깜짝 놀라",
+       "치킨 상자 꼭 끌어안네"
+      ]
+     },
+     {
+      "tag": "Response",
+      "lines": []
+     },
+     {
+      "tag": "three singers answer",
+      "lines": []
+     },
+     {
+      "tag": "1:50-2:04",
+      "lines": [
+       "얼씨구 무엇 찾나",
+       "고구마 한 박스"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "2:04-2:28",
+      "lines": [
+       "내려온다 내려온다",
+       "멧돼지가 내려온다",
+       "분리수거장 지나서",
+       "편의점 앞 내려온다"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "basses only, spoken aniri style",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:52",
+      "lines": [
+       "아니 이놈 멧돼지야",
+       "너도 배고파 왔구나",
+       "산에 다시 도토리 심어",
+       "내년엔 거기서 먹어라"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, drums full",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:20",
+      "lines": [
+       "올라간다 올라간다",
+       "멧돼지가 올라간다",
+       "고구마 한 입 물고서",
+       "뒷산으로 올라간다"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "bass riff, eolsu, stop",
+      "lines": []
+     },
+     {
+      "tag": "3:20-3:28",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "토끼 뛴다",
+    "file": "02_rabbit_runs.mp3",
+    "src": "/mnt/external/suno-playlist/input/MADANG_GROOVE/tracks/02_rabbit_runs.mp3",
+    "ms": 123648,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "slap bass run, drums, shout",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": [
+       "뛰어라"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female lead, rapid",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:38",
+      "lines": [
+       "용궁 문을 박차고서",
+       "토끼 한 마리 뛰어간다",
+       "간 내놓으라 하길래",
+       "집에 두고 왔다 했지"
+      ]
+     },
+     {
+      "tag": "Response",
+      "lines": []
+     },
+     {
+      "tag": "group shouts",
+      "lines": []
+     },
+     {
+      "tag": "0:38-0:50",
+      "lines": [
+       "간을 두고 와",
+       "그게 말이 되냐"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:12",
+      "lines": [
+       "토끼 뛴다 토끼 뛴다",
+       "깡충깡충 토끼 뛴다",
+       "자라 등에 업혀 와서",
+       "뒤도 안 보고 토끼 뛴다"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female lead, rapid",
+      "lines": []
+     },
+     {
+      "tag": "1:12-1:38",
+      "lines": [
+       "바닷가에 내리자마자",
+       "모래밭을 박차고서",
+       "용왕님께 전해 주소",
+       "간은 원래 내 거라고"
+      ]
+     },
+     {
+      "tag": "Response",
+      "lines": []
+     },
+     {
+      "tag": "group shouts",
+      "lines": []
+     },
+     {
+      "tag": "1:38-1:50",
+      "lines": [
+       "자라야 미안해",
+       "너도 고생했다"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "1:50-2:12",
+      "lines": [
+       "토끼 뛴다 토끼 뛴다",
+       "깡충깡충 토끼 뛴다",
+       "자라 등에 업혀 와서",
+       "뒤도 안 보고 토끼 뛴다"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "basses trade solo",
+      "lines": []
+     },
+     {
+      "tag": "2:12-2:34",
+      "lines": []
+     },
+     {
+      "tag": "bass breakdown, slap and pedal tone conversation",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, faster",
+      "lines": []
+     },
+     {
+      "tag": "2:34-3:04",
+      "lines": [
+       "토끼 뛴다 토끼 뛴다",
+       "깡충깡충 토끼 뛴다",
+       "꾀 하나로 살았으니",
+       "오늘 저녁 당근 파티"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "one hop sound, stop",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:12",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "제비 온다",
+    "file": "03_swallow_comes.mp3",
+    "src": "/mnt/external/suno-playlist/input/MADANG_GROOVE/tracks/03_swallow_comes.mp3",
+    "ms": 174192,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "walking bass, voice whistle like a swallow",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male singer",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "강남 갔던 제비 한 쌍",
+       "봄바람 타고 돌아온다",
+       "흥보네 집 처마 밑에",
+       "작년 둥지 찾아온다"
+      ]
+     },
+     {
+      "tag": "Verse 1 continued",
+      "lines": []
+     },
+     {
+      "tag": "female singer",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:00",
+      "lines": [
+       "다리 고쳐 준 그 은혜",
+       "잊지 않고 날아오네",
+       "입에 문 게 뭔가 봤더니",
+       "작은 택배 송장 한 장"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "1:00-1:26",
+      "lines": [
+       "제비 온다 제비 온다",
+       "지지배배 제비 온다",
+       "고마운 마음 물고서",
+       "흥보네로 제비 온다"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "duet trading",
+      "lines": []
+     },
+     {
+      "tag": "1:26-1:56",
+      "lines": [
+       "송장 번호 따라가니",
+       "박씨 한 알 들었구나",
+       "마당 한쪽 심어 놓고",
+       "물 한 바가지 주고 나니",
+       "밤새 덩굴 쑥쑥 올라",
+       "지붕 위에 박이 셋"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:22",
+      "lines": [
+       "제비 온다 제비 온다",
+       "지지배배 제비 온다",
+       "고마운 마음 물고서",
+       "흥보네로 제비 온다"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "bass melody, voices whistle",
+      "lines": []
+     },
+     {
+      "tag": "2:22-2:46",
+      "lines": [
+       "착한 일은 돌고 돌아",
+       "봄이 되면 돌아오지"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, drums fuller",
+      "lines": []
+     },
+     {
+      "tag": "2:46-3:16",
+      "lines": [
+       "제비 온다 제비 온다",
+       "지지배배 제비 온다",
+       "고마운 마음 물고서",
+       "우리 집에도 제비 온다"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "swallow whistle, bass tag",
+      "lines": []
+     },
+     {
+      "tag": "3:16-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "박 터진다",
+    "file": "04_gourd_bursts.mp3",
+    "src": "/mnt/external/suno-playlist/input/MADANG_GROOVE/tracks/04_gourd_bursts.mp3",
+    "ms": 75192,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "sawing-like bass rhythm, slow",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male singer, call",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:40",
+      "lines": [
+       "지붕 위에 박 하나",
+       "보름달만 한 박 하나",
+       "흥보 내외 톱을 들고",
+       "마주 앉아 켜는구나"
+      ]
+     },
+     {
+      "tag": "Work Song",
+      "lines": []
+     },
+     {
+      "tag": "call and response, steady",
+      "lines": []
+     },
+     {
+      "tag": "0:40-1:06",
+      "lines": [
+       "당겨라 당겨",
+       "밀어라 밀어",
+       "쓱싹 쓱싹",
+       "한 번 더 쓱싹"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female singer, call",
+      "lines": []
+     },
+     {
+      "tag": "1:06-1:32",
+      "lines": [
+       "첫 번째 박 터지니",
+       "쌀이 쏟아져 산이 되고",
+       "두 번째 박 터지니",
+       "비단 이불 산더미라"
+      ]
+     },
+     {
+      "tag": "Work Song",
+      "lines": []
+     },
+     {
+      "tag": "call and response, faster",
+      "lines": []
+     },
+     {
+      "tag": "1:32-1:54",
+      "lines": [
+       "당겨라 당겨",
+       "밀어라 밀어",
+       "쓱싹 쓱싹",
+       "한 번 더 쓱싹"
+      ]
+     },
+     {
+      "tag": "Build",
+      "lines": []
+     },
+     {
+      "tag": "tempo accelerates, all four overlapping",
+      "lines": []
+     },
+     {
+      "tag": "1:54-2:24",
+      "lines": [
+       "세 번째 박 마지막 박",
+       "뭐가 나올까 두근두근",
+       "빨리빨리 더 빨리",
+       "쓱싹쓱싹 쓱싹쓱싹"
+      ]
+     },
+     {
+      "tag": "Hit Stop",
+      "lines": []
+     },
+     {
+      "tag": "everything stops",
+      "lines": []
+     },
+     {
+      "tag": "2:24-2:28",
+      "lines": []
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, explosive",
+      "lines": []
+     },
+     {
+      "tag": "2:28-3:02",
+      "lines": [
+       "박 터진다 박 터진다",
+       "웃음보가 박 터진다",
+       "나눠 먹자 이웃들아",
+       "온 동네가 박 터진다"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "fast bass riff, shout, stop",
+      "lines": []
+     },
+     {
+      "tag": "3:02-3:30",
+      "lines": [
+       "얼씨구"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "동남풍 분다",
+    "file": "05_southeast_wind_blows.mp3",
+    "src": "/mnt/external/suno-playlist/input/MADANG_GROOVE/tracks/05_southeast_wind_blows.mp3",
+    "ms": 186840,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "low bass drone, slow free singing",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:28",
+      "lines": [
+       "바람아 불어라",
+       "남쪽에서 불어라"
+      ]
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male lead, slow",
+      "lines": []
+     },
+     {
+      "tag": "0:28-1:00",
+      "lines": [
+       "강 건너 배 천 척이",
+       "줄지어 묶여 있고",
+       "깃발은 꼼짝 않고",
+       "하늘은 고요하다"
+      ]
+     },
+     {
+      "tag": "Tempo Change",
+      "lines": []
+     },
+     {
+      "tag": "drums kick in, groove doubles",
+      "lines": []
+     },
+     {
+      "tag": "1:00-1:08",
+      "lines": [
+       "불어라"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, chanting",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:32",
+      "lines": [
+       "동남풍 분다 동남풍 분다",
+       "휘이 휘이 동남풍 분다",
+       "제단 위에 부채 들고",
+       "기다리던 바람 분다"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male lead, fast",
+      "lines": []
+     },
+     {
+      "tag": "1:32-2:00",
+      "lines": [
+       "북채 들고 둥둥 둥",
+       "화살처럼 배가 나가",
+       "불붙은 작은 배가",
+       "바람 타고 쏜살같이"
+      ]
+     },
+     {
+      "tag": "Response",
+      "lines": []
+     },
+     {
+      "tag": "army chorus",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:14",
+      "lines": [
+       "가자 가자 앞으로",
+       "바람 등에 업고"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, chanting",
+      "lines": []
+     },
+     {
+      "tag": "2:14-2:38",
+      "lines": [
+       "동남풍 분다 동남풍 분다",
+       "휘이 휘이 동남풍 분다",
+       "제단 위에 부채 들고",
+       "기다리던 바람 분다"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "basses only, spoken comic aniri",
+      "lines": []
+     },
+     {
+      "tag": "2:38-3:04",
+      "lines": [
+       "그런데 이 바람이",
+       "너무 세게 불었던가",
+       "옆 마을 빨랫줄에",
+       "속옷까지 날아가네"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, laughing chorus",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:36",
+      "lines": [
+       "동남풍 분다 동남풍 분다",
+       "휘이 휘이 동남풍 분다",
+       "빨래는 미안하오",
+       "그래도 바람 분다"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "wind whoosh, last tom hit",
+      "lines": []
+     },
+     {
+      "tag": "3:36-3:44",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "어사 출두요",
+    "file": "06_royal_inspector_arrives.mp3",
+    "src": "/mnt/external/suno-playlist/input/MADANG_GROOVE/tracks/06_royal_inspector_arrives.mp3",
+    "ms": 147024,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "sneaky staccato bass, quiet snare",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female singer, whispery",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "사또 생일 잔칫날에",
+       "고기 굽는 냄새 진동",
+       "기생 불러 노래하고",
+       "백성 쌀은 창고 가득"
+      ]
+     },
+     {
+      "tag": "Verse 1 continued",
+      "lines": []
+     },
+     {
+      "tag": "male singer, whispery",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:00",
+      "lines": [
+       "허름한 거지 한 사람",
+       "문 앞에서 시 한 수 짓네",
+       "금 술잔의 술은 눈물",
+       "옥 쟁반의 고기는 기름"
+      ]
+     },
+     {
+      "tag": "Call",
+      "lines": []
+     },
+     {
+      "tag": "huge shout",
+      "lines": []
+     },
+     {
+      "tag": "1:00-1:06",
+      "lines": [
+       "암행어사 출두야"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, comic panic",
+      "lines": []
+     },
+     {
+      "tag": "1:06-1:32",
+      "lines": [
+       "어사 출두요 어사 출두요",
+       "상다리가 부러진다",
+       "사또는 마루 밑에",
+       "아전들은 담장 넘어"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "trading lines",
+      "lines": []
+     },
+     {
+      "tag": "1:32-2:00",
+      "lines": [
+       "놀란 사또 갓은 날고",
+       "신발 한 짝 연못 속에",
+       "숨겨 놓은 장부 꺼내",
+       "한 줄 한 줄 읽어 주네",
+       "창고 문 활짝 열어",
+       "쌀 한 가마씩 나눠 주고"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, comic panic",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:26",
+      "lines": [
+       "어사 출두요 어사 출두요",
+       "상다리가 부러진다",
+       "사또는 마루 밑에",
+       "아전들은 담장 넘어"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "basses only, spoken",
+      "lines": []
+     },
+     {
+      "tag": "2:26-2:48",
+      "lines": [
+       "잔칫상은 그대로 두고",
+       "오늘은 백성 잔치라"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, triumphant",
+      "lines": []
+     },
+     {
+      "tag": "2:48-3:14",
+      "lines": [
+       "어사 출두요 어사 출두요",
+       "우리 마을 잔치 열린다",
+       "웃음소리 담장 넘어",
+       "온 고을이 들썩인다"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "crash, shout, stop",
+      "lines": []
+     },
+     {
+      "tag": "3:14-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "심술보 터진다",
+    "file": "07_grumpy_pouch_bursts.mp3",
+    "src": "/mnt/external/suno-playlist/input/MADANG_GROOVE/tracks/07_grumpy_pouch_bursts.mp3",
+    "ms": 156768,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "disco octave bass, claps",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male lead, grumpy",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:40",
+      "lines": [
+       "놀부 심술 들어 보소",
+       "엘리베이터 버튼 다 누르고",
+       "드라마 결말 미리 말하고",
+       "남의 감자칩 마지막 하나"
+      ]
+     },
+     {
+      "tag": "Response",
+      "lines": []
+     },
+     {
+      "tag": "group scolding",
+      "lines": []
+     },
+     {
+      "tag": "0:40-0:52",
+      "lines": [
+       "쯧쯧쯧 저 심보",
+       "쯧쯧쯧 못 말려"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:16",
+      "lines": [
+       "심술보 터진다",
+       "심술보 터진다",
+       "놀부 심술보가",
+       "오늘도 터진다"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male lead, grumpy",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:44",
+      "lines": [
+       "주차장엔 두 칸 차지",
+       "단톡방엔 읽고 답 없고",
+       "줄 선 맛집 새치기하고",
+       "우산은 늘 남의 거"
+      ]
+     },
+     {
+      "tag": "Response",
+      "lines": []
+     },
+     {
+      "tag": "group scolding",
+      "lines": []
+     },
+     {
+      "tag": "1:44-1:56",
+      "lines": [
+       "쯧쯧쯧 저 심보",
+       "쯧쯧쯧 못 말려"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:20",
+      "lines": [
+       "심술보 터진다",
+       "심술보 터진다",
+       "놀부 심술보가",
+       "오늘도 터진다"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "basses only, spoken",
+      "lines": []
+     },
+     {
+      "tag": "2:20-2:44",
+      "lines": [
+       "그러다 어느 날",
+       "아우가 준 떡 한 접시",
+       "심술보에 바람 빠지듯",
+       "허허 웃고 마는구나"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four, brighter",
+      "lines": []
+     },
+     {
+      "tag": "2:44-3:08",
+      "lines": [
+       "심술보 풀린다",
+       "심술보 풀린다",
+       "놀부 심술보가",
+       "오늘은 풀린다"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "bass lick, one clap",
+      "lines": []
+     },
+     {
+      "tag": "3:08-3:16",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "잔치 열린다",
+    "file": "08_feast_begins.mp3",
+    "src": "/mnt/external/suno-playlist/input/MADANG_GROOVE/tracks/08_feast_begins.mp3",
+    "ms": 152376,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "swinging bass, tambourine, jota shout",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male singer one",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:34",
+      "lines": [
+       "멧돼지도 오고",
+       "토끼도 오고",
+       "제비 한 쌍 처마 끝에",
+       "박씨 하나 물고 오네"
+      ]
+     },
+     {
+      "tag": "Verse 1 continued",
+      "lines": []
+     },
+     {
+      "tag": "female singer one",
+      "lines": []
+     },
+     {
+      "tag": "0:34-0:54",
+      "lines": [
+       "어사님은 짚신 신고",
+       "사또는 사과하러",
+       "놀부는 떡 한 접시",
+       "쭈뼛쭈뼛 들고 오네"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "0:54-1:20",
+      "lines": [
+       "잔치 열린다 잔치 열린다",
+       "마당 한가운데 잔치 열린다",
+       "멍석 깔고 둘러앉아",
+       "얼씨구 좋다 잔치 열린다"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male singer two, female singer two trading",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:50",
+      "lines": [
+       "흥보네 박에서 나온 쌀로",
+       "가마솥에 밥을 짓고",
+       "동남풍에 날아간 빨래",
+       "다 찾아서 개어 놓고",
+       "이웃집 할매 할배",
+       "손주까지 다 모였네"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "all four",
+      "lines": []
+     },
+     {
+      "tag": "1:50-2:16",
+      "lines": [
+       "잔치 열린다 잔치 열린다",
+       "마당 한가운데 잔치 열린다",
+       "멍석 깔고 둘러앉아",
+       "얼씨구 좋다 잔치 열린다"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "basses and claps only, all chant",
+      "lines": []
+     },
+     {
+      "tag": "2:16-2:40",
+      "lines": [
+       "얼쑤 좋다",
+       "지화자 좋다",
+       "너도 오고",
+       "나도 오고"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key lift, all four in unison, claps",
+      "lines": []
+     },
+     {
+      "tag": "2:40-3:30",
+      "lines": [
+       "잔치 열린다 잔치 열린다",
+       "마당 한가운데 잔치 열린다",
+       "멍석 깔고 둘러앉아",
+       "얼씨구 좋다 잔치 열린다",
+       "다 온다 다 온다",
+       "우리 마당 다 온다"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "last jota shout, bass tag",
+      "lines": []
+     },
+     {
+      "tag": "3:30-3:40",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang/08.mp3"
+   }
+  ],
+  "updated_at": 1796662027,
+  "cover_source": "https://i.ytimg.com/vi/8-2bUNSdIls/maxresdefault.jpg",
+  "cover_match": 1.0,
+  "cover_how": "album",
+  "total_ms": 1161024,
+  "cover_file": "다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/다-온다-판소리-그루브-마당-here-they-come-pansori-groove-madang.jpg?v=dc755550"
+ },
+ {
   "folder": "MAIN_CHARACTER_COMMUTE",
   "slug": "출근길-주연-main-character-commute-miso-beats-album",
   "title": "출근길 주연 (Main Character Commute) — Miso Beats Album",
