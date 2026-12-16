@@ -8204,6 +8204,1215 @@
   "cover_url": "https://audio.yojosuknam.com/cover/candlelight-homecoming-촛불-아래-홈커밍.jpg?v=9657aa90"
  },
  {
+  "folder": "CANDLELIGHT_HOMECOMING_2",
+  "slug": "candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴",
+  "title": "Candlelight Homecoming II: A Southern Gospel Christmas (촛불 아래 홈커밍 2 — 성탄 캐럴)",
+  "genre": "Southern Gospel Live Christmas (Male Quartet / Family Harmony Group / Bluegrass Gospel Duo / Country Gospel Ballad / Camp-Meeting Singalong / Power Ballad)",
+  "channel": "Still Waters (stillwaters)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Lanterns on the County Road",
+    "file": "01_lanterns_on_the_county_road.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING_2/tracks/01_lanterns_on_the_county_road.mp3",
+    "ms": 154176,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "gospel piano rolling, fiddle, audience clapping",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "tenor lead",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "There's a line of little lanterns down the county road tonight",
+       "Pickup trucks and minivans with their windows frosted white",
+       "Grandpa's driving thirty with a casserole on his knee",
+       "Every road in Jackson County leads to where we're gonna be"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "four-part harmony, bass punctuation",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:10",
+      "lines": [
+       "Lanterns on the county road",
+       "Shining in the snow",
+       "Everybody's coming home",
+       "To the church we know",
+       "Lift a song for the Baby King",
+       "Born so long ago",
+       "Follow the lanterns on the county road"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "baritone lead",
+      "lines": []
+     },
+     {
+      "tag": "1:10-1:38",
+      "lines": [
+       "There's a cousin back from Dallas and a soldier home on leave",
+       "And a widow in the front row who still saves a place to grieve",
+       "But the candles in the windows tell the same old story true",
+       "There was Light for every traveler, and there's Light enough for you"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "four-part harmony, bass punctuation",
+      "lines": []
+     },
+     {
+      "tag": "1:38-2:06",
+      "lines": [
+       "Lanterns on the county road",
+       "Shining in the snow",
+       "Everybody's coming home",
+       "To the church we know",
+       "Lift a song for the Baby King",
+       "Born so long ago",
+       "Follow the lanterns on the county road"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "piano softer, bass singer leads",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:28",
+      "lines": [
+       "Long before the asphalt, long before the lights",
+       "A star went down a dusty road on a cold December night"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full quartet, audience cheers",
+      "lines": []
+     },
+     {
+      "tag": "2:28-3:04",
+      "lines": [
+       "Lanterns on the county road",
+       "Shining in the snow",
+       "Everybody's coming home",
+       "To the church we know",
+       "Lift a song for the Baby King",
+       "Born so long ago",
+       "Follow the lanterns home"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano tag, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "Shepherds on the Night Shift",
+    "file": "02_shepherds_on_the_night_shift.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING_2/tracks/02_shepherds_on_the_night_shift.mp3",
+    "ms": 152472,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "piano walking bass line, audience chuckles",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "bass singer lead",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "Well, the shepherds had the night shift, it was cold out on the hill",
+       "Counting sheep to stay awake while the countryside was still",
+       "Nobody brought them coffee and nobody sang them songs",
+       "Just a little fire burning and a night that dragged on long"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet harmony, bass punctuation",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:10",
+      "lines": [
+       "Then the sky lit up like morning",
+       "And the hills began to ring",
+       "Shepherds on the night shift",
+       "Were the first to hear the King",
+       "No crown, no hall, no parade at all",
+       "Just working men with dirty hands",
+       "Were the first ones called"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "bass singer lead, quartet hums",
+      "lines": []
+     },
+     {
+      "tag": "1:10-1:38",
+      "lines": [
+       "Now they could've sent the message to the palace or the priest",
+       "But the news came to the night crew, to the ones they thought were least",
+       "So they left the flock to heaven and they ran into the town",
+       "Found a Baby in a feed box and they knelt their staffs down"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:38-2:06",
+      "lines": [
+       "Then the sky lit up like morning",
+       "And the hills began to ring",
+       "Shepherds on the night shift",
+       "Were the first to hear the King",
+       "No crown, no hall, no parade at all",
+       "Just working men with dirty hands",
+       "Were the first ones called"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "slow, piano only, bass singer",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:32",
+      "lines": [
+       "So if you work the late shift, if nobody knows your name",
+       "Heaven's still got news for you, and it sounds about the same"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full quartet, tenor soars, bass ultra-low final note",
+      "lines": []
+     },
+     {
+      "tag": "2:32-3:10",
+      "lines": [
+       "Then the sky lit up like morning",
+       "And the hills began to ring",
+       "Shepherds on the night shift",
+       "Were the first to hear the King",
+       "Just working men with dirty hands",
+       "Were the first ones called"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "bass singer lowest note, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:10-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "Mary's Lullaby on the Hay",
+    "file": "03_marys_lullaby_on_the_hay.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING_2/tracks/03_marys_lullaby_on_the_hay.mp3",
+    "ms": 205584,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "piano and fiddle in three, audience hush",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female lead",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:54",
+      "lines": [
+       "Hush now, little one, the cattle are asleep",
+       "The lamp is burning low and the straw is soft and deep",
+       "Your daddy's at the doorway keeping watch against the cold",
+       "And the stars are leaning closer than they ever did of old"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "family harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:54-1:28",
+      "lines": [
+       "Sleep on the hay, sleep on the hay",
+       "Heaven came down in a manger today",
+       "The angels can wait and the world can stay",
+       "Sleep, little Savior, sleep on the hay"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female lead, sisters harmonize",
+      "lines": []
+     },
+     {
+      "tag": "1:28-2:00",
+      "lines": [
+       "I counted all your fingers and I counted all your toes",
+       "I wondered what the hands would do, but only Heaven knows",
+       "Tonight you're mine to cradle and tomorrow you're the King's",
+       "So I'll hold you just a little while and hum you little things"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "family harmony",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:32",
+      "lines": [
+       "Sleep on the hay, sleep on the hay",
+       "Heaven came down in a manger today",
+       "The angels can wait and the world can stay",
+       "Sleep, little Savior, sleep on the hay"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "father's low harmony joins, strings enter",
+      "lines": []
+     },
+     {
+      "tag": "2:32-2:56",
+      "lines": [
+       "The One who hung the morning star",
+       "Is breathing soft right where we are"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full family harmony, strings",
+      "lines": []
+     },
+     {
+      "tag": "2:56-3:28",
+      "lines": [
+       "Sleep on the hay, sleep on the hay",
+       "Heaven came down in a manger today",
+       "Sleep, little Savior, sleep on the hay"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano and fiddle, fade to hush",
+      "lines": []
+     },
+     {
+      "tag": "3:28-3:40",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "The Innkeeper's Song",
+    "file": "04_the_innkeepers_song.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING_2/tracks/04_the_innkeepers_song.mp3",
+    "ms": 175728,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "piano and pedal steel, quiet room",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "baritone lead",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:52",
+      "lines": [
+       "I had forty rooms of travelers and a cellar full of wine",
+       "I had silver in my apron and a sign that read no vacancy, fine",
+       "When a young man and his wife came knocking, tired from the road",
+       "I just pointed out the back and said, the stable's all I owe"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet joins",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:26",
+      "lines": [
+       "I was too busy for a miracle",
+       "Too full to make a room",
+       "Heaven knocked upon my door",
+       "And I said come back soon",
+       "But grace came anyway, out back where the cattle lay",
+       "Lord, I missed it then",
+       "Don't let me miss You again"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "baritone lead",
+      "lines": []
+     },
+     {
+      "tag": "1:26-1:58",
+      "lines": [
+       "Later on that evening there was singing on the hill",
+       "And a light above my stable that the whole town saw until",
+       "Every guest in every bedroom ran out barefoot in the snow",
+       "And the only one who stayed inside was me, I didn't go"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:58-2:32",
+      "lines": [
+       "I was too busy for a miracle",
+       "Too full to make a room",
+       "Heaven knocked upon my door",
+       "And I said come back soon",
+       "But grace came anyway, out back where the cattle lay",
+       "Lord, I missed it then",
+       "Don't let me miss You again"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "near silence, piano only, baritone soft",
+      "lines": []
+     },
+     {
+      "tag": "2:32-2:52",
+      "lines": [
+       "Now my heart's got empty corners and the door is open wide"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, full quartet, strings",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:24",
+      "lines": [
+       "I won't be too busy for a miracle",
+       "I'll clear out every room",
+       "Heaven, if You knock again",
+       "Come in, come in soon"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "pedal steel, piano, soft applause",
+      "lines": []
+     },
+     {
+      "tag": "3:24-3:36",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "Three Gifts and a Long Road",
+    "file": "05_three_gifts_and_a_long_road.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING_2/tracks/05_three_gifts_and_a_long_road.mp3",
+    "ms": 153696,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "banjo roll, mandolin chop, fiddle kick-off",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "brother harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:38",
+      "lines": [
+       "Three men saw a stranger star a-shining in the east",
+       "Packed a saddlebag of treasure for the greatest and the least",
+       "Crossed a river, crossed a desert, crossed a king who told a lie",
+       "Kept their eyes upon the heavens and the light up in the sky"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "brother harmony, high tenor on top",
+      "lines": []
+     },
+     {
+      "tag": "0:38-1:02",
+      "lines": [
+       "Three gifts and a long road",
+       "Gold and a sweet perfume",
+       "And a bitter little bottle",
+       "For a day that's coming soon",
+       "Three gifts and a long road",
+       "Every mile was worth the load",
+       "When they found Him in His mama's arms",
+       "At the end of a long road"
+      ]
+     },
+     {
+      "tag": "Banjo Break",
+      "lines": []
+     },
+     {
+      "tag": "banjo and fiddle trade, audience claps",
+      "lines": []
+     },
+     {
+      "tag": "1:02-1:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "brother harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:46",
+      "lines": [
+       "Well they figured on a palace with a cradle made of gold",
+       "Found a carpenter's front doorway and a Child just two years old",
+       "So they bowed down on a dirt floor with their finest robes on",
+       "And went home another way, singing all the way along"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "brother harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:46-2:10",
+      "lines": [
+       "Three gifts and a long road",
+       "Gold and a sweet perfume",
+       "And a bitter little bottle",
+       "For a day that's coming soon",
+       "Three gifts and a long road",
+       "Every mile was worth the load",
+       "When they found Him in His mama's arms",
+       "At the end of a long road"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, piano joins, full band",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:58",
+      "lines": [
+       "Three gifts and a long road",
+       "Gold and a sweet perfume",
+       "And a bitter little bottle",
+       "For a day that's coming soon",
+       "Three gifts and a long road",
+       "Every mile was worth the load",
+       "I'll bring Him all I've got, I know",
+       "At the end of my long road"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "banjo roll, applause",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:14",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "Grandma's Christmas Bible",
+    "file": "06_grandmas_christmas_bible.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING_2/tracks/06_grandmas_christmas_bible.mp3",
+    "ms": 215208,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "solo piano, quiet room",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female lead, soft",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:54",
+      "lines": [
+       "On the shelf above the fireplace there's a Bible worn and thin",
+       "With a ribbon in the Christmas page where her fingers always went",
+       "In the margins there's her handwriting, a little shaky, blue",
+       "Just three words beside the manger, saying, this is true"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female lead, group harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:54-1:28",
+      "lines": [
+       "Grandma's Christmas Bible",
+       "Every page is soft with years",
+       "Every promise underlined",
+       "Every margin full of tears",
+       "She read it every Christmas",
+       "With her glasses on her nose",
+       "Now I read it out loud for her",
+       "Where the candle glows"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female lead, drums enter",
+      "lines": []
+     },
+     {
+      "tag": "1:28-2:00",
+      "lines": [
+       "There's a coffee stain from Christmas Eve of nineteen sixty-two",
+       "There's a prayer for every grandchild, and there's one in there for you",
+       "She never had much money, but she left me something more",
+       "The story of a Baby and the Savior at the door"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full group harmony",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:34",
+      "lines": [
+       "Grandma's Christmas Bible",
+       "Every page is soft with years",
+       "Every promise underlined",
+       "Every margin full of tears",
+       "She read it every Christmas",
+       "With her glasses on her nose",
+       "Now I read it out loud for her",
+       "Where the candle glows"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "build, strings rise",
+      "lines": []
+     },
+     {
+      "tag": "2:34-2:58",
+      "lines": [
+       "And someday I'll pass it on, with my own words written too",
+       "Same three words beside the manger, saying, this is true"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, crescendo, full band",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:28",
+      "lines": [
+       "Grandma's Christmas Bible",
+       "Every page is soft with years",
+       "Now I read it out loud for her",
+       "Where the candle glows"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano alone, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:28-3:40",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "Gather Round the Old Upright",
+    "file": "07_gather_round_the_old_upright.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING_2/tracks/07_gather_round_the_old_upright.mp3",
+    "ms": 107232,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "upright piano stride, audience cheers",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "men",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:24",
+      "lines": [
+       "Well the program's done and the coffee's on"
+      ]
+     },
+     {
+      "tag": "women",
+      "lines": []
+     },
+     {
+      "tag": "0:24-0:36",
+      "lines": [
+       "But nobody's heading home"
+      ]
+     },
+     {
+      "tag": "men",
+      "lines": []
+     },
+     {
+      "tag": "0:36-0:48",
+      "lines": [
+       "There's an old upright in the corner"
+      ]
+     },
+     {
+      "tag": "women",
+      "lines": []
+     },
+     {
+      "tag": "0:48-1:00",
+      "lines": [
+       "With a key that's a little worn"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "everyone, audience sings along",
+      "lines": []
+     },
+     {
+      "tag": "1:00-1:26",
+      "lines": [
+       "Gather round the old upright",
+       "Sing it high and sing it right",
+       "Every Christmas, every night",
+       "Sing it for the Baby, gather round the old upright"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "men",
+      "lines": []
+     },
+     {
+      "tag": "1:26-1:38",
+      "lines": [
+       "Uncle Ray can't hold a note"
+      ]
+     },
+     {
+      "tag": "women",
+      "lines": []
+     },
+     {
+      "tag": "1:38-1:50",
+      "lines": [
+       "But he holds it anyway"
+      ]
+     },
+     {
+      "tag": "men",
+      "lines": []
+     },
+     {
+      "tag": "1:50-2:02",
+      "lines": [
+       "And the kids are on the front pew"
+      ]
+     },
+     {
+      "tag": "women",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:14",
+      "lines": [
+       "Learning how the old folks pray"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "everyone",
+      "lines": []
+     },
+     {
+      "tag": "2:14-2:40",
+      "lines": [
+       "Gather round the old upright",
+       "Sing it high and sing it right",
+       "Every Christmas, every night",
+       "Sing it for the Baby, gather round the old upright"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key change, fiddle and banjo, everyone shouting joy",
+      "lines": []
+     },
+     {
+      "tag": "2:40-3:04",
+      "lines": [
+       "Gather round the old upright",
+       "Sing it high and sing it right",
+       "Every Christmas, every night",
+       "Gather round the old upright"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "piano tag, laughter, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:16",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Glory Came Down Low",
+    "file": "08_glory_came_down_low.mp3",
+    "src": "/mnt/external/suno-playlist/input/CANDLELIGHT_HOMECOMING_2/tracks/08_glory_came_down_low.mp3",
+    "ms": 203712,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "piano alone, organ softly enters",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "tenor lead",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:54",
+      "lines": [
+       "Glory could have come with thunder, glory could have shaken stone",
+       "Glory could have built a palace with an ivory throne",
+       "But glory took the back road to a town too small to know",
+       "And the highest thing in heaven came down low"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "quartet and family together",
+      "lines": []
+     },
+     {
+      "tag": "0:54-1:28",
+      "lines": [
+       "Glory came down low",
+       "To a stable in the snow",
+       "To the shepherds and the strangers",
+       "And the ones the world let go",
+       "Sing it high, let the whole world know",
+       "Glory came down low"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female lead, drums enter",
+      "lines": []
+     },
+     {
+      "tag": "1:28-2:00",
+      "lines": [
+       "And He'll come down low again to a heart that's cold and bare",
+       "To a kitchen or a hospital, to a sinner on a chair",
+       "There's no corner of your story where His mercy cannot go",
+       "That's the reason we keep singing, glory came down low"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full group, key change",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:34",
+      "lines": [
+       "Glory came down low",
+       "To a stable in the snow",
+       "To the shepherds and the strangers",
+       "And the ones the world let go",
+       "Sing it high, let the whole world know",
+       "Glory came down low"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "bass singer, then everyone, timpani build",
+      "lines": []
+     },
+     {
+      "tag": "2:34-3:00",
+      "lines": [
+       "Down from the highest, down to the least",
+       "Down to the manger, down to the feast"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "second key change, full choir and strings, triumphant",
+      "lines": []
+     },
+     {
+      "tag": "3:00-3:36",
+      "lines": [
+       "Glory came down low",
+       "To a stable in the snow",
+       "Sing it high, let the whole world know",
+       "Glory came down low"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "final held chord, standing ovation",
+      "lines": []
+     },
+     {
+      "tag": "3:36-3:50",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴/08.mp3"
+   }
+  ],
+  "updated_at": 1797340003,
+  "cover_source": "https://i.ytimg.com/vi/yFigxwkeE0A/maxresdefault.jpg",
+  "cover_match": 0.9,
+  "cover_how": "album",
+  "total_ms": 1367808,
+  "cover_file": "candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/candlelight-homecoming-ii-a-southern-gospel-christmas-촛불-아래-홈커밍-2-성탄-캐럴.jpg?v=58f36017"
+ },
+ {
   "folder": "CAROLS_IN_MINYO",
   "slug": "성탄-메김소리-carols-in-minyo",
   "title": "성탄 메김소리 (Carols in Minyo)",
@@ -11959,6 +13168,1128 @@
   "total_ms": 1121112,
   "cover_file": "성탄-찬송-2집-christmas-hymns-vol-2.jpg",
   "cover_url": "https://audio.yojosuknam.com/cover/성탄-찬송-2집-christmas-hymns-vol-2.jpg?v=ad026900"
+ },
+ {
+  "folder": "CHRISTMAS_POSTCARD_1972",
+  "slug": "1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols",
+  "title": "1972 성탄 엽서 — 트로트·엔카 캐럴 (Christmas Postcard 1972: Trot & Enka Carols)",
+  "genre": "60·70년대 정통 트로트 × 쇼와 엔카·무드가요 × 캐럴 (트로트 블루스·정통 단조 트로트·트로트 고고·엔카 발라드·무드가요·엔카 정통·한일 듀엣·대합창 피날레)",
+  "channel": "쉬어가는 감성 음악 (gamseong)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "눈 오는 역전 다방",
+    "file": "01_snowy_station_cafe.mp3",
+    "src": "/mnt/external/suno-playlist/input/CHRISTMAS_POSTCARD_1972/tracks/01_snowy_station_cafe.mp3",
+    "ms": 223056,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "tremolo guitar, alto sax, soft strings",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, restrained",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:52",
+      "lines": [
+       "역전 다방 창가 자리",
+       "식어 가는 쌍화차",
+       "막차는 아홉 시 반",
+       "눈은 자꾸 쌓이고"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:08",
+      "lines": [
+       "디제이는 성탄 노래",
+       "나는 시계만 보네"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, kkeokki",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:40",
+      "lines": [
+       "눈 오는 역전 다방",
+       "불빛만 따스한데",
+       "기차가 늦어도 좋아",
+       "오기만 하면 돼요"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:08",
+      "lines": [
+       "작년 이맘때 그대",
+       "여기서 손 흔들었지",
+       "올해는 내가 먼저",
+       "기다린다 했잖소"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, strings swell",
+      "lines": []
+     },
+     {
+      "tag": "2:08-2:40",
+      "lines": [
+       "눈 오는 역전 다방",
+       "불빛만 따스한데",
+       "기차가 늦어도 좋아",
+       "오기만 하면 돼요"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "sax solo, distant train whistle",
+      "lines": []
+     },
+     {
+      "tag": "2:40-3:00",
+      "lines": []
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, soft, tremolo guitar",
+      "lines": []
+     },
+     {
+      "tag": "3:00-3:30",
+      "lines": [
+       "멀리서 기적 소리",
+       "메리 크리스마스"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "항구 마을 크리스마스 (港町クリスマス)",
+    "file": "02_harbor_town_christmas.mp3",
+    "src": "/mnt/external/suno-playlist/input/CHRISTMAS_POSTCARD_1972/tracks/02_harbor_town_christmas.mp3",
+    "ms": 227688,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "nylon guitar tremolo, shakuhachi, sea wind",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:22",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female enka vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:22-0:56",
+      "lines": [
+       "雪が舞い散る 港町",
+       "赤い灯台 ひとつだけ",
+       "あなたの船は まだ見えず",
+       "窓に小さな 星ひとつ"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, kobushi",
+      "lines": []
+     },
+     {
+      "tag": "0:56-1:30",
+      "lines": [
+       "港町 クリスマス",
+       "鐘が遠くで 鳴るけれど",
+       "帰る舟を 待つ夜は",
+       "ひとりで灯す ろうそくよ"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:30-2:02",
+      "lines": [
+       "編みかけの 紺のセーター",
+       "あと袖ひとつ 間に合うわ",
+       "波よ静かに 眠ってね",
+       "あの人だけを 返してね"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, strings swell",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:36",
+      "lines": [
+       "港町 クリスマス",
+       "鐘が遠くで 鳴るけれど",
+       "帰る舟を 待つ夜は",
+       "ひとりで灯す ろうそくよ"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "shakuhachi solo, foghorn far away",
+      "lines": []
+     },
+     {
+      "tag": "2:36-2:58",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, hopeful",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:22",
+      "lines": [
+       "沖に小さな 灯りがひとつ",
+       "メリークリスマス おかえりなさい"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "nylon guitar tremolo, waves",
+      "lines": []
+     },
+     {
+      "tag": "3:22-3:34",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "어머님께 보내는 성탄 카드",
+    "file": "03_a_christmas_card_to_mother.mp3",
+    "src": "/mnt/external/suno-playlist/input/CHRISTMAS_POSTCARD_1972/tracks/03_a_christmas_card_to_mother.mp3",
+    "ms": 213120,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "accordion, tremolo guitar, violins",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, restrained",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:54",
+      "lines": [
+       "서울 하늘 첫눈 오던 날",
+       "문방구서 산 카드 한 장",
+       "반짝이 별 붙은 겉장에",
+       "어머님 하고 써 봅니다"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, warm",
+      "lines": []
+     },
+     {
+      "tag": "0:54-1:28",
+      "lines": [
+       "어머님 메리 크리스마스",
+       "글씨가 삐뚤어도요",
+       "고향 집 아궁이 불처럼",
+       "마음만은 따뜻해요"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:28-2:00",
+      "lines": [
+       "공장 일은 걱정 마세요",
+       "월급 타면 내려갈게",
+       "동생들 신발 한 켤레씩",
+       "보따리에 싸 갈 거야"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, strings swell",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:34",
+      "lines": [
+       "어머님 메리 크리스마스",
+       "글씨가 삐뚤어도요",
+       "고향 집 아궁이 불처럼",
+       "마음만은 따뜻해요"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "accordion solo",
+      "lines": []
+     },
+     {
+      "tag": "2:34-2:56",
+      "lines": []
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, soft",
+      "lines": []
+     },
+     {
+      "tag": "2:56-3:36",
+      "lines": [
+       "우체통 속에 넣으며",
+       "눈 위에 쓴 그 한마디",
+       "어머님 보고 싶어요"
+      ]
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "포장마차의 메리 크리스마스 (屋台のメリークリスマス)",
+    "file": "04_merry_christmas_at_the_yatai.mp3",
+    "src": "/mnt/external/suno-playlist/input/CHRISTMAS_POSTCARD_1972/tracks/04_merry_christmas_at_the_yatai.mp3",
+    "ms": 192936,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "steel guitar glide, vibraphone, male chorus ooh",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:46",
+      "lines": [
+       "雪のガード下 赤ちょうちん",
+       "湯気の向こうに 笑い声",
+       "ケーキの箱を 抱えた人も",
+       "ちょっと寄り道 熱燗なしで"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male lead, chorus answers",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:16",
+      "lines": [
+       "屋台のメリークリスマス",
+       "大根ひとつ 卵もひとつ",
+       "知らない同士 肩寄せて",
+       "メリークリスマス 湯気の中"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:44",
+      "lines": [
+       "おやじは無口 でもやさしい",
+       "最後のちくわ そっとくれた",
+       "サンタじゃないが 今夜だけ",
+       "ここがみんなの 帰る家"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male lead, chorus answers",
+      "lines": []
+     },
+     {
+      "tag": "1:44-2:14",
+      "lines": [
+       "屋台のメリークリスマス",
+       "大根ひとつ 卵もひとつ",
+       "知らない同士 肩寄せて",
+       "メリークリスマス 湯気の中"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "muted trumpet and steel guitar",
+      "lines": []
+     },
+     {
+      "tag": "2:14-2:34",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male lead and chorus together",
+      "lines": []
+     },
+     {
+      "tag": "2:34-3:04",
+      "lines": [
+       "屋台のメリークリスマス",
+       "雪もいっしょに 腰かけて",
+       "知らない同士 また来年",
+       "メリークリスマス 湯気の中"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "steel guitar, chorus ooh, fade",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "종소리 고고",
+    "file": "05_jingle_go_go.mp3",
+    "src": "/mnt/external/suno-playlist/input/CHRISTMAS_POSTCARD_1972/tracks/05_jingle_go_go.mp3",
+    "ms": 157008,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "go-go drums, organ riff, sleigh bells, brass hit",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female lead",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:38",
+      "lines": [
+       "나팔바지 입고 나와",
+       "눈길 위에 미끄러져",
+       "명동 골목 불빛 따라",
+       "오늘 밤은 고고 타임"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male group shouts",
+      "lines": []
+     },
+     {
+      "tag": "0:38-0:50",
+      "lines": [
+       "고고 고고 흔들어",
+       "연말이다 다 잊어"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female lead, male group answers",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:16",
+      "lines": [
+       "종소리 딩동 고고",
+       "눈송이도 빙글 고고",
+       "일 년 내내 고생했어",
+       "메리 크리스마스 고고"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female lead",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:40",
+      "lines": [
+       "월급봉투 꼭 쥐고서",
+       "선물 가게 한 바퀴",
+       "과자 종합 선물 세트",
+       "엄마 아빠 몫까지야"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female lead, male group answers",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:06",
+      "lines": [
+       "종소리 딩동 고고",
+       "눈송이도 빙글 고고",
+       "일 년 내내 고생했어",
+       "메리 크리스마스 고고"
+      ]
+     },
+     {
+      "tag": "Organ Break",
+      "lines": []
+     },
+     {
+      "tag": "organ solo, handclaps, brass stabs",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:24",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "everyone, sleigh bells return",
+      "lines": []
+     },
+     {
+      "tag": "2:24-2:54",
+      "lines": [
+       "종소리 딩동 고고",
+       "눈송이도 빙글 고고",
+       "일 년 내내 고생했어",
+       "메리 크리스마스 고고"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "organ riff, last brass hit",
+      "lines": []
+     },
+     {
+      "tag": "2:54-3:06",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "눈 덮인 고개를 넘어 (雪の峠を越えて)",
+    "file": "06_over_the_snowy_pass.mp3",
+    "src": "/mnt/external/suno-playlist/input/CHRISTMAS_POSTCARD_1972/tracks/06_over_the_snowy_pass.mp3",
+    "ms": 226632,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "shamisen dramatic strum, shakuhachi long tone, wind",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:22",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male enka vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:22-0:58",
+      "lines": [
+       "吹雪の峠 ひとり行く",
+       "背中の荷物は みかん箱",
+       "子どもの顔を 思い出しゃ",
+       "雪の重さも 軽くなる"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, strong kobushi",
+      "lines": []
+     },
+     {
+      "tag": "0:58-1:34",
+      "lines": [
+       "雪の峠を 越えて行け",
+       "あの灯りまで あとひと息",
+       "聖夜の鐘が 鳴るまでに",
+       "帰ると決めた 父の道"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:34-2:06",
+      "lines": [
+       "都会の暮らし 一年は",
+       "長くて寒い 夢だった",
+       "今夜は靴も 濡れたまま",
+       "ただいまと言う その時を"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, strings swell",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:42",
+      "lines": [
+       "雪の峠を 越えて行け",
+       "あの灯りまで あとひと息",
+       "聖夜の鐘が 鳴るまでに",
+       "帰ると決めた 父の道"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "shamisen and shakuhachi duel",
+      "lines": []
+     },
+     {
+      "tag": "2:42-3:04",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, warm and released",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:28",
+      "lines": [
+       "峠の下に 灯がともる",
+       "メリークリスマス ただいま"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "shakuhachi, soft strings, fade",
+      "lines": []
+     },
+     {
+      "tag": "3:28-3:40",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "연락선의 성탄밤 (連絡船の聖夜)",
+    "file": "07_christmas_night_on_the_ferry.mp3",
+    "src": "/mnt/external/suno-playlist/input/CHRISTMAS_POSTCARD_1972/tracks/07_christmas_night_on_the_ferry.mp3",
+    "ms": 208584,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "ship horn, sea wind, tremolo guitar, shakuhachi",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "Korean male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:50",
+      "lines": [
+       "부산항 불빛 멀어지고",
+       "갑판 위엔 눈이 날려",
+       "옆자리 낯선 아가씨",
+       "작은 초 하나 켜 들었네"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "Japanese female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:20",
+      "lines": [
+       "下関まで 夜の海",
+       "ひとりぼっちの 聖夜でも",
+       "あなたの国の ことばでは",
+       "なんて言うのか 教えてね"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male Korean, then female Japanese",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:56",
+      "lines": [
+       "메리 크리스마스",
+       "メリークリスマス",
+       "말은 달라도 같은 노래",
+       "바다 위의 성탄밤"
+      ]
+     },
+     {
+      "tag": "Verse 3",
+      "lines": []
+     },
+     {
+      "tag": "Korean male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:22",
+      "lines": [
+       "우리말로 메리 크리스마스",
+       "그대 말로 메리 크리스마스",
+       "웃음 한 번 나누고 나니",
+       "파도마저 순해지네"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "Japanese female vocal, soft",
+      "lines": []
+     },
+     {
+      "tag": "2:22-2:48",
+      "lines": [
+       "夜が明けたら 別れても",
+       "今夜の灯りは 忘れない"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet harmony, strings swell",
+      "lines": []
+     },
+     {
+      "tag": "2:48-3:28",
+      "lines": [
+       "메리 크리스마스",
+       "メリークリスマス",
+       "말은 달라도 같은 노래",
+       "海の上の 聖夜"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "ship horn, shakuhachi and accordion together",
+      "lines": []
+     },
+     {
+      "tag": "3:28-3:44",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "다시 만날 성탄에 (また会う聖夜に)",
+    "file": "08_till_we_meet_next_christmas.mp3",
+    "src": "/mnt/external/suno-playlist/input/CHRISTMAS_POSTCARD_1972/tracks/08_till_we_meet_next_christmas.mp3",
+    "ms": 196032,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "big band fanfare, strings, shamisen strum",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "Korean female trot vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:46",
+      "lines": [
+       "올해도 눈이 왔지요",
+       "역전에도 항구에도",
+       "기다린 사람 만났고",
+       "못 만난 이도 있지요"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "Japanese male enka vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:14",
+      "lines": [
+       "今年も雪が 降りました",
+       "峠にも また 屋台にも",
+       "会えた人にも 会えぬ人にも",
+       "ろうそくひとつ 灯しましょう"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "mixed chorus, Korean then Japanese",
+      "lines": []
+     },
+     {
+      "tag": "1:14-1:46",
+      "lines": [
+       "다시 만날 성탄에",
+       "그때도 눈이 오면",
+       "また会う聖夜に",
+       "メリークリスマス"
+      ]
+     },
+     {
+      "tag": "Verse 3",
+      "lines": []
+     },
+     {
+      "tag": "Korean male trot vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:46-2:12",
+      "lines": [
+       "엽서 한 장 부칠게요",
+       "그대 사는 마을까지",
+       "바다 건너 고개 넘어",
+       "종소리 따라갈게"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "mixed chorus",
+      "lines": []
+     },
+     {
+      "tag": "2:12-2:44",
+      "lines": [
+       "다시 만날 성탄에",
+       "그때도 눈이 오면",
+       "また会う聖夜に",
+       "メリークリスマス"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "Japanese female enka vocal, then Korean female",
+      "lines": []
+     },
+     {
+      "tag": "2:44-3:06",
+      "lines": [
+       "さよならじゃない またねだよ",
+       "안녕은 아니야 또 봐요"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "everyone, key up, sleigh bells enter",
+      "lines": []
+     },
+     {
+      "tag": "3:06-3:36",
+      "lines": [
+       "다시 만날 성탄에",
+       "그때도 눈이 오면",
+       "また会う聖夜に",
+       "메리 크리스마스"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "big band final chord, sleigh bells, applause",
+      "lines": []
+     },
+     {
+      "tag": "3:36-3:48",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols/08.mp3"
+   }
+  ],
+  "updated_at": 1797340002,
+  "cover_source": "https://i.ytimg.com/vi/ArVMw8h1THw/maxresdefault.jpg",
+  "cover_match": 0.9,
+  "cover_how": "album",
+  "total_ms": 1645056,
+  "cover_file": "1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/1972-성탄-엽서-트로트-엔카-캐럴-christmas-postcard-1972-trot-enka-carols.jpg?v=1e56149d"
  },
  {
   "folder": "CITY_GUT_PARTY",
@@ -65472,6 +67803,3175 @@
   "cover_url": "https://audio.yojosuknam.com/cover/나무-메리-크리스마스-3-불교-캐럴-재즈-namu-merry-christmas-3-buddhist-carol-jazz.jpg?v=76996241"
  },
  {
+  "folder": "NAMU_MERRY_CHRISTMAS_4",
+  "slug": "나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz",
+  "title": "나무 메리 크리스마스 4 — 불교 캐럴 재즈 (Namu Merry Christmas 4: Buddhist Carol Jazz)",
+  "genre": "Buddhist Jazz × Christmas Carol Jazz (Lofi Jazz / Jazz Hop / Swing / Bossa Nova / Jazz Waltz)",
+  "channel": "Lo-fi & Chill (lofi)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Namu, Fourth Light (네 번째 불빛도 나무에)",
+    "file": "01_namu_fourth_light.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_4/tracks/01_namu_fourth_light.mp3",
+    "ms": 163560,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "sleigh bells, moktak on two and four, jazz guitar pickup, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "Four winters now, we know the way",
+       "Up the stone path on Christmas Eve day",
+       "Somebody brought a thermos of tea",
+       "Somebody's late, and that somebody's me"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals answering",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:08",
+      "lines": [
+       "Namu, namu, fourth little light",
+       "Hung on the branch where the snow sits white",
+       "Namu, namu, no need to rush",
+       "Merry little Christmas in the hush"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, group hums",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:34",
+      "lines": [
+       "No list to finish, no race to run",
+       "The day is long and the work is done",
+       "We came for nothing but sitting near",
+       "Funny how nothing is why we're here"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group vocals answering",
+      "lines": []
+     },
+     {
+      "tag": "1:34-2:00",
+      "lines": [
+       "Namu, namu, fourth little light",
+       "Hung on the branch where the snow sits white",
+       "Namu, namu, no need to rush",
+       "Merry little Christmas in the hush"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "soft, celesta and singing bowl only",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:22",
+      "lines": [
+       "Count the breaths instead of the bells",
+       "One for the year and one for ourselves"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full group, sleigh bells return",
+      "lines": []
+     },
+     {
+      "tag": "2:22-3:04",
+      "lines": [
+       "Namu, namu, fourth little light",
+       "Hung on the branch where the snow sits white",
+       "Namu, namu, no need to rush",
+       "Merry little Christmas in the hush",
+       "Namu, namu, namu Noel",
+       "Fourth little light"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak alone, one soft singing bowl, vinyl fades",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "Moktak Instead of Jingle (방울 대신 목탁)",
+    "file": "02_moktak_instead_of_jingle.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_4/tracks/02_moktak_instead_of_jingle.mp3",
+    "ms": 209544,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "Walking Meditation Shuffle (포행 셔플, 한 걸음씩)",
+    "file": "03_walking_meditation_shuffle.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_4/tracks/03_walking_meditation_shuffle.mp3",
+    "ms": 214488,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "moktak like footsteps, flugelhorn, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:44",
+      "lines": [
+       "Left foot, snow, right foot, snow",
+       "Nowhere special that I need to go",
+       "The courtyard's white and the morning's wide",
+       "Every step is a step inside"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, flugelhorn answers",
+      "lines": []
+     },
+     {
+      "tag": "0:44-1:10",
+      "lines": [
+       "Slow, slow, walking it slow",
+       "Christmas comes whether I hurry or no",
+       "One step, one breath, one footprint deep",
+       "Merry, merry, this one's mine to keep"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:10-1:36",
+      "lines": [
+       "Town is busy with bags and lists",
+       "Here the only rush is the morning mist",
+       "A sparrow follows three steps behind",
+       "Keeping my pace like it doesn't mind"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, flugelhorn answers",
+      "lines": []
+     },
+     {
+      "tag": "1:36-2:02",
+      "lines": [
+       "Slow, slow, walking it slow",
+       "Christmas comes whether I hurry or no",
+       "One step, one breath, one footprint deep",
+       "Merry, merry, this one's mine to keep"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "soft humming, Rhodes and bass only",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:26",
+      "lines": [
+       "Turn at the pine and walk back home",
+       "Same little path, but I'm not alone"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, warm",
+      "lines": []
+     },
+     {
+      "tag": "2:26-3:04",
+      "lines": [
+       "Slow, slow, walking it slow",
+       "Christmas comes whether I hurry or no",
+       "One step, one breath, one footprint deep",
+       "Merry, merry, this one's mine to keep",
+       "Left foot, right foot, Merry Christmas"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak footsteps fade, last flugelhorn note",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:22",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "One Persimmon for the Magpie (까치밥 하나 남겨 두고)",
+    "file": "04_one_persimmon_for_the_magpie.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_4/tracks/04_one_persimmon_for_the_magpie.mp3",
+    "ms": 200040,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "Tangerine Koan (귤 한 알의 화두)",
+    "file": "05_tangerine_koan.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_4/tracks/05_tangerine_koan.mp3",
+    "ms": 184824,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "whistled melody, nylon guitar, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:42",
+      "lines": [
+       "One tangerine on a winter plate",
+       "Peel it in one long spiral, wait",
+       "If the ribbon breaks, start again",
+       "That's the whole lesson, that's the zen"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, soft oohs",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:08",
+      "lines": [
+       "Tangerine koan, sweet little sun",
+       "Who is the one when the peeling is done",
+       "Tangerine koan, slice it in two",
+       "Half is for me, and half is for you"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:34",
+      "lines": [
+       "Seeds in a line on the window sill",
+       "Snow on the roof and the kettle still",
+       "Asked the old monk what the meaning was",
+       "He said eat it now, that's what it does"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, soft oohs",
+      "lines": []
+     },
+     {
+      "tag": "1:34-2:00",
+      "lines": [
+       "Tangerine koan, sweet little sun",
+       "Who is the one when the peeling is done",
+       "Tangerine koan, slice it in two",
+       "Half is for me, and half is for you"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "nylon guitar and Rhodes, whisper soft",
+      "lines": []
+     },
+     {
+      "tag": "2:00-2:22",
+      "lines": [
+       "Fingers smell like summer in December",
+       "Small bright thing I want to remember"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, warm, oohs fuller",
+      "lines": []
+     },
+     {
+      "tag": "2:22-3:00",
+      "lines": [
+       "Tangerine koan, sweet little sun",
+       "Who is the one when the peeling is done",
+       "Tangerine koan, slice it in two",
+       "Merry little Christmas, half for you"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "whistled melody, moktak clicks, fade",
+      "lines": []
+     },
+     {
+      "tag": "3:00-3:18",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "Chestnuts by the Woodstove (장작 난로 옆 군밤 두 알)",
+    "file": "06_chestnuts_by_the_woodstove.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_4/tracks/06_chestnuts_by_the_woodstove.mp3",
+    "ms": 152184,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "woodstove crackle, tenor sax pickup, moktak, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:28",
+      "lines": [
+       "I scored the shells with a kitchen knife",
+       "Best little chestnuts of your life"
+      ]
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:28-0:42",
+      "lines": [
+       "You scored one shell and you burned the rest",
+       "Still, I'll admit that the smell is the best"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:42-1:08",
+      "lines": [
+       "Pop, pop, the stove says hi",
+       "Two warm chestnuts and the snow outside",
+       "Peel one for you and peel one for me",
+       "Merry little Christmas by the woodstove, see"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:08-1:22",
+      "lines": [
+       "Blow on your fingers, it's way too hot"
+      ]
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:22-1:36",
+      "lines": [
+       "Patience was never a thing I've got"
+      ]
+     },
+     {
+      "tag": "duet",
+      "lines": [
+       "Sitting in silence, the kettle sings",
+       "Happy with small and roasted things"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:36-2:02",
+      "lines": [
+       "Pop, pop, the stove says hi",
+       "Two warm chestnuts and the snow outside",
+       "Peel one for you and peel one for me",
+       "Merry little Christmas by the woodstove, see"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "finger snaps, bass and moktak only",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:26",
+      "lines": [
+       "The best gift wrapped in a brown little shell",
+       "Nobody shops for it, nobody sells"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, duet, tenor sax",
+      "lines": []
+     },
+     {
+      "tag": "2:26-3:08",
+      "lines": [
+       "Pop, pop, the stove says hi",
+       "Two warm chestnuts and the snow outside",
+       "Peel one for you and peel one for me",
+       "Merry little Christmas by the woodstove, see",
+       "Pop, pop, Merry Christmas"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "woodstove crackle, last sax note, moktak",
+      "lines": []
+     },
+     {
+      "tag": "3:08-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "Saenghwang Snow Waltz (생황이 부는 눈 왈츠)",
+    "file": "07_saenghwang_snow_waltz.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_4/tracks/07_saenghwang_snow_waltz.mp3",
+    "ms": 196824,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Bowing to Christmas Morning (성탄 아침, 합장하고 인사)",
+    "file": "08_bowing_to_christmas_morning.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_4/tracks/08_bowing_to_christmas_morning.mp3",
+    "ms": 187008,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "one deep temple bell stroke, piano, moktak, vinyl crackle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:46",
+      "lines": [
+       "Sun comes over the eastern wall",
+       "Snow on the roof and the pine so tall",
+       "Everyone's up with a sleepy face",
+       "Hands come together in the morning space"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female and male harmony, group answers",
+      "lines": []
+     },
+     {
+      "tag": "0:46-1:14",
+      "lines": [
+       "Merry Christmas, palms together",
+       "Bow a little, any weather",
+       "From my side of the fence to yours",
+       "Merry Christmas, open doors"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:14-1:42",
+      "lines": [
+       "Down in the valley the church bells play",
+       "Up on the hill we bow the same way",
+       "Two kinds of morning, one kind of light",
+       "Everyone's neighbor on Christmas night"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female and male harmony, group answers",
+      "lines": []
+     },
+     {
+      "tag": "1:42-2:10",
+      "lines": [
+       "Merry Christmas, palms together",
+       "Bow a little, any weather",
+       "From my side of the fence to yours",
+       "Merry Christmas, open doors"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "soft, piano and singing bowl, moktak stops",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:34",
+      "lines": [
+       "Four winters under the same old tree",
+       "Thank you for sitting here with me"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key up, full group, sleigh bells enter",
+      "lines": []
+     },
+     {
+      "tag": "2:34-3:20",
+      "lines": [
+       "Merry Christmas, palms together",
+       "Bow a little, any weather",
+       "From my side of the fence to yours",
+       "Merry Christmas, open doors",
+       "Namu, namu, Merry Christmas",
+       "Palms together"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "sleigh bells fade, moktak alone, one soft singing bowl",
+      "lines": []
+     },
+     {
+      "tag": "3:20-3:40",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz/08.mp3"
+   }
+  ],
+  "updated_at": 1797340001,
+  "cover_source": "https://i.ytimg.com/vi/lRlKhyJsrYo/maxresdefault.jpg",
+  "cover_match": 0.8,
+  "cover_how": "album",
+  "total_ms": 1508472,
+  "cover_file": "나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/나무-메리-크리스마스-4-불교-캐럴-재즈-namu-merry-christmas-4-buddhist-carol-jazz.jpg?v=2800e7ba"
+ },
+ {
+  "folder": "NAMU_MERRY_CHRISTMAS_EN",
+  "slug": "나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition",
+  "title": "나무 메리 크리스마스 — 영어 코믹판 (Namu Merry Christmas: The English Comedy Edition)",
+  "genre": "Comic Novelty Christmas (빅밴드 스윙 노벨티·스카·컨트리 투스텝·바버샵 4중창·칼립소·50s 두왑 로큰롤·뮤직홀 왈츠·가스펠 스톰프) × Buddhist Carol",
+  "channel": "굳이 송 (gudi)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "Namu, Fourth Light (I Was Late Again)",
+    "file": "01_namu_fourth_light_i_was_late_again.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_EN/tracks/01_namu_fourth_light_i_was_late_again.mp3",
+    "ms": 120504,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "brass fanfare, sleigh bells, moktak",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male crooner",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:36",
+      "lines": [
+       "Four winters straight I swore I'd be on time",
+       "Set three alarms and a backup chime",
+       "Slipped on the steps with a thermos of tea",
+       "Guess who's last again? Yes, it's me"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "mixed chorus answering",
+      "lines": []
+     },
+     {
+      "tag": "0:36-1:00",
+      "lines": [
+       "Namu, namu, fourth little light",
+       "Everybody's sitting and the candles are bright",
+       "Namu, namu, scoot over please",
+       "Merry little Christmas, I got snow on my knees"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male crooner, spoken asides",
+      "lines": []
+     },
+     {
+      "tag": "1:00-1:24",
+      "lines": [
+       "I brought a present, it's a little bit squished",
+       "Wrapped it myself, it's the thought, I wish",
+       "They passed me a cushion and a cup of hot tea",
+       "Nobody's counting, so I'll count it free"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "mixed chorus answering",
+      "lines": []
+     },
+     {
+      "tag": "1:24-1:48",
+      "lines": [
+       "Namu, namu, fourth little light",
+       "Everybody's sitting and the candles are bright",
+       "Namu, namu, scoot over please",
+       "Merry little Christmas, I got snow on my knees"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "band drops, moktak and bass, spoken",
+      "lines": []
+     },
+     {
+      "tag": "1:48-2:10",
+      "lines": [
+       "Sit still, they said, and I tried, I swear",
+       "Sneezed once, and the candle went out right there"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full brass, sleigh bells return",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:52",
+      "lines": [
+       "Namu, namu, fourth little light",
+       "Everybody's sitting and the candles are bright",
+       "Namu, namu, scoot over please",
+       "Merry little Christmas, I got snow on my knees",
+       "Namu, namu, relit the light",
+       "Merry little Christmas, I'm late but alright"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "brass button, one moktak knock",
+      "lines": []
+     },
+     {
+      "tag": "2:52-3:10",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "Moktak Instead of Jingle (I Lost the Sleigh Bells)",
+    "file": "02_moktak_instead_of_jingle_i_lost_the_sleigh_bells.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_EN/tracks/02_moktak_instead_of_jingle_i_lost_the_sleigh_bells.mp3",
+    "ms": 133296,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "moktak fast pattern alone, horns hit, band kicks in",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:34",
+      "lines": [
+       "They gave me one job for the Christmas show",
+       "Bring the sleigh bells, don't forget, you know",
+       "Checked my bag and I checked my car",
+       "Checked my pockets, but there they aren't"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "gang vocals",
+      "lines": []
+     },
+     {
+      "tag": "0:34-0:44",
+      "lines": [
+       "Knock, knock, who's there?",
+       "Wooden fish, we don't care"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male lead and gang shouts",
+      "lines": []
+     },
+     {
+      "tag": "0:44-1:06",
+      "lines": [
+       "Moktak instead of jingle",
+       "Knock it on the off-beat, mingle",
+       "Who needs bells when you've got wood",
+       "Merry Christmas, sounds pretty good"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:06-1:28",
+      "lines": [
+       "The monk just smiled and he handed it to me",
+       "Said, rhythm's rhythm, wait and see",
+       "Now the whole room's skanking in the snow",
+       "Best sleigh bells we never owned"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male lead and gang shouts",
+      "lines": []
+     },
+     {
+      "tag": "1:28-1:50",
+      "lines": [
+       "Moktak instead of jingle",
+       "Knock it on the off-beat, mingle",
+       "Who needs bells when you've got wood",
+       "Merry Christmas, sounds pretty good"
+      ]
+     },
+     {
+      "tag": "Moktak Break",
+      "lines": []
+     },
+     {
+      "tag": "band stops, moktak solo, horns answer",
+      "lines": []
+     },
+     {
+      "tag": "1:50-2:10",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, double time",
+      "lines": []
+     },
+     {
+      "tag": "2:10-2:48",
+      "lines": [
+       "Moktak instead of jingle",
+       "Knock it on the off-beat, mingle",
+       "Who needs bells when you've got wood",
+       "Merry Christmas, sounds pretty good",
+       "Found the bells in my other coat",
+       "Nah, keep knocking, that's all she wrote"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak knock, horn stab",
+      "lines": []
+     },
+     {
+      "tag": "2:48-3:04",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "The Slowest Man on the Mountain (Walking Meditation Two-Step)",
+    "file": "03_the_slowest_man_on_the_mountain.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_EN/tracks/03_the_slowest_man_on_the_mountain.mp3",
+    "ms": 145128,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "telecaster lick, moktak boots, fiddle",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, deadpan",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:40",
+      "lines": [
+       "In my hometown I was the fastest guy",
+       "Ate my lunch while the clock went by",
+       "Came up the mountain for Christmas break",
+       "They said walk slow, for goodness' sake"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, yodel flip at end",
+      "lines": []
+     },
+     {
+      "tag": "0:40-1:06",
+      "lines": [
+       "I'm the slowest man on the mountain",
+       "Ten whole minutes for a step",
+       "Left boot, breathe, right boot, breathe",
+       "Merry Christmas, I'm not done yet"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:06-1:32",
+      "lines": [
+       "A snail passed by and he tipped his hat",
+       "A sparrow sat on my shoulder flat",
+       "The monk said, friend, you're doing fine",
+       "You finally showed up on your own time"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, yodel flip",
+      "lines": []
+     },
+     {
+      "tag": "1:32-1:58",
+      "lines": [
+       "I'm the slowest man on the mountain",
+       "Ten whole minutes for a step",
+       "Left boot, breathe, right boot, breathe",
+       "Merry Christmas, I'm not done yet"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "pedal steel and bass, soft",
+      "lines": []
+     },
+     {
+      "tag": "1:58-2:22",
+      "lines": [
+       "All my life I was rushing to be",
+       "Somewhere better than here with me"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, fiddle",
+      "lines": []
+     },
+     {
+      "tag": "2:22-3:02",
+      "lines": [
+       "I'm the slowest man on the mountain",
+       "Ten whole minutes for a step",
+       "Left boot, breathe, right boot, breathe",
+       "Merry Christmas, I'm not done yet",
+       "Got there, got there, Christmas Day",
+       "Took me all year, but I'm here to stay"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak boots slow down, telecaster button",
+      "lines": []
+     },
+     {
+      "tag": "3:02-3:18",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "Negotiating with a Magpie (One Persimmon Left)",
+    "file": "04_negotiating_with_a_magpie.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_EN/tracks/04_negotiating_with_a_magpie.mp3",
+    "ms": 104712,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "four-part hum chord, moktak, finger snaps",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "lead vocal, group backing",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:38",
+      "lines": [
+       "One persimmon high on the winter tree",
+       "One hungry magpie staring at me",
+       "I said, I'll trade you a cookie or two",
+       "He said, kkak kkak, that's a no from you"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "four-part harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:38-1:04",
+      "lines": [
+       "Negotiating with a magpie",
+       "On a snowy Christmas Eve",
+       "He won't budge and neither will I",
+       "Till Grandma tells me, leave"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "lead vocal, group backing",
+      "lines": []
+     },
+     {
+      "tag": "1:04-1:30",
+      "lines": [
+       "Grandma said that one's not yours to take",
+       "Leave the last for the little bird's sake",
+       "That's how we did it in the olden days",
+       "One for the sky, and that's how it stays"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "four-part harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:30-1:56",
+      "lines": [
+       "Negotiating with a magpie",
+       "On a snowy Christmas Eve",
+       "He won't budge and neither will I",
+       "Till Grandma tells me, leave"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "bass singer solo, then group",
+      "lines": []
+     },
+     {
+      "tag": "1:56-2:20",
+      "lines": [
+       "Lost the deal, but I won the day",
+       "Gave it away the old Korean way"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "four-part harmony, fuller",
+      "lines": []
+     },
+     {
+      "tag": "2:20-2:58",
+      "lines": [
+       "Negotiating with a magpie",
+       "On a snowy Christmas Eve",
+       "He gets the fruit, and I get to smile",
+       "Merry Christmas, I believe"
+      ]
+     },
+     {
+      "tag": "Tag",
+      "lines": []
+     },
+     {
+      "tag": "barbershop tag, tenor holds high, bass drops low",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:16",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "Tangerine Peel Championship (The Koan Calypso)",
+    "file": "05_tangerine_peel_championship.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_EN/tracks/05_tangerine_peel_championship.mp3",
+    "ms": 126048,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "steel pan melody, congas, moktak",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:38",
+      "lines": [
+       "Every Christmas at the temple door",
+       "We peel tangerines like the year before",
+       "Peel it whole in a single strand",
+       "Win the title in the snowy land"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal answers",
+      "lines": []
+     },
+     {
+      "tag": "0:38-0:50",
+      "lines": [
+       "Snap! There it goes",
+       "Halfway down, everybody knows"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "call and response, handclaps",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:14",
+      "lines": [
+       "Tangerine peel championship",
+       "Every year I lose my grip",
+       "Start again, the old monk grins",
+       "Nobody loses, everybody wins"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:14-1:38",
+      "lines": [
+       "Grandpa did it with his eyes shut tight",
+       "Auntie did it by the candlelight",
+       "I tried slow and I tried with flair",
+       "Still got peel stuck in my hair"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "call and response, handclaps",
+      "lines": []
+     },
+     {
+      "tag": "1:38-2:02",
+      "lines": [
+       "Tangerine peel championship",
+       "Every year I lose my grip",
+       "Start again, the old monk grins",
+       "Nobody loses, everybody wins"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "steel pan and guitar, soft",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:24",
+      "lines": [
+       "Asked the monk how to win the game",
+       "He said eat it, it tastes the same"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, key up",
+      "lines": []
+     },
+     {
+      "tag": "2:24-3:00",
+      "lines": [
+       "Tangerine peel championship",
+       "Every year I lose my grip",
+       "Half for you and half for me",
+       "Merry Christmas, sweet and free"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "steel pan, last moktak",
+      "lines": []
+     },
+     {
+      "tag": "3:00-3:14",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "Hot Chestnut, Hot Fingers (Woodstove Doo-Wop)",
+    "file": "06_hot_chestnut_hot_fingers.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_EN/tracks/06_hot_chestnut_hot_fingers.mp3",
+    "ms": 148296,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "woodstove crackle, piano boogie, sax honk, doo-wop group",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male lead, doo-wop backing",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:34",
+      "lines": [
+       "Put the chestnuts on the woodstove top",
+       "Waited ten whole seconds, then I heard a pop",
+       "Grabbed one quick 'cause I couldn't wait",
+       "Now I'm dancing round like a figure eight"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "lead and group call and response",
+      "lines": []
+     },
+     {
+      "tag": "0:34-0:58",
+      "lines": [
+       "Hot chestnut, hot fingers",
+       "Ooh-wah, ooh-wah",
+       "Blow on it, honey, let it linger",
+       "Shoo-bop, shoo-bop",
+       "Peel one for you and peel one for me",
+       "Merry Christmas by the stove, oh me"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male lead, doo-wop backing",
+      "lines": []
+     },
+     {
+      "tag": "0:58-1:20",
+      "lines": [
+       "She said patience, boy, is a virtue, see",
+       "Virtue and me never did agree",
+       "Snow on the window and the kettle sings",
+       "I'm sucking my thumb like a dozen kings"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "lead and group call and response",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:44",
+      "lines": [
+       "Hot chestnut, hot fingers",
+       "Ooh-wah, ooh-wah",
+       "Blow on it, honey, let it linger",
+       "Shoo-bop, shoo-bop",
+       "Peel one for you and peel one for me",
+       "Merry Christmas by the stove, oh me"
+      ]
+     },
+     {
+      "tag": "Sax Solo",
+      "lines": []
+     },
+     {
+      "tag": "tenor sax honking solo, handclaps",
+      "lines": []
+     },
+     {
+      "tag": "1:44-2:04",
+      "lines": []
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "stop time, moktak and bass",
+      "lines": []
+     },
+     {
+      "tag": "2:04-2:22",
+      "lines": [
+       "Best gift ever in a brown little shell",
+       "Burnt my fingers, but it's worth it, well"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, doo-wop group big",
+      "lines": []
+     },
+     {
+      "tag": "2:22-2:54",
+      "lines": [
+       "Hot chestnut, hot fingers",
+       "Ooh-wah, ooh-wah",
+       "Blow on it, honey, let it linger",
+       "Shoo-bop, shoo-bop",
+       "Peel one for you and peel one for me",
+       "Merry Christmas by the stove, oh me"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "doo-wop final chord, one moktak knock",
+      "lines": []
+     },
+     {
+      "tag": "2:54-3:08",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "My First Saenghwang (A Very Squeaky Snow Waltz)",
+    "file": "07_my_first_saenghwang.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_EN/tracks/07_my_first_saenghwang.mp3",
+    "ms": 131616,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "oom-pah-pah waltz, one squeaky saenghwang chord",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, theatrical",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:40",
+      "lines": [
+       "They handed me seventeen pipes of bamboo",
+       "Said breathe in, breathe out, it'll sing for you",
+       "I blew like a kettle, I blew like a goose",
+       "The snow on the roof nearly shook itself loose"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "mixed singalong, waltz",
+      "lines": []
+     },
+     {
+      "tag": "0:40-1:06",
+      "lines": [
+       "One, two, three, squeak in the snow",
+       "My first saenghwang, out it goes",
+       "One, two, three, wobble and sway",
+       "Merry Christmas the squeaky way"
+      ]
+     },
+     {
+      "tag": "Saenghwang Squeak Break",
+      "lines": []
+     },
+     {
+      "tag": "wobbly saenghwang solo, tuba laughs back",
+      "lines": []
+     },
+     {
+      "tag": "1:06-1:24",
+      "lines": []
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:24-1:48",
+      "lines": [
+       "The old monk said, don't push the wind",
+       "Let the bamboo breathe like a quiet friend",
+       "So I sat very still and I breathed real slow",
+       "And something like starlight came out of the bow"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "mixed singalong",
+      "lines": []
+     },
+     {
+      "tag": "1:48-2:14",
+      "lines": [
+       "One, two, three, squeak in the snow",
+       "My first saenghwang, out it goes",
+       "One, two, three, wobble and sway",
+       "Merry Christmas the squeaky way"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "saenghwang blooms into shimmering harmony, lush and tender",
+      "lines": []
+     },
+     {
+      "tag": "2:14-3:00",
+      "lines": [
+       "One, two, three, hush in the snow",
+       "My first saenghwang, soft and low",
+       "One, two, three, now it can play",
+       "Merry Christmas, the gentle way"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "saenghwang holds one beautiful chord, glockenspiel, fade",
+      "lines": []
+     },
+     {
+      "tag": "3:00-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "Bow Down, Wave Back (Christmas Morning Stomp)",
+    "file": "08_bow_down_wave_back.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_EN/tracks/08_bow_down_wave_back.mp3",
+    "ms": 125016,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "one deep temple bell stroke, organ swell, stomps and claps",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male lead",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:40",
+      "lines": [
+       "Woke up early, for once in my life",
+       "Snow on the hill and the sun shining bright",
+       "Down in the valley the church bell rang",
+       "Up on the mountain, the temple bell sang"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "choir answers",
+      "lines": []
+     },
+     {
+      "tag": "0:40-0:52",
+      "lines": [
+       "What do you do when your neighbor says hi?",
+       "Bow down, wave back, don't be shy"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "choir, call and response",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:18",
+      "lines": [
+       "Bow down, wave back",
+       "Merry Christmas, that's a fact",
+       "Palms together, hats in hand",
+       "Merry Christmas, understand"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female lead",
+      "lines": []
+     },
+     {
+      "tag": "1:18-1:42",
+      "lines": [
+       "The pastor brought cookies, the monk brought tea",
+       "I brought nothing but a clumsy me",
+       "Two kinds of morning and one kind of light",
+       "Everybody's neighbor, and that's alright"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "choir, call and response",
+      "lines": []
+     },
+     {
+      "tag": "1:42-2:08",
+      "lines": [
+       "Bow down, wave back",
+       "Merry Christmas, that's a fact",
+       "Palms together, hats in hand",
+       "Merry Christmas, understand"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "organ and handclaps, soft",
+      "lines": []
+     },
+     {
+      "tag": "2:08-2:30",
+      "lines": [
+       "I was late, I was slow, I lost the bells",
+       "But I found my friends, so all is well"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key up, full choir, sleigh bells enter",
+      "lines": []
+     },
+     {
+      "tag": "2:30-3:16",
+      "lines": [
+       "Bow down, wave back",
+       "Merry Christmas, that's a fact",
+       "Palms together, hats in hand",
+       "Merry Christmas, understand",
+       "Namu, namu, hallelujah day",
+       "Bow down, wave back, Merry Christmas"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "sleigh bells, last organ chord, one moktak knock",
+      "lines": []
+     },
+     {
+      "tag": "3:16-3:34",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition/08.mp3"
+   }
+  ],
+  "updated_at": 1797340004,
+  "cover_source": "https://i.ytimg.com/vi/b5RBnq_tOy0/maxresdefault.jpg",
+  "cover_match": 0.8,
+  "cover_how": "album",
+  "total_ms": 1034616,
+  "cover_file": "나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/나무-메리-크리스마스-영어-코믹판-namu-merry-christmas-the-english-comedy-edition.jpg?v=6649e2eb"
+ },
+ {
+  "folder": "NAMU_MERRY_CHRISTMAS_KO",
+  "slug": "나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition",
+  "title": "나무 메리 크리스마스 — 한국어판 (Namu Merry Christmas: Korean Edition)",
+  "genre": "K-Jazz Pop × Buddhist Carol Jazz (K-팝 스윙·시티팝 재즈 펑크·인디 어쿠스틱 재즈·K-발라드·K-R&B 보사·레트로 듀엣·3/4 왈츠 발라드·가스펠 재즈 앤섬)",
+  "channel": "Miso Beats (miso)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "네 번째 불빛도 나무에 (Namu, Fourth Light)",
+    "file": "01_namu_fourth_light_ko.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_KO/tracks/01_namu_fourth_light_ko.mp3",
+    "ms": 136512,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "sleigh bells, moktak, brass stab, finger snaps",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female group, unison",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:38",
+      "lines": [
+       "돌계단 위로 또 올라와",
+       "네 번째 겨울 이브 오후",
+       "보온병엔 따끈한 유자차",
+       "늦은 사람은 역시 나야"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:38-0:50",
+      "lines": [
+       "서두를 일 하나 없어",
+       "오늘은 그냥 여기 있자"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "three-part harmony, chant hook",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:16",
+      "lines": [
+       "나무 나무 네 번째 불빛",
+       "가지 끝에 하얀 눈 소복",
+       "나무 나무 천천히 와도 돼",
+       "메리 크리스마스 조용히 와"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female group",
+      "lines": []
+     },
+     {
+      "tag": "1:16-1:40",
+      "lines": [
+       "할 일 목록은 집에 두고",
+       "선물 대신 마주 앉아",
+       "아무것도 안 하러 왔는데",
+       "그게 제일 좋은 걸 어떡해"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "three-part harmony, chant hook",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:06",
+      "lines": [
+       "나무 나무 네 번째 불빛",
+       "가지 끝에 하얀 눈 소복",
+       "나무 나무 천천히 와도 돼",
+       "메리 크리스마스 조용히 와"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "soft, glockenspiel and bass, moktak stops",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:26",
+      "lines": [
+       "종소리 대신 숨을 세어",
+       "하나는 올해 하나는 우리"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full group, sleigh bells return",
+      "lines": []
+     },
+     {
+      "tag": "2:26-2:58",
+      "lines": [
+       "나무 나무 네 번째 불빛",
+       "가지 끝에 하얀 눈 소복",
+       "나무 나무 천천히 와도 돼",
+       "메리 크리스마스 조용히 와",
+       "Namu Namu Merry Christmas"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak alone, last brass note",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:12",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "방울 대신 목탁 (Moktak Instead of Jingle)",
+    "file": "02_moktak_instead_of_jingle_ko.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_KO/tracks/02_moktak_instead_of_jingle_ko.mp3",
+    "ms": 177144,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "moktak busy sixteenth pattern alone, then slap bass and band",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:40",
+      "lines": [
+       "썰매 방울 어디 갔나",
+       "창고에 넣고 깜빡했지",
+       "스님이 웃으며 건넨 건",
+       "동글동글 나무 목탁"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female chorus answers",
+      "lines": []
+     },
+     {
+      "tag": "0:40-0:52",
+      "lines": [
+       "똑 똑 똑 똑",
+       "이것도 박자는 박자야"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male lead, female chorus, handclaps",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:18",
+      "lines": [
+       "방울 대신 목탁 똑똑",
+       "캐럴 위에 똑똑 똑",
+       "징글 없어도 괜찮아",
+       "메리 크리스마스 똑똑 똑"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:18-1:42",
+      "lines": [
+       "베이스는 둥둥 따라오고",
+       "기타는 슬쩍 눈치 보네",
+       "목탁 하나에 다들 춤을",
+       "이게 바로 산사 스타일"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male lead, female chorus, handclaps",
+      "lines": []
+     },
+     {
+      "tag": "1:42-2:08",
+      "lines": [
+       "방울 대신 목탁 똑똑",
+       "캐럴 위에 똑똑 똑",
+       "징글 없어도 괜찮아",
+       "메리 크리스마스 똑똑 똑"
+      ]
+     },
+     {
+      "tag": "Moktak Break",
+      "lines": []
+     },
+     {
+      "tag": "band stops, moktak solo, brass answers",
+      "lines": []
+     },
+     {
+      "tag": "2:08-2:26",
+      "lines": []
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, key up",
+      "lines": []
+     },
+     {
+      "tag": "2:26-2:56",
+      "lines": [
+       "방울 대신 목탁 똑똑",
+       "캐럴 위에 똑똑 똑",
+       "징글 없어도 괜찮아",
+       "메리 크리스마스 똑똑 똑"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak slows, one last knock",
+      "lines": []
+     },
+     {
+      "tag": "2:56-3:10",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "한 걸음씩, 포행 (Walking Meditation Shuffle)",
+    "file": "03_walking_meditation_shuffle_ko.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_KO/tracks/03_walking_meditation_shuffle_ko.mp3",
+    "ms": 152352,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "moktak like footsteps, acoustic guitar, flugelhorn",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:44",
+      "lines": [
+       "왼발은 사각 오른발도 사각",
+       "갈 곳은 딱히 없는 아침",
+       "마당은 하얗고 넓은데",
+       "걸음은 자꾸 안으로 가"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, flugelhorn answers",
+      "lines": []
+     },
+     {
+      "tag": "0:44-1:10",
+      "lines": [
+       "천천히 천천히 걸어가",
+       "서둘러도 성탄은 와",
+       "한 걸음 한 숨 한 발자국",
+       "메리 메리 이건 내 거야"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:10-1:36",
+      "lines": [
+       "시내는 쇼핑백 가득",
+       "여기서 바쁜 건 안개뿐",
+       "참새 한 마리 세 걸음 뒤",
+       "내 박자 따라오는 중"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male vocal, flugelhorn answers",
+      "lines": []
+     },
+     {
+      "tag": "1:36-2:02",
+      "lines": [
+       "천천히 천천히 걸어가",
+       "서둘러도 성탄은 와",
+       "한 걸음 한 숨 한 발자국",
+       "메리 메리 이건 내 거야"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "humming, guitar and bass only",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:26",
+      "lines": [
+       "소나무 앞에서 돌아서",
+       "같은 길 이제 둘이서"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full, warm",
+      "lines": []
+     },
+     {
+      "tag": "2:26-3:04",
+      "lines": [
+       "천천히 천천히 걸어가",
+       "서둘러도 성탄은 와",
+       "한 걸음 한 숨 한 발자국",
+       "메리 메리 이건 내 거야",
+       "왼발 오른발 메리 크리스마스"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "moktak footsteps fade, last flugelhorn",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:20",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "까치밥 하나 남겨 두고 (One Persimmon for the Magpie)",
+    "file": "04_one_persimmon_for_the_magpie_ko.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_KO/tracks/04_one_persimmon_for_the_magpie_ko.mp3",
+    "ms": 226272,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "solo piano, soft vibraphone",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, soft",
+      "lines": []
+     },
+     {
+      "tag": "0:20-0:50",
+      "lines": [
+       "감을 따던 할머니 손",
+       "마지막 하나는 두셨지",
+       "저건 누구 몫이에요",
+       "까치 거란다 웃으시며"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, warmer",
+      "lines": []
+     },
+     {
+      "tag": "0:50-1:20",
+      "lines": [
+       "까치밥 하나 남겨 두고",
+       "겨울을 나는 마음",
+       "다 갖지 않아도 따뜻해",
+       "메리 크리스마스 그 가지 위로"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, brushes enter",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:48",
+      "lines": [
+       "올해도 그 나무 앞에",
+       "주홍빛 하나 걸려 있네",
+       "눈 덮인 가지 끝에서",
+       "작은 새가 고맙대요"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:48-2:18",
+      "lines": [
+       "까치밥 하나 남겨 두고",
+       "겨울을 나는 마음",
+       "다 갖지 않아도 따뜻해",
+       "메리 크리스마스 그 가지 위로"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "piano and vibraphone, tender",
+      "lines": []
+     },
+     {
+      "tag": "2:18-2:42",
+      "lines": [
+       "내 것 하나 덜어 놓으면",
+       "누군가의 저녁이 돼"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "emotional crescendo, string pad",
+      "lines": []
+     },
+     {
+      "tag": "2:42-3:12",
+      "lines": [
+       "까치밥 하나 남겨 두고",
+       "겨울을 나는 마음",
+       "다 갖지 않아도 따뜻해",
+       "메리 크리스마스 그 가지 위로"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "solo piano, soft moktak tap, fade",
+      "lines": []
+     },
+     {
+      "tag": "3:12-3:30",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "귤 한 알의 화두 (Tangerine Koan)",
+    "file": "05_tangerine_koan_ko.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_KO/tracks/05_tangerine_koan_ko.mp3",
+    "ms": 135600,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "nylon guitar, flute, moktak clicks",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:14",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:14-0:40",
+      "lines": [
+       "겨울 귤 한 알을 집어",
+       "껍질을 한 줄로 까 볼까",
+       "중간에 툭 끊어지면",
+       "처음부터 다시 하기"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "0:40-0:52",
+      "lines": [
+       "이게 다야 이게 선이래",
+       "웃음이 먼저 나와"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "layered harmonies",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:18",
+      "lines": [
+       "귤 한 알의 화두",
+       "작고 동그란 해님",
+       "다 까고 나면 누가 남아",
+       "반은 나 반은 너"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:18-1:42",
+      "lines": [
+       "창틀엔 씨앗 다섯 개",
+       "지붕엔 눈 주전자는 쉿",
+       "뜻이 뭐냐 물었더니",
+       "지금 먹어라 하시네"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "layered harmonies",
+      "lines": []
+     },
+     {
+      "tag": "1:42-2:08",
+      "lines": [
+       "귤 한 알의 화두",
+       "작고 동그란 해님",
+       "다 까고 나면 누가 남아",
+       "반은 나 반은 너"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "guitar and Rhodes, whisper soft",
+      "lines": []
+     },
+     {
+      "tag": "2:08-2:28",
+      "lines": [
+       "손끝엔 여름 냄새",
+       "십이월에 피는 오후"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "warm, fuller harmonies",
+      "lines": []
+     },
+     {
+      "tag": "2:28-3:00",
+      "lines": [
+       "귤 한 알의 화두",
+       "작고 동그란 해님",
+       "다 까고 나면 누가 남아",
+       "메리 크리스마스 반은 너"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "flute, moktak, fade",
+      "lines": []
+     },
+     {
+      "tag": "3:00-3:16",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "장작 난로 옆 군밤 두 알 (Chestnuts by the Woodstove)",
+    "file": "06_chestnuts_by_the_woodstove_ko.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_KO/tracks/06_chestnuts_by_the_woodstove_ko.mp3",
+    "ms": 141288,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "woodstove crackle, piano, trumpet riff",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:12",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:12-0:24",
+      "lines": [
+       "칼집은 내가 냈잖아",
+       "제일 맛있는 군밤 맛 봐"
+      ]
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "0:24-0:36",
+      "lines": [
+       "하나만 내고 다 태웠지",
+       "그래도 냄새는 인정해"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, harmony",
+      "lines": []
+     },
+     {
+      "tag": "0:36-1:02",
+      "lines": [
+       "탁탁 난로가 인사해",
+       "군밤 두 알 눈은 펑펑",
+       "하나는 너 하나는 나",
+       "메리 크리스마스 난롯가"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:02-1:14",
+      "lines": [
+       "호호 불어 아직 뜨거워"
+      ]
+     },
+     {
+      "tag": "male vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:14-1:26",
+      "lines": [
+       "기다림은 내 체질 아냐"
+      ]
+     },
+     {
+      "tag": "duet",
+      "lines": []
+     },
+     {
+      "tag": "1:26-1:40",
+      "lines": [
+       "주전자 노래만 들리는",
+       "작고 구운 행복 한 줌"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "duet, harmony",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:06",
+      "lines": [
+       "탁탁 난로가 인사해",
+       "군밤 두 알 눈은 펑펑",
+       "하나는 너 하나는 나",
+       "메리 크리스마스 난롯가"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "handclaps, bass and moktak only",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:28",
+      "lines": [
+       "갈색 껍질 속 선물",
+       "가게엔 없는 걸 너도 알지"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "full band, key up, duet",
+      "lines": []
+     },
+     {
+      "tag": "2:28-2:58",
+      "lines": [
+       "탁탁 난로가 인사해",
+       "군밤 두 알 눈은 펑펑",
+       "하나는 너 하나는 나",
+       "메리 크리스마스 난롯가",
+       "탁탁 메리 크리스마스"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "woodstove crackle, sax note, moktak",
+      "lines": []
+     },
+     {
+      "tag": "2:58-3:14",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "생황이 부는 눈 왈츠 (Saenghwang Snow Waltz)",
+    "file": "07_saenghwang_snow_waltz_ko.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_KO/tracks/07_saenghwang_snow_waltz_ko.mp3",
+    "ms": 172824,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "saenghwang chord cluster, piano in three, celesta",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, soft",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:48",
+      "lines": [
+       "밤이 내려 앉은 마당",
+       "생황이 숨을 불면",
+       "화음이 하나 둘 피어",
+       "눈송이로 흩어져"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, saenghwang answers",
+      "lines": []
+     },
+     {
+      "tag": "0:48-1:18",
+      "lines": [
+       "하나 둘 셋 눈의 왈츠",
+       "처마 끝에 맴도는 빛",
+       "하나 둘 셋 돌고 돌아",
+       "메리 크리스마스 고요한 밤"
+      ]
+     },
+     {
+      "tag": "Saenghwang Interlude",
+      "lines": []
+     },
+     {
+      "tag": "saenghwang melody, brushes in three",
+      "lines": []
+     },
+     {
+      "tag": "1:18-1:40",
+      "lines": []
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:40-2:06",
+      "lines": [
+       "대나무 열일곱 개",
+       "바람이 사는 집이래",
+       "작은 숨 하나 모아서",
+       "겨울을 노래하네"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "female vocal, saenghwang answers",
+      "lines": []
+     },
+     {
+      "tag": "2:06-2:36",
+      "lines": [
+       "하나 둘 셋 눈의 왈츠",
+       "처마 끝에 맴도는 빛",
+       "하나 둘 셋 돌고 돌아",
+       "메리 크리스마스 고요한 밤"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "strings swell, warm",
+      "lines": []
+     },
+     {
+      "tag": "2:36-3:06",
+      "lines": [
+       "하나 둘 셋 눈의 왈츠",
+       "처마 끝에 맴도는 빛",
+       "하나 둘 셋 돌고 돌아",
+       "메리 크리스마스 오늘 밤"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "saenghwang holds one chord, fade",
+      "lines": []
+     },
+     {
+      "tag": "3:06-3:24",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "성탄 아침, 합장하고 인사 (Bowing to Christmas Morning)",
+    "file": "08_bowing_to_christmas_morning_ko.mp3",
+    "src": "/mnt/external/suno-playlist/input/NAMU_MERRY_CHRISTMAS_KO/tracks/08_bowing_to_christmas_morning_ko.mp3",
+    "ms": 162216,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "one deep temple bell stroke, piano, moktak, handclaps",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:16",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female lead",
+      "lines": []
+     },
+     {
+      "tag": "0:16-0:42",
+      "lines": [
+       "동쪽 담장 위로 해가",
+       "눈 덮인 지붕 키 큰 솔",
+       "부스스한 얼굴들 모여",
+       "두 손이 가만 모여져"
+      ]
+     },
+     {
+      "tag": "Pre-Chorus",
+      "lines": []
+     },
+     {
+      "tag": "male harmony joins",
+      "lines": []
+     },
+     {
+      "tag": "0:42-0:54",
+      "lines": [
+       "누구든 어떤 날씨든",
+       "오늘은 고개 숙여요"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group, call and response",
+      "lines": []
+     },
+     {
+      "tag": "0:54-1:20",
+      "lines": [
+       "메리 크리스마스 두 손 모아",
+       "살짝 숙여 안녕 인사",
+       "이 담장에서 저 담장까지",
+       "메리 크리스마스 문을 열어"
+      ]
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "male lead",
+      "lines": []
+     },
+     {
+      "tag": "1:20-1:46",
+      "lines": [
+       "골짜기 성당 종이 울려",
+       "산에선 우리 절을 해",
+       "아침은 두 가지 빛은 하나",
+       "오늘은 모두 이웃이야"
+      ]
+     },
+     {
+      "tag": "Chorus",
+      "lines": []
+     },
+     {
+      "tag": "group, call and response",
+      "lines": []
+     },
+     {
+      "tag": "1:46-2:12",
+      "lines": [
+       "메리 크리스마스 두 손 모아",
+       "살짝 숙여 안녕 인사",
+       "이 담장에서 저 담장까지",
+       "메리 크리스마스 문을 열어"
+      ]
+     },
+     {
+      "tag": "Bridge",
+      "lines": []
+     },
+     {
+      "tag": "soft, piano and organ, moktak stops",
+      "lines": []
+     },
+     {
+      "tag": "2:12-2:34",
+      "lines": [
+       "같은 나무 아래 네 번째 겨울",
+       "곁에 있어 줘서 고마워"
+      ]
+     },
+     {
+      "tag": "Final Chorus",
+      "lines": []
+     },
+     {
+      "tag": "key up, full group, sleigh bells enter",
+      "lines": []
+     },
+     {
+      "tag": "2:34-3:18",
+      "lines": [
+       "메리 크리스마스 두 손 모아",
+       "살짝 숙여 안녕 인사",
+       "이 담장에서 저 담장까지",
+       "메리 크리스마스 문을 열어",
+       "나무 나무 메리 크리스마스",
+       "두 손 모아"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "sleigh bells fade, moktak, last organ chord",
+      "lines": []
+     },
+     {
+      "tag": "3:18-3:36",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition/08.mp3"
+   }
+  ],
+  "updated_at": 1797340005,
+  "cover_source": "https://i.ytimg.com/vi/l123tfgioug/maxresdefault.jpg",
+  "cover_match": 0.9,
+  "cover_how": "album",
+  "total_ms": 1304208,
+  "cover_file": "나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/나무-메리-크리스마스-한국어판-namu-merry-christmas-korean-edition.jpg?v=abfb9ae3"
+ },
+ {
   "folder": "NEON_HANJUNG",
   "slug": "neon-hanjung-네온-한중",
   "title": "NEON HANJUNG (네온 한중)",
@@ -109380,6 +114880,316 @@
   "total_ms": 1185624,
   "cover_file": "야행-夜行-night-procession.jpg",
   "cover_url": "https://audio.yojosuknam.com/cover/야행-夜行-night-procession.jpg?v=fb3607c4"
+ },
+ {
+  "folder": "YEONGSAN_CAROL_SUITE",
+  "slug": "영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite",
+  "title": "영산회상 성탄 모음곡 — 산사에서 올리는 캐럴 (Yeongsan Carol Suite)",
+  "genre": "불교음악 × 캐럴 (영산회상 정악 모음곡 형식 — 상령산·중령산·세령산·가락덜이·삼현도드리·염불도드리·타령·군악, 정가 보컬 2)",
+  "channel": "Hanguk Sounds (hanji)",
+  "tracks": [
+   {
+    "n": 1,
+    "title": "범종 아래 첫 별",
+    "file": "01_first_star_beneath_the_temple_bell.mp3",
+    "src": "/mnt/external/suno-playlist/input/YEONGSAN_CAROL_SUITE/tracks/01_first_star_beneath_the_temple_bell.mp3",
+    "ms": 197400,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite/01.mp3"
+   },
+   {
+    "n": 2,
+    "title": "요령이 흔들리는 성탄 전야",
+    "file": "02_handbell_on_christmas_eve.mp3",
+    "src": "/mnt/external/suno-playlist/input/YEONGSAN_CAROL_SUITE/tracks/02_handbell_on_christmas_eve.mp3",
+    "ms": 174960,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite/02.mp3"
+   },
+   {
+    "n": 3,
+    "title": "여물통에 쌓이는 눈",
+    "file": "03_snow_in_the_manger.mp3",
+    "src": "/mnt/external/suno-playlist/input/YEONGSAN_CAROL_SUITE/tracks/03_snow_in_the_manger.mp3",
+    "ms": 163392,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite/03.mp3"
+   },
+   {
+    "n": 4,
+    "title": "먼 데서 온 아기의 생일",
+    "file": "04_a_birthday_from_afar.mp3",
+    "src": "/mnt/external/suno-playlist/input/YEONGSAN_CAROL_SUITE/tracks/04_a_birthday_from_afar.mp3",
+    "ms": 183192,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "yoryeong handbell once, geomungo and daegeum",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:24",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "female jeongga vocal, long sustained vowels",
+      "lines": []
+     },
+     {
+      "tag": "0:24-1:04",
+      "lines": [
+       "먼 데서 온 아기 하나",
+       "별을 따라 오셨다지",
+       "산 너머 마을 사람들",
+       "오늘 밤 잔치라 하네"
+      ]
+     },
+     {
+      "tag": "Interlude",
+      "lines": []
+     },
+     {
+      "tag": "daegeum echoes the melody",
+      "lines": []
+     },
+     {
+      "tag": "1:04-1:22",
+      "lines": []
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "female jeongga vocal",
+      "lines": []
+     },
+     {
+      "tag": "1:22-2:02",
+      "lines": [
+       "우리 절 마당에도",
+       "등 하나 더 밝히고",
+       "이웃의 기쁜 날을",
+       "고요히 함께하오"
+      ]
+     },
+     {
+      "tag": "Interlude",
+      "lines": []
+     },
+     {
+      "tag": "haegeum and geomungo, janggu soft",
+      "lines": []
+     },
+     {
+      "tag": "2:02-2:20",
+      "lines": []
+     },
+     {
+      "tag": "Verse 3",
+      "lines": []
+     },
+     {
+      "tag": "female jeongga vocal, warmer",
+      "lines": []
+     },
+     {
+      "tag": "2:20-3:04",
+      "lines": [
+       "눈 덮인 처마 아래",
+       "축하의 말 한 자락",
+       "아가야 평안하소서",
+       "메리 크리스마스"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "daegeum long tone, geomungo last pluck",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:36",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite/04.mp3"
+   },
+   {
+    "n": 5,
+    "title": "마을로 내려가는 등불 행렬",
+    "file": "05_lantern_procession_to_the_village.mp3",
+    "src": "/mnt/external/suno-playlist/input/YEONGSAN_CAROL_SUITE/tracks/05_lantern_procession_to_the_village.mp3",
+    "ms": 161952,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite/05.mp3"
+   },
+   {
+    "n": 6,
+    "title": "두 종소리가 만나는 골짜기",
+    "file": "06_two_bells_in_one_valley.mp3",
+    "src": "/mnt/external/suno-playlist/input/YEONGSAN_CAROL_SUITE/tracks/06_two_bells_in_one_valley.mp3",
+    "ms": 186720,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite/06.mp3"
+   },
+   {
+    "n": 7,
+    "title": "눈 내리는 절 마당의 나눔",
+    "file": "07_sharing_in_the_snowy_courtyard.mp3",
+    "src": "/mnt/external/suno-playlist/input/YEONGSAN_CAROL_SUITE/tracks/07_sharing_in_the_snowy_courtyard.mp3",
+    "ms": 137712,
+    "instrumental": true,
+    "lyrics": [],
+    "url": "https://audio.yojosuknam.com/audio/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite/07.mp3"
+   },
+   {
+    "n": 8,
+    "title": "모두의 잔칫날",
+    "file": "08_everyones_feast_day.mp3",
+    "src": "/mnt/external/suno-playlist/input/YEONGSAN_CAROL_SUITE/tracks/08_everyones_feast_day.mp3",
+    "ms": 108072,
+    "instrumental": false,
+    "lyrics": [
+     {
+      "tag": "Intro",
+      "lines": []
+     },
+     {
+      "tag": "taepyeongso call, pyeonjong chimes, drums enter",
+      "lines": []
+     },
+     {
+      "tag": "0:00-0:18",
+      "lines": []
+     },
+     {
+      "tag": "Verse 1",
+      "lines": []
+     },
+     {
+      "tag": "mixed unison chorus, jeongga style",
+      "lines": []
+     },
+     {
+      "tag": "0:18-0:52",
+      "lines": [
+       "산에도 눈이 오고",
+       "마을에도 눈이 와",
+       "등불은 둘이어도",
+       "밤은 하나였네"
+      ]
+     },
+     {
+      "tag": "Refrain",
+      "lines": []
+     },
+     {
+      "tag": "full chorus, festive",
+      "lines": []
+     },
+     {
+      "tag": "0:52-1:22",
+      "lines": [
+       "얼씨구 잔칫날",
+       "너와 나의 잔칫날",
+       "종소리 둘이 울려",
+       "메리 크리스마스"
+      ]
+     },
+     {
+      "tag": "Instrumental Break",
+      "lines": []
+     },
+     {
+      "tag": "piri and taepyeongso melody, drums",
+      "lines": []
+     },
+     {
+      "tag": "1:22-1:46",
+      "lines": []
+     },
+     {
+      "tag": "Verse 2",
+      "lines": []
+     },
+     {
+      "tag": "mixed unison chorus",
+      "lines": []
+     },
+     {
+      "tag": "1:46-2:20",
+      "lines": [
+       "떡 한 접시 나누고",
+       "차 한 잔 건네면",
+       "먼 데서 온 손님도",
+       "이웃이 되는 아침"
+      ]
+     },
+     {
+      "tag": "Final Refrain",
+      "lines": []
+     },
+     {
+      "tag": "full chorus and ensemble, pyeonjong chimes",
+      "lines": []
+     },
+     {
+      "tag": "2:20-3:04",
+      "lines": [
+       "얼씨구 잔칫날",
+       "너와 나의 잔칫날",
+       "종소리 둘이 울려",
+       "메리 크리스마스",
+       "얼씨구 좋다"
+      ]
+     },
+     {
+      "tag": "Outro",
+      "lines": []
+     },
+     {
+      "tag": "yoryeong handbell, one deep temple bell stroke, ensemble final cadence",
+      "lines": []
+     },
+     {
+      "tag": "3:04-3:30",
+      "lines": []
+     },
+     {
+      "tag": "End",
+      "lines": []
+     }
+    ],
+    "url": "https://audio.yojosuknam.com/audio/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite/08.mp3"
+   }
+  ],
+  "updated_at": 1797340004,
+  "cover_source": "https://i.ytimg.com/vi/8f4IbZ6CIg8/maxresdefault.jpg",
+  "cover_match": 0.9,
+  "cover_how": "album",
+  "total_ms": 1313400,
+  "cover_file": "영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite.jpg",
+  "cover_url": "https://audio.yojosuknam.com/cover/영산회상-성탄-모음곡-산사에서-올리는-캐럴-yeongsan-carol-suite.jpg?v=6173668d"
  },
  {
   "folder": "bamboo_and_blue",
