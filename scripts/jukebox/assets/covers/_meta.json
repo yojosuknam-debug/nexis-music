@@ -1230,5 +1230,29 @@
   "src": "/mnt/external/suno-playlist/output/영산회상_성탄_모음곡_—_산사에서_올리는_캐럴_(Yeongsan_Carol_Suite)_project/thumbnail.png",
   "project": "영산회상_성탄_모음곡_—_산사에서_올리는_캐럴_(Yeongsan_Carol_Suite)_project",
   "match_score": 1.0
+ },
+ "by-heart-ii-bible-verses-for-a-new-year": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/By_Heart_II_(Bible_Verses_for_a_New_Year)_project/thumbnail.png",
+  "project": "By_Heart_II_(Bible_Verses_for_a_New_Year)_project",
+  "match_score": 1.0
+ },
+ "한풀이-iii-첫-북-hanpuri-iii-the-first-drum": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/한풀이_III:_첫_북_(Hanpuri_III:_The_First_Drum)_project/thumbnail.png",
+  "project": "한풀이_III:_첫_북_(Hanpuri_III:_The_First_Drum)_project",
+  "match_score": 1.0
+ },
+ "longer-light-guitar-jazz-for-a-new-year": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/Longer_Light_(Guitar_Jazz_for_a_New_Year)_project/thumbnail.png",
+  "project": "Longer_Light_(Guitar_Jazz_for_a_New_Year)_project",
+  "match_score": 1.0
+ },
+ "새-달력-두-권-two-new-calendars": {
+  "kind": "project_thumbnail",
+  "src": "/mnt/external/suno-playlist/output/새_달력_두_권_(Two_New_Calendars)_project/thumbnail.png",
+  "project": "새_달력_두_권_(Two_New_Calendars)_project",
+  "match_score": 1.0
  }
 }
