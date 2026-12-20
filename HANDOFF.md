@@ -1,5 +1,17 @@
 # HANDOFF — 창 인계 기록 (최근 5개, 새 항목이 맨 위)
 
+## 2026-12-20 23:05 · end — 라디오 크리스마스 초대곡 2곡(D.J. Highlanders) 준비 완료, **방송 반영은 답장 대기** (DESKTOP)
+- 상태: 코드 커밋+push. **미니PC 반영(음원 복사·nexis-radio 재시작)은 안 함** — 두 곡은 아직 방송에 안 나간다. 음원이 미니PC에 없으면 초대곡은 조용히 건너뛰므로 push·자동 pull 만으로는 나가지 않는다(시험 확인).
+- 한 일: `scripts/radio/guests.json`(곡·크레딧·until)·`guests.py`(고르기)·`streamer.py play_guest()`. 앨범 사이에 90분마다 1곡씩 번갈아(실제 90~120분 간격 예상). 2026-12-25 23:59 KST 까지 끝나지 않는 곡은 시작 안 함(자동 종료), 방송용 커버는 R2 `radio/guests/` 에 올렸다가 기간 1시간 뒤 첫 앨범 경계에서 삭제. 로컬 시험: 정상·깨진 설정 둘 다 본방송 유지, 웹 앨범 줄에 크레딧 전문.
+- 멈춘 이유: 서면 허락(12-20 수신)은 `music.nexis-lab.com/radio` 만 적혀 있는데, 유튜브 라이브가 같은 소리(`live.mp3`)를 받아 동시에 나간다. 정식 유통곡이라 Content ID 로 라이브가 끊길 수 있음(등록 여부 미확인). 유튜브 포함 허락 + 채널 허용을 묻는 메일은 사용자 말로는 피클이 보냄·답장 대기. 연결된 Gmail 보낸편지함에서는 그 메일이 안 보였음(12-20 22시대 확인).
+- 확인 못 한 것: 실방송 송출·ICY 제목·/radio 표시(반영 후 확인) · 유튜브 라이브 화면은 크레딧 뒷부분이 잘림(1줄).
+- 다음 할 일(답장이 '유튜브도 OK'면, 재시작은 사용자 승인 후):
+  1. 미니PC `/mnt/external/nexis-music` 에서 pull → `.gitignore` 에 `/scripts/radio/guests/` 가 들어온 것 확인 **후에** 이 PC `scripts/radio/guests/` 의 mp3 2·jpg 2 를 같은 경로로 복사(순서가 바뀌면 자동 발행의 `git add -A` 가 음원을 GitHub 에 올린다).
+  2. `docker restart nexis-radio` 만(빌드 불필요, 다른 컨테이너 금지). 재시작 직후 첫 곡이 초대곡 → 로그 `★ 초대곡`·live.mp3·ICY·/radio·유튜브 라이브 확인.
+  3. Dario 에게 on air 회신(웹·직통·@yojosuknamradio 링크).
+  4. 12-26: 미니PC·이 PC 의 `scripts/radio/guests/` 음원 삭제, guests.json `items` 비우기. 12-25 까지 답이 없으면 반영하지 않고 이것만 한다.
+- 주의: 음원·커버는 재배포 금지(git 제외). 프레스킷의 나머지 3개(zip·Só Nós Dois·UN CERCHIO DI LUCE)는 허락 밖. 미니PC 접속은 Windows OpenSSH(`C:/Windows/System32/OpenSSH/ssh.exe`)로만 됨.
+
 ## 2026-12-11 · end — 발행 문 채널 오판 수정(MADANG_GROOVE) · 희망 6앨범 업로드 진행 중 (DESKTOP)
 - 상태: release_gate.py 커밋+push. 미니PC auto_publish가 실행 때 `git pull --ff-only` → push가 곧 배포. 18:30 자동 발행부터 적용.
 - 한 일: MADANG_GROOVE(다 온다! 판소리 그루브 마당)가 유튜브엔 있는데 '유튜브 대기'에 영구히 걸림 → album.md 채널 줄 'Miso Beats (miso) — 12-08 … gudi → miso 이동'의 메모에서 gudi를 읽어 채널을 굳이 송으로 오판. `is_released`가 채널 표기의 ' — ' 앞만 읽게 수정. 시험: MADANG_GROOVE True · 빈 방석 True(회귀 없음) · 미업로드 극지 기지 False.
@@ -29,10 +41,3 @@
 - 한 일: `docs/research/2026-12-03_불교음악-장르-시장-기독교혼합.md`(+_prompts, 색인 1줄). 범패·화청·염불·게송·쇼묘·티베트 챈트, 조계사 성탄 트리 점등(이웃 종교 축하 틀)·뉴진스님 동남아 공연 취소, 금지선(불상 소품·승복·경전 개사·개종 서사). 사용자 방향 = 불교음악 그릇에 기독교·일상 주제(§7). 기존 3장 조회 19~155(§8).
 - 다음 할 일: 시험곡 원고는 suno-playlist-video `input/PARABLES_AT_THE_GATE/` — 사용자 Suno 생성·청취 후 확장.
 - 주의: 본편 조사는 suno-playlist-video `docs/research/2026-11-24_불교음악-캐럴-퓨전.md`.
-
-## 2026-11-23 22:20 · end — 예배 22시 회차 503 실패 대응: 송출 재시도 + 빈 예정 방송 자동 삭제 (DESKTOP-8ISD10M)
-- 상태: fdbdc6f push · 미니PC `/mnt/external/nexis-music` pull 완료(크론이 레포 스크립트를 직접 실행 → 별도 배포 없음)
-- 한 일: 11-23 21:55 ko 회차가 `liveBroadcasts.bind` HTTP 503(유튜브 일시 장애, 11-06 이후 약 140회 중 첫 사례)으로 실패 → 공개 '예정 방송' ygzEr9oS8Pk 남은 것 API로 삭제(예정 방송 0개 확인). `scripts/worship/worship_onair.py`에 `call()` 추가 = 5xx·연결오류면 10·30·60초 재시도(스트림 조회·insert·bind), bind 전 실패면 만든 방송 자동 삭제(알림에 표시). 미니PC venv에서 가짜 503/403 시험 3건 통과, 01시 en `--dry` 정상.
-- 레포 밖 변경: 유튜브 예배 채널 방송 1개 삭제 · 메모리 radio-worship-plan 갱신.
-- 확인 못 한 것: 실제 5xx 발생 시 재시도·자동 삭제 실전 동작(장애가 다시 나야 확인). 22시 회차는 재송출 안 함(사용자 결정).
-- 다음 할 일: 11-24 아침 `/mnt/external/nexis-worship/logs/onair-2026-11-24.log`로 01·04·07시 회차 정상 확인. 위 11-22 항목의 hymn_upload.log 확인도 그대로 남음.

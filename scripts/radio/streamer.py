@@ -47,6 +47,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "jukebox"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import _env  # noqa: E402
+import guests  # noqa: E402  — 기간 한정 초대곡(guests.json)
 import schedule  # noqa: E402  — 시간대 편성(schedule.json)
 
 import boto3  # noqa: E402
@@ -434,6 +435,33 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             log(f"[경고] 편성표 올리기 실패({type(e).__name__})")
 
+    guest_list, guest_covers = guests.Guests(), set()
+
+    def play_guest() -> None:
+        """앨범 사이에 기간 한정 초대곡 1곡. 초대곡 문제로 본방송이 멈추지 않게 한다."""
+        try:
+            t = clock.stream_wall()
+            for g in guests.load().get("items", []):        # 기간이 끝난 커버는 공개 저장소에서 지운다
+                if t > guests.until_ts(g) + 3600 and g["id"] not in guest_covers:
+                    s3.delete_object(Bucket=bucket, Key=f"{prefix}/guests/{g['cover']}")
+                    guest_covers.add(g["id"])
+            g = guest_list.next(t)
+            if not g:
+                return
+            key = f"{prefix}/guests/{g['cover']}"
+            put(s3, bucket, key, (guests.DIR / g["cover"]).read_bytes(), "image/jpeg", "public, max-age=3600")
+            album = guests.as_album(g, f"{public}/{key}")
+        except Exception as e:  # noqa: BLE001
+            log(f"[경고] 초대곡 건너뜀({type(e).__name__})")
+            return
+        now.publish(album, 0, t)
+        mirror.meta(guests.icy(g))
+        log(f"★ 초대곡 {guests.icy(g)}")
+        if not play_track(enc, clock, str(guests.DIR / g["file"])):
+            log("  [경고] 초대곡 재생 실패 — 건너뜀")
+        if not stop.is_set():
+            clock.feed(enc, b"\0" * (int(BPS * ALBUM_GAP) // 4 * 4))
+
     outdir = Path(tempfile.mkdtemp(prefix="nexis-radio-"))
     enc = encoder(outdir)
     up = Uploader(s3, bucket, prefix, outdir)
@@ -448,6 +476,9 @@ def main() -> int:
     try:
         while not stop.is_set():
             send_schedule()
+            play_guest()
+            if stop.is_set():
+                break
             album = picker.next(clock.stream_wall())
             log(f"▶ 앨범 {album['title']} ({len(album['tracks'])}곡)")
             for i, t in enumerate(album["tracks"]):
