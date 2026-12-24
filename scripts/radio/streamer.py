@@ -234,7 +234,8 @@ class NowPlaying:
             return {"at": int(start * 1000), "ms": t["ms"], "n": t["n"], "title": t["title"],
                     "youtube": t.get("youtube", ""), "album": album["title"],
                     "channel": album.get("channel", ""), "cover": album["cover"], "page": album["page"],
-                    "video": album.get("video", ""), "station": album.get("station", "")}
+                    "video": album.get("video", ""), "station": album.get("station", ""),
+                    "web_only": bool(album.get("web_only"))}
 
         tracks = album["tracks"]
         cur = item(tracks[idx], at)
@@ -371,6 +372,7 @@ class Clock:
         self.wall0 = time.time()
         self.sent = 0
         self.mirror = mirror
+        self.web_only = False
 
     def stream_wall(self) -> float:
         """지금 밀어 넣는 소리가 방송 시각으로 언제인가."""
@@ -379,7 +381,8 @@ class Clock:
     def feed(self, enc: subprocess.Popen, data: bytes) -> None:
         enc.stdin.write(data)
         if self.mirror:
-            self.mirror.put(data)
+            # 초대곡은 웹 라디오(HLS) 전용 — 유튜브 라이브가 받는 직통(live.mp3)에는 무음을 보낸다
+            self.mirror.put(b"\0" * len(data) if self.web_only else data)
         self.sent += len(data)
         ahead = self.sent / BPS - (time.monotonic() - self.t0)
         if ahead > LEAD:
@@ -455,9 +458,14 @@ def main() -> int:
             log(f"[경고] 초대곡 건너뜀({type(e).__name__})")
             return
         now.publish(album, 0, t)
-        mirror.meta(guests.icy(g))
-        log(f"★ 초대곡 {guests.icy(g)}")
-        if not play_track(enc, clock, str(guests.DIR / g["file"])):
+        mirror.meta("yojosuknam Radio")      # 직통(유튜브 등)에는 곡 정보도 내보내지 않는다
+        log(f"★ 초대곡(웹 전용) {guests.icy(g)}")
+        clock.web_only = True
+        try:
+            ok = play_track(enc, clock, str(guests.DIR / g["file"]))
+        finally:
+            clock.web_only = False
+        if not ok:
             log("  [경고] 초대곡 재생 실패 — 건너뜀")
         if not stop.is_set():
             clock.feed(enc, b"\0" * (int(BPS * ALBUM_GAP) // 4 * 4))

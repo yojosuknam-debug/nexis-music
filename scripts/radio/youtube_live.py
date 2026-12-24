@@ -401,7 +401,7 @@ class Schedule(threading.Thread):
                     d = json.loads(fetch(NOW_URL).decode("utf-8"))
                     seen = {x["at"]: x for x in self.items}
                     for x in [*(d.get("recent") or []), d.get("now"), *(d.get("next") or [])]:
-                        if x:
+                        if x and not x.get("web_only"):   # 초대곡은 웹 전용 — 유튜브 화면에 올리지 않는다
                             seen[x["at"]] = x
                     self.items = sorted(seen.values(), key=lambda x: x["at"])[-20:]
                 except Exception as e:  # noqa: BLE001

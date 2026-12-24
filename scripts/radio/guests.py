@@ -49,7 +49,7 @@ class Guests:
 def as_album(g: dict, cover_url: str) -> dict:
     """방송 화면·nowplaying.json 이 쓰는 앨범 모양으로. 앨범 줄에 아티스트와 크레딧이 보인다."""
     return {"title": f"{g['artist']} (ISRC: {g['isrc']}) · {g['credit']}", "channel": "", "station": "",
-            "cover": cover_url, "page": "", "video": "",
+            "cover": cover_url, "page": "", "video": "", "web_only": True,
             "tracks": [{"n": 1, "title": g["title"], "ms": g["ms"], "youtube": g.get("youtube", "")}]}
 
 
