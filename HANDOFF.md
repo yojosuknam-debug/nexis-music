@@ -5,7 +5,7 @@
 - 한 일: 초대곡 동안 직통 `live.mp3`(유튜브 라이브 입력)에 무음을 보내고(`Clock.web_only`), 곡 정보도 `yojosuknam Radio`만 알림. nowplaying 항목에 `web_only` 표시 → `youtube_live.py` 화면이 건너뜀. 12-20 항목의 "스트림 분리 불가" 판단은 이걸로 해소.
 - 확인함: 로그 `★ 초대곡(웹 전용)` · nowplaying 크레딧·커버 200 · 초대곡 중 live.mp3 -91dB · 유튜브 화면 직전 곡 유지. 음원 4개 미니PC `scripts/radio/guests/` 복사(git 제외 확인).
 - 확인 못 한 것: 귀로 듣는 재생 · 두 번째 곡(Bajo la Misma Estrella) 실방송(90~120분 간격, 23:33·0시 안팎 재점검 예약) · 재시작 직후 유튜브 ffmpeg 경고 1회 이후 정상 복구는 화면 로그로만 봄.
-- 레포 밖: Dario 회신 메일 초안은 대화에만 있음(미발송, 서명·웹 주소 `music.nexis-lab.com` vs `music.yojosuknam.com` 확인 필요). 피클 전달용 정리문도 대화에만 있음.
+- 레포 밖: Dario 회신 메일은 12-25 사용자 결정으로 **보내지 않음**(초안은 대화에만 있었음, 서명·웹 주소 `music.nexis-lab.com` vs `music.yojosuknam.com` 확인 필요). 피클 전달용 정리문도 대화에만 있음.
 - 정리 완료(12-25 22:00, 기한 전 사용자 지시로 앞당김): 이 PC·미니PC `scripts/radio/guests/` 음원 삭제, `guests.json` items 비움(b9f51e9), 재시작 없이 일반 곡만 방송 확인. 커버는 R2에서 첫 앨범 경계 때 자동 삭제 여부만 남음.
 - 주의: 초대곡 동안 외부 직통(라디오 가든 등)도 무음 — 허락이 웹 주소만이라 의도. 미니PC 접속은 Windows OpenSSH로만.
 
