@@ -1,30 +1,5 @@
 {
   "_": "기간 한정 초대곡(서면 허락 받은 외부 곡). 앨범과 앨범 사이에 every_min 분마다 1곡씩 번갈아 튼다. until(한국 시간)까지 끝나지 않는 곡은 시작하지 않고, 지나면 자동으로 빠진다. 바로 빼려면 items 를 비운다. 음원·커버는 scripts/radio/guests/ 에만 두고 git·공개 주소에 올리지 않는다(커버만 방송 화면용으로 R2 에 올라갔다가 기간 뒤 지워진다).",
   "every_min": 90,
-  "items": [
-    {
-      "id": "bleib-bei-mir-heut-nacht",
-      "title": "Bleib bei mir heut Nacht",
-      "artist": "D.J. Highlanders",
-      "isrc": "IT2VB2600119",
-      "credit": "Written, composed, and produced by Dario Montanari (M.D. Edizioni / Celtic Book, Italy).",
-      "file": "bleib-bei-mir-heut-nacht.mp3",
-      "cover": "bleib-bei-mir-heut-nacht.jpg",
-      "ms": 257400,
-      "youtube": "https://www.youtube.com/watch?v=PlQub8EVtUw",
-      "until": "2026-12-25T23:59:00+09:00"
-    },
-    {
-      "id": "bajo-la-misma-estrella",
-      "title": "Bajo la Misma Estrella",
-      "artist": "D.J. Highlanders",
-      "isrc": "IT2VB2600120",
-      "credit": "Written, composed, and produced by Dario Montanari (M.D. Edizioni / Celtic Book, Italy).",
-      "file": "bajo-la-misma-estrella.mp3",
-      "cover": "bajo-la-misma-estrella.jpg",
-      "ms": 240048,
-      "youtube": "https://www.youtube.com/watch?v=LyISBMfyiMQ",
-      "until": "2026-12-25T23:59:00+09:00"
-    }
-  ]
+  "items": []
 }
